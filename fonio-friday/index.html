@@ -23,8 +23,17 @@ body{background:radial-gradient(ellipse at 70% 0%,#123b78 0,var(--bg) 60%) fixed
 .kick i{width:11px;height:11px;border-radius:50%;background:var(--lemon);box-shadow:0 0 10px var(--lemon)}
 .poster{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.55);aspect-ratio:1/1;background:#0a1a30}
 .poster img{display:block;width:100%;height:100%;object-fit:cover}
-.poster button{all:unset;position:absolute;inset:0;cursor:pointer}
-.poster button:focus-visible{outline:3px solid var(--lemon);outline-offset:-6px;border-radius:22px}
+.poster .hit{all:unset;position:absolute;inset:0;cursor:pointer}
+.pp{position:absolute;left:78%;top:43%;width:22%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--lemon);
+ box-shadow:0 0 0 clamp(3px,1vw,6px) rgba(255,255,255,.92),0 0 40px 10px rgba(255,242,0,.45);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:transform .25s,opacity .25s}
+.pp svg{width:44%;height:44%;fill:#111}
+.pp:before{content:"";position:absolute;inset:-14%;border-radius:50%;border:3px solid var(--lemon);animation:ring 1.8s ease-out infinite}
+@keyframes ring{from{transform:scale(.9);opacity:.9}to{transform:scale(1.35);opacity:0}}
+.playing .pp{transform:translate(-50%,-50%) scale(.62);opacity:.85}.playing .pp:before{animation:none;opacity:0}
+.tap{position:absolute;left:81%;top:calc(43% + 14%);transform:translateX(-50%);font:900 clamp(9px,2.4vw,13px) var(--display);letter-spacing:.08em;color:#fff;text-shadow:0 2px 8px #000;white-space:nowrap;pointer-events:none}
+.playing .tap{opacity:0}
+.pbar{position:absolute;left:0;right:0;bottom:0;height:6px;background:rgba(0,0,0,.35)}.pbar i{display:block;height:100%;width:0;background:var(--lemon)}
+.poster .hit:focus-visible{outline:3px solid var(--lemon);outline-offset:-6px;border-radius:22px}
 .big{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;border-radius:999px;
  background:var(--lemon);color:#111;font:900 clamp(16px,4.6vw,20px) var(--display);padding:0 18px;text-align:center;letter-spacing:.02em;text-transform:uppercase;box-shadow:0 10px 24px rgba(255,242,0,.18)}
 .big:focus-visible,.btn:focus-visible,.cta a:focus-visible{outline:3px solid #fff;outline-offset:3px}
@@ -58,9 +67,9 @@ body{background:radial-gradient(ellipse at 70% 0%,#123b78 0,var(--bg) 60%) fixed
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <main class="wrap">
-  <div class="poster"><img src="poster.jpg" alt="FONIO FRIDAY! Eat your ancestral food, live healthier. Taste it free every Friday. ACRES Alliance: Our food. Our future."><button type="button" id="posterPlay" aria-label="Play the Fonio Friday song"></button></div>
-
-  <button type="button" class="big" id="bigPlay">&#9654; Play the song</button>
+  <div class="poster"><img src="poster.jpg" alt="FONIO FRIDAY! Eat your ancestral food, live healthier. Taste it free every Friday. ACRES Alliance: Our food. Our future."><button type="button" class="hit" id="posterPlay" aria-label="Play the Fonio Friday song"></button>
+    <span class="pp" aria-hidden="true"><svg viewBox="0 0 24 24" id="ppIcon"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+    <span class="tap" aria-hidden="true">TAP TO PLAY</span><span class="pbar" aria-hidden="true"><i id="pfill"></i></span></div>
 
   <section class="player" aria-label="Fonio Friday song player">
     <div class="head"><img src="../songs/s10-cover.jpg" alt=""><div><b>Fonio Friday</b><small>Heritage Songs · ACRES HERITAGE TV</small></div></div>
@@ -94,16 +103,16 @@ function measure(){const box=document.querySelector('.lyr'),R=$('roll');P=[...R.
 addEventListener('resize',measure);
 function sync(){const t=au.currentTime+.4;let j=-1;for(let n=0;n<L.length;n++){if(L[n][0]<=t)j=n;else break}
  if(j!==k){k=j;const R=$('roll');[...R.children].forEach((p,n)=>p.className=n===j?'on':n<j?'done':'');R.style.transform='translateY('+(j>=0?P[j]:(P[0]||0))+'px)'}
- const pc=au.duration?au.currentTime/au.duration*100:0;$('fill').style.width=pc+'%';$('prog').setAttribute('aria-valuenow',Math.round(pc));
+ const pc=au.duration?au.currentTime/au.duration*100:0;$('fill').style.width=pc+'%';$('pfill').style.width=pc+'%';$('prog').setAttribute('aria-valuenow',Math.round(pc));
  $('tm').textContent=fmt(au.currentTime)+' / '+fmt(au.duration||187)}
 au.addEventListener('timeupdate',sync);au.addEventListener('loadedmetadata',sync);
 let raf;function dance(){bars.forEach((b,i)=>b.style.height=Math.min(100,(base[i]*.5+Math.random()*.6)*100)+'%');raf=setTimeout(dance,140)}
-function setBtn(on){$('play').innerHTML=on?'&#10074;&#10074;':'&#9654;';$('play').setAttribute('aria-label',on?'Pause':'Play');$('bigPlay').innerHTML=on?'&#10074;&#10074; Pause the song':'&#9654; Play the song'}
+function setBtn(on){$('play').innerHTML=on?'&#10074;&#10074;':'&#9654;';$('play').setAttribute('aria-label',on?'Pause':'Play');document.querySelector('.poster').classList.toggle('playing',on);$('ppIcon').innerHTML=on?'<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>':'<path d="M7 4.5v15l13-7.5z"/>';$('posterPlay').setAttribute('aria-label',on?'Pause the song':'Play the Fonio Friday song')}
 au.addEventListener('play',()=>{setBtn(true);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)dance()});
 au.addEventListener('pause',()=>{setBtn(false);clearTimeout(raf);bars.forEach((b,i)=>b.style.height=(base[i]*100)+'%')});
 au.addEventListener('ended',()=>{au.currentTime=0});
 const toggle=()=>au.paused?au.play().catch(()=>{}):au.pause();
-$('play').addEventListener('click',toggle);$('bigPlay').addEventListener('click',toggle);$('posterPlay').addEventListener('click',()=>{toggle();document.querySelector('.player').scrollIntoView({behavior:'smooth',block:'center'})});
+$('play').addEventListener('click',toggle);$('posterPlay').addEventListener('click',toggle);
 const seek=f=>{if(au.duration)au.currentTime=Math.max(0,Math.min(1,f))*au.duration};
 $('prog').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect();seek((e.clientX-r.left)/r.width)});
 $('prog').addEventListener('keydown',e=>{if(e.key==='ArrowRight'){au.currentTime+=5;e.preventDefault()}if(e.key==='ArrowLeft'){au.currentTime-=5;e.preventDefault()}});
