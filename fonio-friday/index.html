@@ -65,7 +65,7 @@ body{font-family:var(--body);font-size:16px;line-height:1.45;padding:max(14px,en
 @keyframes fin{from{opacity:0;transform:scale(.97)}}
 .ok{font-weight:900;font-size:12px;letter-spacing:3px;color:var(--green)}
 .oend h3{margin:0;font:800 clamp(24px,7vw,32px)/1.05 var(--display);color:var(--lemon)}
-.obag{width:58%;max-height:42%;object-fit:contain;filter:drop-shadow(0 18px 28px rgba(0,0,0,.6));animation:bob 3s ease-in-out infinite}
+.obag{height:34%;width:auto;max-width:70%;flex:0 0 auto;object-fit:contain;filter:drop-shadow(0 18px 28px rgba(0,0,0,.6));animation:bob 3s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-6px) rotate(-1deg)}}
 .oname{font:800 20px/1.1 var(--display)}.oname small{display:block;font:600 13px var(--body);color:var(--muted)}
 .obtns{display:flex;flex-direction:column;gap:8px;width:100%;max-width:330px}
@@ -78,6 +78,33 @@ body{font-family:var(--body);font-size:16px;line-height:1.45;padding:max(14px,en
 .order p{margin:0;color:var(--muted)}
 .order .obtns{max-width:none}.order .obtns a{min-height:52px;font-size:17px}
 .obtns a:focus-visible,.oagain:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.lend{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:14px 16px 10px;text-align:center;
+ background:radial-gradient(ellipse at 50% 38%,#5a2e12 0,#1d1712 58%,#141414 100%);animation:fin .5s ease both}
+.lend .ok{color:var(--lemon)}
+.lend h3{margin:0;font:800 clamp(22px,6.4vw,30px)/1 var(--display);color:#fff}.lend h3 span{display:block;color:var(--lemon);font-size:.62em;letter-spacing:.06em}
+.ljol{height:30%;width:auto;flex:0 0 auto;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 4px var(--lemon),0 18px 34px rgba(0,0,0,.6)}
+.lname{font:800 18px/1.1 var(--display)}.lname small{display:block;font:700 14px var(--body);color:var(--green)}
+.lpts{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin:0;padding:0;list-style:none}
+.lpts li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px 10px;font-weight:800;font-size:12.5px}
+.lend .obtns{gap:6px}.lend .obtns a{min-height:40px;font-size:15px}
+.onav{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.onext{all:unset;cursor:pointer;background:rgba(255,255,255,.12);border-radius:999px;padding:7px 14px;font-weight:900;font-size:14px;color:#fff}
+.onext:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.lunch{border-color:#e8742a;background:linear-gradient(180deg,#2b1f17,var(--panel))}
+.lunch .ok{color:var(--lemon)}
+.lunch img.jl{width:78%;max-width:320px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 5px var(--lemon),0 20px 40px rgba(0,0,0,.6);filter:none}
+.lunch h2{color:#fff}.lunch h2 span{display:block;color:var(--lemon);font-size:.6em;letter-spacing:.06em}
+.lunch .lpts li{font-size:14px;padding:5px 12px}
+.oend,.lend{overflow-y:auto;justify-content:safe center}
+.screen{container-type:size}
+.oend,.lend{gap:1.3cqh;padding:3cqh 5% 2cqh}
+.oend .ok,.lend .ok{font-size:min(12px,2.3cqh)}
+.oend h3{font-size:min(32px,5.6cqh)}.lend h3{font-size:min(30px,5.2cqh)}
+.obag{height:27cqh}.ljol{height:24cqh}
+.oname,.lname{font-size:min(20px,3.5cqh)}.oname small,.lname small{font-size:min(14px,2.5cqh)}
+.lpts li{font-size:min(13px,2.4cqh);padding:.4cqh 10px}
+.oend .obtns,.lend .obtns{gap:1.2cqh}.oend .obtns a,.lend .obtns a{min-height:min(46px,7.2cqh);font-size:min(16px,3cqh)}
+.oagain,.onext{font-size:min(14px,2.6cqh)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style></head><body>
 <main class="wrap">
@@ -105,7 +132,20 @@ body{font-family:var(--body);font-size:16px;line-height:1.45;padding:max(14px,en
           <a class="oc" href="tel:+233542903000">&#128222; Call 054.290.3000</a>
           <a class="oc" href="tel:+233542882000">&#128222; Call 054.288.2000</a>
         </div>
-        <button type="button" class="oagain" id="again">&#8635; Play the song again</button>
+        <div class="onav"><button type="button" class="oagain" id="again">&#8635; Play again</button><button type="button" class="onext" id="toLunch">Corporate Lunch &#8250;</button></div>
+      </div>
+      <div class="lend" id="lend" hidden>
+        <div class="ok">INTRODUCING</div>
+        <h3><span>CORPORATE LUNCH</span>Fonio Jollof with Shito</h3>
+        <img class="ljol" src="jollof.jpg" alt="Fonio jollof with shito, beef and chicken in a serving bowl">
+        <div class="lname">Choice of Beef or Chicken<small>Pre-order &amp; pre-pay · Friday delivery only</small></div>
+        <ul class="lpts"><li>For teams of 10+ employees</li></ul>
+        <div class="obtns">
+          <a class="ow" href="https://wa.me/12404080158?text=Hello%20ACRES%2C%20I%27d%20like%20to%20pre-order%20the%20Fonio%20Jollof%20Corporate%20Lunch%20for%20my%20team" target="_blank" rel="noopener">WhatsApp 240.408.0158</a>
+          <a class="oc" href="tel:+233542903000">&#128222; Call 054.290.3000</a>
+          <a class="oc" href="tel:+233542882000">&#128222; Call 054.288.2000</a>
+        </div>
+        <div class="onav"><button type="button" class="oagain" id="toBag">&#8249; 5kg bag</button><button type="button" class="oagain" id="again2">&#8635; Play again</button></div>
       </div>
       <div class="bug"><img src="../songs/s10-cover.jpg" alt=""><span>CH 2: HERITAGE SONGS</span></div>
     </div>
@@ -135,6 +175,20 @@ body{font-family:var(--body);font-size:16px;line-height:1.45;padding:max(14px,en
     </div>
   </section>
 
+  <section class="order lunch" aria-labelledby="lh">
+    <div class="ok">INTRODUCING</div>
+    <h2 id="lh"><span>CORPORATE LUNCH</span>Fonio Jollof with Shito</h2>
+    <img class="jl" src="jollof.jpg" alt="Fonio jollof with shito, beef and chicken in a serving bowl">
+    <p><b style="color:#fff">Choice of Beef or Chicken.</b> A wholesome Friday lunch for your whole team, made with fonio, West Africa's oldest grain.</p>
+    <ul class="lpts"><li>Pre-order &amp; pre-pay only</li><li>Friday delivery only</li><li>10+ employee orders to qualify</li></ul>
+    <div class="obtns">
+      <a class="ow" href="https://wa.me/12404080158?text=Hello%20ACRES%2C%20I%27d%20like%20to%20pre-order%20the%20Fonio%20Jollof%20Corporate%20Lunch%20for%20my%20team" target="_blank" rel="noopener">WhatsApp 240.408.0158</a>
+      <a class="oc" href="tel:+233542903000">&#128222; Call 054.290.3000</a>
+      <a class="oc" href="tel:+233542882000">&#128222; Call 054.288.2000</a>
+    </div>
+    <p><a href="corporate-lunch/" style="color:var(--lemon);font-weight:800">Share the Corporate Lunch page &#8250;</a></p>
+  </section>
+
   <div class="foot"><em>Eat Your Ancestral Food. Live Healthier!</em>ACRES Alliance · Our food. Our future</div>
 </main>
 <audio id="au" src="../songs/s10.m4a" preload="metadata"></audio>
@@ -152,9 +206,12 @@ function sync(){const t=au.currentTime+.4;let j=-1;for(let n=0;n<L.length;n++){i
  $('tm').textContent=fmt(au.currentTime)+' / '+fmt(au.duration||186)}
 au.addEventListener('timeupdate',sync);au.addEventListener('loadedmetadata',sync);
 function setBtn(on){$('play').innerHTML=on?'&#10074;&#10074;':'&#9654;';$('play').setAttribute('aria-label',on?'Pause':'Play');$('stage').classList.toggle('singing',on);$('covPlay').setAttribute('aria-label',on?'Pause the song':'Play the Fonio Friday song')}
-au.addEventListener('play',()=>setBtn(true));au.addEventListener('pause',()=>setBtn(false));au.addEventListener('ended',()=>{setBtn(false);$('oend').hidden=false});
+au.addEventListener('play',()=>setBtn(true));au.addEventListener('pause',()=>setBtn(false));let lt;const showLunch=()=>{clearTimeout(lt);$('oend').hidden=true;$('lend').hidden=false};
+au.addEventListener('ended',()=>{setBtn(false);$('oend').hidden=false;lt=setTimeout(showLunch,9000)});
+$('toLunch').addEventListener('click',showLunch);$('toBag').addEventListener('click',()=>{$('lend').hidden=true;$('oend').hidden=false});
+$('again2').addEventListener('click',()=>{$('lend').hidden=true;au.currentTime=0;au.play().catch(()=>{})});
 $('again').addEventListener('click',()=>{$('oend').hidden=true;au.currentTime=0;au.play().catch(()=>{})});
-au.addEventListener('play',()=>{$('oend').hidden=true});
+au.addEventListener('play',()=>{clearTimeout(lt);$('oend').hidden=true;$('lend').hidden=true});
 const toggle=()=>au.paused?au.play().catch(()=>{}):au.pause();
 $('play').addEventListener('click',toggle);$('covPlay').addEventListener('click',toggle);
 $('prog').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect();if(au.duration)au.currentTime=(e.clientX-r.left)/r.width*au.duration});
