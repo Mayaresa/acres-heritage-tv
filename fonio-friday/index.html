@@ -1,122 +1,120 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Fonio Friday · ACRES HERITAGE TV</title>
-<meta name="description" content="Play the Fonio Friday song and watch this week's free fonio episode on ACRES HERITAGE TV.">
-<meta property="og:title" content="🌾 IT'S FONIO FRIDAY! Play the song">
+<meta name="description" content="Play the Fonio Friday song on ACRES HERITAGE TV and watch this week's free fonio episode.">
+<meta property="og:title" content="🌾 IT'S FONIO FRIDAY! Tap to play the song">
 <meta property="og:description" content="Eat your ancestral food, live healthier! Play the Fonio Friday song and watch this week's free episode on ACRES HERITAGE TV.">
 <meta property="og:image" content="https://mayaresa.github.io/acres-heritage-tv/fonio-friday/share.jpg">
 <meta property="og:image:width" content="800"><meta property="og:image:height" content="800">
 <meta property="og:url" content="https://mayaresa.github.io/acres-heritage-tv/fonio-friday/">
 <meta property="og:type" content="music.song"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#06101c">
+<meta name="theme-color" content="#1f1f1f">
 <link rel="icon" href="../media/apple-touch-icon.png"><link rel="apple-touch-icon" href="../media/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Outfit:wght@400;600;800;900&display=swap">
 <style>
-:root{--bg:#06101c;--navy:#0b2a5a;--lemon:#fff200;--green:#7ed321;--lime:#c6ff7a;--fg:#ffffff;--muted:#a9b4c2;--line:rgba(255,255,255,.12);
- --display:"Archivo Black",Impact,system-ui,sans-serif;--body:Inter,system-ui,sans-serif;color-scheme:dark}
+:root{--wall:#1f1f1f;--panel:#272727;--panel-2:#303030;--line:#3d3f3a;--fg:#f4f6f1;--muted:#a9afa3;--green:#80CD29;--green-ink:#1d2a0c;--lemon:#FFF200;
+ --display:"Baloo 2","Trebuchet MS",system-ui,sans-serif;--body:"Outfit","Segoe UI",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}[hidden]{display:none!important}
-html,body{margin:0;min-height:100%;overflow-x:hidden}
-body{background:radial-gradient(ellipse at 70% 0%,#123b78 0,var(--bg) 60%) fixed,var(--bg);color:var(--fg);font:16px/1.5 var(--body);
- padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left))}
-.wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
-.kick{display:flex;align-items:center;gap:10px;font:800 13px var(--body);letter-spacing:.28em;color:var(--green);text-transform:uppercase}
-.kick i{width:11px;height:11px;border-radius:50%;background:var(--lemon);box-shadow:0 0 10px var(--lemon)}
-.poster{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.55);aspect-ratio:1/1;background:#0a1a30}
-.poster img{display:block;width:100%;height:100%;object-fit:cover}
-.poster .hit{all:unset;position:absolute;inset:0;cursor:pointer}
+html,body{margin:0;background:var(--wall);color:var(--fg);overflow-x:hidden}
+body{font-family:var(--body);font-size:16px;line-height:1.45;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+.wrap{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.station{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg)}
+.station img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.station b{display:block;font:800 22px/1 var(--display)}.station b span{color:var(--lemon)}
+.station small{color:var(--muted);font-size:12px;font-weight:600}
+.set{background:var(--panel);border:10px solid var(--green);border-radius:30px;padding:10px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.screen{position:relative;border-radius:18px;overflow:hidden;background:#141414;aspect-ratio:9/16;width:min(100%,calc(78vh * 9 / 16));margin:0 auto}
+.stage{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;overflow:hidden}
+.st-bg{position:absolute;inset:-40px;background:url(poster.jpg) center/cover;filter:blur(30px) brightness(.45) saturate(1.2)}
+.cov{position:relative;width:80%;aspect-ratio:1;margin-top:17%;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6);transition:width .4s,margin .4s;flex:0 0 auto}
+.cov img{display:block;width:100%;height:100%;object-fit:cover}
+.cov .hit{all:unset;position:absolute;inset:0;cursor:pointer}
+.cov .hit:focus-visible{outline:3px solid var(--lemon);outline-offset:-5px;border-radius:18px}
 .pp{position:absolute;left:78%;top:43%;width:22%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--lemon);
- box-shadow:0 0 0 clamp(3px,1vw,6px) rgba(255,255,255,.92),0 0 40px 10px rgba(255,242,0,.45);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:transform .25s,opacity .25s}
+ box-shadow:0 0 0 clamp(2px,.8vw,5px) rgba(255,255,255,.92),0 0 34px 8px rgba(255,242,0,.45);display:flex;align-items:center;justify-content:center;pointer-events:none;transition:opacity .3s}
 .pp svg{width:44%;height:44%;fill:#111}
 .pp:before{content:"";position:absolute;inset:-14%;border-radius:50%;border:3px solid var(--lemon);animation:ring 1.8s ease-out infinite}
 @keyframes ring{from{transform:scale(.9);opacity:.9}to{transform:scale(1.35);opacity:0}}
-.playing .pp{transform:translate(-50%,-50%) scale(.62);opacity:.85}.playing .pp:before{animation:none;opacity:0}
-.tap{position:absolute;left:81%;top:calc(43% + 14%);transform:translateX(-50%);font:900 clamp(9px,2.4vw,13px) var(--display);letter-spacing:.08em;color:#fff;text-shadow:0 2px 8px #000;white-space:nowrap;pointer-events:none}
-.playing .tap{opacity:0}
-.pbar{position:absolute;left:0;right:0;bottom:0;height:6px;background:rgba(0,0,0,.35)}.pbar i{display:block;height:100%;width:0;background:var(--lemon)}
-.poster .hit:focus-visible{outline:3px solid var(--lemon);outline-offset:-6px;border-radius:22px}
-.big{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;border-radius:999px;
- background:var(--lemon);color:#111;font:900 clamp(16px,4.6vw,20px) var(--display);padding:0 18px;text-align:center;letter-spacing:.02em;text-transform:uppercase;box-shadow:0 10px 24px rgba(255,242,0,.18)}
-.big:focus-visible,.btn:focus-visible,.cta a:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.player{background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.head{display:flex;align-items:center;gap:12px;padding:14px 16px 0}
-.head img{width:56px;height:56px;border-radius:10px;object-fit:cover}
-.head b{display:block;font:20px/1.1 var(--display);text-transform:uppercase}
-.head small{color:var(--muted);font-weight:700}
-.wave{display:flex;align-items:center;gap:5px;height:56px;padding:0 16px;margin-top:10px}
-.wave i{flex:1;max-width:9px;border-radius:9px;background:linear-gradient(var(--lime),var(--green));height:30%;transition:height .15s}
-.lyr{position:relative;height:190px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 75%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 75%,transparent)}
-.roll{position:absolute;left:0;right:0;top:0;padding:0 7%;text-align:center;transition:transform .6s cubic-bezier(.25,.1,.25,1)}
-.roll p{margin:0;padding:5px 0;font:800 1.15rem/1.25 var(--body);color:rgba(255,255,255,.35);transition:color .3s}
-.roll p small{display:block;font:800 10px var(--body);letter-spacing:.24em;color:var(--green);text-transform:uppercase}
-.roll p.on{color:var(--lemon)}.roll p.done{color:rgba(255,255,255,.7)}
-.bar{display:flex;align-items:center;gap:12px;padding:12px 16px 16px}
-.btn{all:unset;cursor:pointer;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--lemon);color:#111;font-size:18px;flex:0 0 auto}
-.prog{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.16);cursor:pointer;min-width:40px}
-.prog i{display:block;height:100%;width:0;border-radius:4px;background:var(--green)}
-.tm{font:700 13px var(--body);color:var(--muted);font-variant-numeric:tabular-nums;min-width:84px;text-align:right}
+.singing .cov{width:56%;margin-top:15%}.singing .pp{opacity:0}
+.st-lyr{position:relative;flex:1;width:100%;overflow:hidden;margin-top:14px;-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 70%,transparent)}
+.st-roll{position:absolute;left:0;right:0;top:0;padding:0 8%;transition:transform .6s ease;text-align:center}
+.st-roll p{margin:0;padding:6px 0;font-family:var(--display);font-weight:800;font-size:clamp(17px,4.6vw,23px);line-height:1.2;color:rgba(255,255,255,.38);transition:color .3s,transform .3s;cursor:pointer}
+.st-roll p small{display:block;font-family:var(--body);font-weight:900;font-size:11px;letter-spacing:3px;color:var(--green);margin-bottom:2px}
+.st-roll p.on{color:var(--lemon);transform:scale(1.06)}.st-roll p.done{color:rgba(255,255,255,.62)}
+.st-bar{position:relative;display:flex;align-items:center;gap:10px;width:100%;padding:10px 14px 14px}
+.st-bar button{flex:0 0 auto;width:48px;height:48px;border-radius:50%;border:0;background:var(--lemon);color:#272727;font-size:18px;font-weight:900;cursor:pointer}
+.st-prog{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.2);cursor:pointer}
+.st-prog i{display:block;height:100%;width:0;border-radius:3px;background:var(--green)}
+.st-bar span{font-weight:800;font-size:13px;color:#d9ddd5;font-variant-numeric:tabular-nums}
+.bug{position:absolute;top:12px;right:12px;z-index:3;display:flex;align-items:center;gap:8px;background:rgba(20,20,20,.72);border-radius:999px;padding:4px 12px 4px 4px;font-weight:900;font-size:12px;letter-spacing:2px;pointer-events:none}
+.bug img{width:26px;height:26px;border-radius:50%}
+.now{padding:14px 8px 4px}
+.now .lab{font-weight:900;font-size:12px;letter-spacing:3px;color:var(--green)}
+.now h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,7vw,36px);line-height:1.05;margin:2px 0 4px}
+.now p{margin:0;color:var(--muted)}
 .cta{display:flex;flex-direction:column;gap:10px}
-.cta a{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;text-decoration:none;color:var(--fg);background:rgba(255,255,255,.06);border:1px solid var(--line);font-weight:700}
-.cta a .ic{font-size:26px;line-height:1;flex:0 0 auto}
-.cta a b{display:block;font:17px/1.15 var(--display);text-transform:uppercase}
-.cta a small{display:block;color:var(--muted);font-weight:500}
-.cta a.tv{background:var(--green);color:#0a1a07;border-color:transparent}.cta a.tv small{color:#16300c}
-.foot{text-align:center;padding-top:6px}
-.foot b{display:block;font:22px var(--display)}
-.foot small{display:block;margin-top:4px;font:800 12px var(--body);letter-spacing:.32em;color:var(--muted);text-transform:uppercase}
-.foot em{display:block;margin-top:12px;font-style:italic;color:var(--lemon);font-weight:700}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.cta a{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;text-decoration:none;color:var(--fg);background:var(--panel-2);border:2px solid var(--line)}
+.cta .ic{font-size:24px;line-height:1;flex:0 0 auto}
+.cta b{display:block;font:800 18px/1.1 var(--display)}
+.cta small{display:block;color:var(--muted);font-size:14px}
+.cta a.go{background:var(--lemon);color:#1a1a1a;border-color:var(--lemon)}.cta a.go small{color:#3a3a1a}
+.cta a:focus-visible,.st-bar button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.foot{text-align:center;color:var(--muted);font-size:13px}.foot em{display:block;color:var(--lemon);font-weight:800;font-style:italic;font-size:15px;margin-bottom:4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style></head><body>
 <main class="wrap">
-  <div class="poster"><img src="poster.jpg" alt="FONIO FRIDAY! Eat your ancestral food, live healthier. Taste it free every Friday. ACRES Alliance: Our food. Our future."><button type="button" class="hit" id="posterPlay" aria-label="Play the Fonio Friday song"></button>
-    <span class="pp" aria-hidden="true"><svg viewBox="0 0 24 24" id="ppIcon"><path d="M7 4.5v15l13-7.5z"/></svg></span>
-    <span class="tap" aria-hidden="true">TAP TO PLAY</span><span class="pbar" aria-hidden="true"><i id="pfill"></i></span></div>
+  <a class="station" href="../"><img src="../media/acres-badge.png" alt=""><span><b>ACRES HERITAGE <span>TV</span></b><small>Showcasing Our Indigenous Crops</small></span></a>
 
-  <section class="player" aria-label="Fonio Friday song player">
-    <div class="head"><img src="../songs/s10-cover.jpg" alt=""><div><b>Fonio Friday</b><small>Heritage Songs · ACRES HERITAGE TV</small></div></div>
-    <div class="wave" id="wave" aria-hidden="true"></div>
-    <div class="lyr"><div class="roll" id="roll"></div></div>
-    <div class="bar">
-      <button type="button" class="btn" id="play" aria-label="Play">&#9654;</button>
-      <div class="prog" id="prog" role="slider" aria-label="Song position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><i id="fill"></i></div>
-      <span class="tm" id="tm">0:00 / 3:07</span>
+  <section class="set" aria-label="Now playing">
+    <div class="screen">
+      <div class="stage" id="stage">
+        <div class="st-bg"></div>
+        <div class="cov">
+          <img src="poster.jpg" alt="FONIO FRIDAY! Eat your ancestral food, live healthier. Taste it free every Friday.">
+          <span class="pp" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg></span>
+          <button type="button" class="hit" id="covPlay" aria-label="Play the Fonio Friday song"></button>
+        </div>
+        <div class="st-lyr"><div class="st-roll" id="roll"></div></div>
+        <div class="st-bar"><button type="button" id="play" aria-label="Play">&#9654;</button><div class="st-prog" id="prog" role="slider" tabindex="0" aria-label="Song position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div><span id="tm">0:00 / 3:06</span></div>
+      </div>
+      <div class="bug"><img src="../songs/s10-cover.jpg" alt=""><span>CH 2: HERITAGE SONGS</span></div>
+    </div>
+    <div class="now">
+      <div class="lab">NOW PLAYING · FONIO FRIDAY</div>
+      <h1>Fonio Friday</h1>
+      <p>Jollof, waakye, koko, all made with fonio. Make every Friday a Fonio Friday!</p>
     </div>
   </section>
 
   <div class="cta">
-    <a class="tv" href="../"><span class="ic">📺</span><span><b>Watch this week's free episode</b><small>A new fonio recipe every Friday on ACRES HERITAGE TV</small></span></a>
+    <a class="go" href="../"><span class="ic">📺</span><span><b>Watch this week's free episode</b><small>A new fonio recipe every Friday on ACRES HERITAGE TV</small></span></a>
     <a href="../#order"><span class="ic">🔑</span><span><b>Unlock all 31 recipes</b><small>Season Pass free with your first DIM Fonio order</small></span></a>
-    <a id="share" href="#"><span class="ic">💬</span><span><b>Share on WhatsApp</b><small>Spread the Fonio Friday joy</small></span></a>
+    <a href="fonio-friday-song.mp4" download="Fonio Friday song.mp4"><span class="ic">⬇️</span><span><b>Download the song video</b><small>Post it in your WhatsApp group or status</small></span></a>
+    <a id="share" href="#"><span class="ic">💬</span><span><b>Share on WhatsApp</b><small>Send the Fonio Friday song to family and friends</small></span></a>
   </div>
 
-  <div class="foot"><b>ACRES Alliance</b><small>Our food. Our future</small><em>Eat Your Ancestral Food. Live Healthier!</em></div>
+  <div class="foot"><em>Eat Your Ancestral Food. Live Healthier!</em>ACRES Alliance · Our food. Our future</div>
 </main>
 <audio id="au" src="../songs/s10.m4a" preload="metadata"></audio>
 <script>
 const $=id=>document.getElementById(id),au=$('au');let L=[],P=[],k=-1;
 const fmt=t=>{t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
-const W=$('wave'),N=28;for(let i=0;i<N;i++)W.appendChild(document.createElement('i'));const bars=[...W.children];
-const base=bars.map((_,i)=>.25+.55*Math.abs(Math.sin(i*1.7)));bars.forEach((b,i)=>b.style.height=(base[i]*100)+'%');
 fetch('../songs/s10-lyrics.json').then(r=>r.json()).then(d=>{L=d;const R=$('roll');
- L.forEach(([t,txt,sec])=>{const p=document.createElement('p');if(sec){const s=document.createElement('small');s.textContent=sec;p.appendChild(s)}p.appendChild(document.createTextNode(txt));R.appendChild(p)});
- requestAnimationFrame(measure)}).catch(()=>{});
-function measure(){const box=document.querySelector('.lyr'),R=$('roll');P=[...R.children].map(p=>box.clientHeight*.42-p.offsetTop-p.offsetHeight/2);k=-1;sync()}
-addEventListener('resize',measure);
+ L.forEach(([t,txt,sec])=>{const p=document.createElement('p');if(sec){const s=document.createElement('small');s.textContent=sec.toUpperCase();p.appendChild(s)}p.appendChild(document.createTextNode(txt));p.addEventListener('click',()=>{au.currentTime=t;if(au.paused)au.play().catch(()=>{})});R.appendChild(p)});
+ measure()}).catch(()=>{});
+function measure(){requestAnimationFrame(()=>{const box=document.querySelector('.st-lyr'),R=$('roll');P=[...R.children].map(p=>box.clientHeight*.3-p.offsetTop-p.offsetHeight/2);k=-2;sync()})}
+addEventListener('resize',measure);$('stage').addEventListener('transitionend',e=>{if(e.target.classList.contains('cov'))measure()});
 function sync(){const t=au.currentTime+.4;let j=-1;for(let n=0;n<L.length;n++){if(L[n][0]<=t)j=n;else break}
  if(j!==k){k=j;const R=$('roll');[...R.children].forEach((p,n)=>p.className=n===j?'on':n<j?'done':'');R.style.transform='translateY('+(j>=0?P[j]:(P[0]||0))+'px)'}
- const pc=au.duration?au.currentTime/au.duration*100:0;$('fill').style.width=pc+'%';$('pfill').style.width=pc+'%';$('prog').setAttribute('aria-valuenow',Math.round(pc));
- $('tm').textContent=fmt(au.currentTime)+' / '+fmt(au.duration||187)}
+ const pc=au.duration?au.currentTime/au.duration*100:0;$('fill').style.width=pc+'%';$('prog').setAttribute('aria-valuenow',Math.round(pc));
+ $('tm').textContent=fmt(au.currentTime)+' / '+fmt(au.duration||186)}
 au.addEventListener('timeupdate',sync);au.addEventListener('loadedmetadata',sync);
-let raf;function dance(){bars.forEach((b,i)=>b.style.height=Math.min(100,(base[i]*.5+Math.random()*.6)*100)+'%');raf=setTimeout(dance,140)}
-function setBtn(on){$('play').innerHTML=on?'&#10074;&#10074;':'&#9654;';$('play').setAttribute('aria-label',on?'Pause':'Play');document.querySelector('.poster').classList.toggle('playing',on);$('ppIcon').innerHTML=on?'<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>':'<path d="M7 4.5v15l13-7.5z"/>';$('posterPlay').setAttribute('aria-label',on?'Pause the song':'Play the Fonio Friday song')}
-au.addEventListener('play',()=>{setBtn(true);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)dance()});
-au.addEventListener('pause',()=>{setBtn(false);clearTimeout(raf);bars.forEach((b,i)=>b.style.height=(base[i]*100)+'%')});
-au.addEventListener('ended',()=>{au.currentTime=0});
+function setBtn(on){$('play').innerHTML=on?'&#10074;&#10074;':'&#9654;';$('play').setAttribute('aria-label',on?'Pause':'Play');$('stage').classList.toggle('singing',on);$('covPlay').setAttribute('aria-label',on?'Pause the song':'Play the Fonio Friday song')}
+au.addEventListener('play',()=>setBtn(true));au.addEventListener('pause',()=>setBtn(false));au.addEventListener('ended',()=>{au.currentTime=0;setBtn(false)});
 const toggle=()=>au.paused?au.play().catch(()=>{}):au.pause();
-$('play').addEventListener('click',toggle);$('posterPlay').addEventListener('click',toggle);
-const seek=f=>{if(au.duration)au.currentTime=Math.max(0,Math.min(1,f))*au.duration};
-$('prog').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect();seek((e.clientX-r.left)/r.width)});
+$('play').addEventListener('click',toggle);$('covPlay').addEventListener('click',toggle);
+$('prog').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect();if(au.duration)au.currentTime=(e.clientX-r.left)/r.width*au.duration});
 $('prog').addEventListener('keydown',e=>{if(e.key==='ArrowRight'){au.currentTime+=5;e.preventDefault()}if(e.key==='ArrowLeft'){au.currentTime-=5;e.preventDefault()}});
-const msg="🌾 IT'S FONIO FRIDAY! Play the song and watch this week's free fonio recipe on ACRES HERITAGE TV: "+location.origin+location.pathname;
-$('share').href='https://wa.me/?text='+encodeURIComponent(msg);
+$('share').href='https://wa.me/?text='+encodeURIComponent("🌾 IT'S FONIO FRIDAY! Tap to play the song on ACRES HERITAGE TV: https://mayaresa.github.io/acres-heritage-tv/fonio-friday/");
 </script>
 </body></html>
