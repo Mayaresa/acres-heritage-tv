@@ -36,9 +36,9 @@ body{font-family:var(--body);font-size:16px;line-height:1.45;padding:max(14px,en
 .pp:before{content:"";position:absolute;inset:-14%;border-radius:50%;border:3px solid var(--lemon);animation:ring 1.8s ease-out infinite}
 @keyframes ring{from{transform:scale(.9);opacity:.9}to{transform:scale(1.35);opacity:0}}
 .singing .cov{width:56%;margin-top:15%}.singing .pp{opacity:0}
-.st-lyr{position:relative;flex:1;width:100%;overflow:hidden;margin-top:14px;-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 70%,transparent)}
+.st-lyr{position:relative;flex:1;width:100%;overflow:hidden;margin-top:4px;-webkit-mask-image:linear-gradient(transparent,#000 7%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 7%,#000 80%,transparent)}
 .st-roll{position:absolute;left:0;right:0;top:0;padding:0 8%;transition:transform .6s ease;text-align:center}
-.st-roll p{margin:0;padding:6px 0;font-family:var(--display);font-weight:800;font-size:clamp(17px,4.6vw,23px);line-height:1.2;color:rgba(255,255,255,.38);transition:color .3s,transform .3s;cursor:pointer}
+.st-roll p{margin:0;padding:6px 0;font-family:var(--display);font-weight:800;font-size:clamp(21px,5.8vw,29px);line-height:1.15;color:rgba(255,255,255,.38);transition:color .3s,transform .3s;cursor:pointer}
 .st-roll p small{display:block;font-family:var(--body);font-weight:900;font-size:11px;letter-spacing:3px;color:var(--green);margin-bottom:2px}
 .st-roll p.on{color:var(--lemon);transform:scale(1.06)}.st-roll p.done{color:rgba(255,255,255,.62)}
 .st-bar{position:relative;display:flex;align-items:center;gap:10px;width:100%;padding:10px 14px 14px}
@@ -102,7 +102,7 @@ const fmt=t=>{t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(
 fetch('../songs/s10-lyrics.json').then(r=>r.json()).then(d=>{L=d;const R=$('roll');
  L.forEach(([t,txt,sec])=>{const p=document.createElement('p');if(sec){const s=document.createElement('small');s.textContent=sec.toUpperCase();p.appendChild(s)}p.appendChild(document.createTextNode(txt));p.addEventListener('click',()=>{au.currentTime=t;if(au.paused)au.play().catch(()=>{})});R.appendChild(p)});
  measure()}).catch(()=>{});
-function measure(){requestAnimationFrame(()=>{const box=document.querySelector('.st-lyr'),R=$('roll');P=[...R.children].map(p=>box.clientHeight*.3-p.offsetTop-p.offsetHeight/2);k=-2;sync()})}
+function measure(){requestAnimationFrame(()=>{const box=document.querySelector('.st-lyr'),R=$('roll');P=[...R.children].map(p=>box.clientHeight*.16-p.offsetTop-p.offsetHeight/2);k=-2;sync()})}
 addEventListener('resize',measure);$('stage').addEventListener('transitionend',e=>{if(e.target.classList.contains('cov'))measure()});
 function sync(){const t=au.currentTime+.4;let j=-1;for(let n=0;n<L.length;n++){if(L[n][0]<=t)j=n;else break}
  if(j!==k){k=j;const R=$('roll');[...R.children].forEach((p,n)=>p.className=n===j?'on':n<j?'done':'');R.style.transform='translateY('+(j>=0?P[j]:(P[0]||0))+'px)'}
