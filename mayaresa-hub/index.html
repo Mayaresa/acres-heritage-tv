@@ -18,7 +18,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Lora:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
 /* VOICE: warm, confident wellness shop, like a premium app in your pocket.
    IDEA: a shop counter in your pocket: tap, send the order on WhatsApp.
@@ -146,7 +146,11 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   <figure class="poster">
     <span class="pbadge">Why cleanse?</span>
     <div class="neon" role="marquee" aria-label="It's time for a cleanse"><div class="neon-run" aria-hidden="true"><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i></div></div>
-    <img src="media/detox-poster2.jpg" alt="Clean up the past" loading="lazy">
+    <div class="pstage">
+      <svg class="ptitle" viewBox="0 0 1453 195" role="img" aria-label="Clean up the past"><text x="92" y="182" textLength="1237" lengthAdjust="spacingAndGlyphs" font-family="Anton,Impact,'Arial Narrow',sans-serif" font-size="186" fill="#000">CLEAN UP THE PAST</text></svg>
+      <img src="media/detox-poster3.jpg" alt="" loading="lazy">
+      <img class="broom" src="media/broom.png" alt="" aria-hidden="true">
+    </div>
     <figcaption>Over time, waste can build up in the body. The Deep Tissue Cleanse is where every Mayaresa protocol begins.</figcaption>
   </figure>
   <article class="hero">
@@ -206,6 +210,12 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 @keyframes neonbox{0%,18%,22%,25%,53%,57%,100%{box-shadow:0 0 8px #ff3b3b,0 0 22px rgba(255,59,59,.65),inset 0 0 14px rgba(255,59,59,.45)}20%,24%,55%{box-shadow:none}}
 .poster .pbadge{z-index:3}
 @media (prefers-reduced-motion:reduce){.neon-run{animation:none}.neon span{animation:none}}
+.pstage{position:relative;background:#fffbef;border-radius:14px;overflow:hidden}
+.pstage .ptitle{display:block;width:100%;height:auto}
+.pstage>img:not(.broom){display:block;width:100%;height:auto;border-radius:0}
+.pstage .broom{position:absolute;left:35.03%;top:2.87%;width:18.03%;height:auto;border-radius:0;transform-origin:96% 2%;animation:sweep 1.1s ease-in-out infinite alternate;filter:drop-shadow(0 4px 4px rgba(0,0,0,.15))}
+@keyframes sweep{0%{transform:rotate(-14deg) translateY(-4%)}50%{transform:rotate(0deg) translateY(4%)}100%{transform:rotate(12deg) translateY(-2%)}}
+@media (prefers-reduced-motion:reduce){.pstage .broom{animation:none}}
 .poster{position:relative;margin:14px 0 0;background:#fffcef;border-radius:22px;padding:10px 10px 14px;box-shadow:0 0 0 2px #80CD29,0 0 24px rgba(128,205,41,.35),0 14px 30px rgba(11,36,56,.18);transform:rotate(-1deg)}
 .poster img{display:block;width:100%;height:auto;border-radius:14px}
 .poster .pbadge{position:absolute;right:-6px;top:-12px;background:#0b2438;color:#a6e05a;font-weight:900;font-size:13px;letter-spacing:.08em;border-radius:999px;padding:7px 14px;box-shadow:0 0 0 2px #80CD29;transform:rotate(4deg)}
