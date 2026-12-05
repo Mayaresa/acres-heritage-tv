@@ -80,6 +80,15 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 </section>
 
 <style>
+.stp{display:inline-flex;align-items:center;gap:12px;background:#0b2438;color:#fff;border-radius:999px;padding:6px 20px 6px 6px;margin-bottom:12px;box-shadow:0 0 0 2px #80CD29,0 0 22px rgba(128,205,41,.45),0 10px 22px rgba(11,36,56,.25);transform:translateY(16px) scale(.92);opacity:0;transition:transform .55s cubic-bezier(.2,.9,.25,1.3),opacity .45s}
+.stp.in{transform:none;opacity:1}
+.stp .n{width:52px;height:52px;border-radius:50%;background:#80CD29;color:#0b2438;display:grid;place-items:center;font-family:Lora,serif;font-weight:700;font-size:30px;line-height:1;position:relative}
+.stp.in .n::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #80CD29;animation:stpring 1.4s ease-out 2}
+@keyframes stpring{from{transform:scale(.9);opacity:1}to{transform:scale(1.5);opacity:0}}
+.stp small{display:block;font-weight:900;font-size:12px;letter-spacing:.22em;color:#a6e05a}
+.stp b{display:block;font-family:Lora,serif;font-size:22px;line-height:1.1}
+.fon .stp{background:#fff;color:#0b2438}.fon .stp small{color:#4f8a14}
+@media (prefers-reduced-motion:reduce){.stp{transform:none;opacity:1}}
 .sec{padding:26px 16px 6px}
 .lab{font-size:13px;font-weight:800;color:var(--golddeep);letter-spacing:.04em}
 .sec h2{font-size:28px;margin-top:4px}
@@ -132,7 +141,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .step output{color:#fff;font-weight:800}
 </style>
 <section class="sec" id="detox">
-  <div class="lab">Step one · Start here</div>
+  <div class="stp" data-step><span class="n">1</span><span class="t"><small>STEP ONE</small><b>Start here</b></span></div>
   <h2>The Mayaresa Detox</h2>
   <article class="hero">
     <div class="dhead">
@@ -211,7 +220,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}.pts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px;color:var(--muted)}.pts b{display:block;color:var(--ink);font-size:15px}
 </style>
 <section class="wfc" id="wholefood">
-  <div class="lab">Step two · Nourish</div>
+  <div class="stp" data-step><span class="n">2</span><span class="t"><small>STEP TWO</small><b>Nourish</b></span></div>
   <h2 style="font-size:28px;margin-top:4px">Wholefood Concentrates</h2>
   <p class="lead">A whole food concentrate is real, organic food with the water gently removed, so the nutrition of a large amount of food fits into a small tablet or powder. Each nutrient stays inside its original food, with the enzymes and minerals the body is used to receiving it with.</p>
   <div class="rz"><div class="rzimg"><figure><img src="media/grapes.png" alt="Fresh grapes"><figcaption>Whole food</figcaption></figure><b aria-hidden="true">→<small>water removed</small></b><figure><img src="media/raisins.png" alt="Raisins"><figcaption>Concentrate</figcaption></figure></div><span>Like a grape drying into a raisin: smaller, with nothing taken out and nothing artificial added.</span></div>
@@ -269,7 +278,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .basic{margin-top:16px;border-left:4px solid var(--gold);background:rgba(255,255,255,.05);border-radius:0 12px 12px 0;padding:12px 14px;font-size:15px}
 </style>
 <section class="fon" id="fonio">
-  <div class="lab">Step three · Eat well</div>
+  <div class="stp" data-step><span class="n">3</span><span class="t"><small>STEP THREE</small><b>Eat well</b></span></div>
   <h2>Fonio, the grain <em>West Africa</em> has trusted for thousands of years</h2>
   <p class="lead">One of Africa's oldest cultivated grains, grown across the Sahel on dry soils with little water. It cooks in minutes, tastes mild and nutty, and fits any meal from breakfast porridge to dinner pilaf. It's our indigenous whole grain of choice for every Mayaresa protocol.</p>
   <div class="facts"><div><b>5 minutes</b>to cook on the stove</div><div><b>Gluten free</b>naturally, and vegan</div><div><b>Whole grain</b>with fiber and plant protein</div><div><b>Swap it in</b>for rice, quinoa or couscous</div></div>
@@ -546,7 +555,7 @@ const P=[
   desc:'One level scoop a day, stirred into a drink or breakfast. No tablets to swallow. Supports growth, brain development and everyday energy.',
   use:'1 level scoop daily with breakfast, in 1–2 oz of water or juice, or in fonio porridge, oatmeal, applesauce or yogurt. An adult measures every scoop; store out of reach.',
   blends:[['B-Vitamin Foods','Growth','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.']]},
- {id:'fonio',cat:'fonio',name:'Fonio Grain, 50 lb bag',sub:'Plus shipping · about $7.56 per lb',who:'USA',usd:378,imgs:['media/fonio-50lb.png'],regions:['us'],solo:true,
+ {id:'fonio',cat:'fonio',name:'Fonio Grain, 50 lb bag',sub:'Plus shipping',who:'USA',usd:378,imgs:['media/fonio-50lb.png'],regions:['us'],solo:true,
   desc:"West Africa's ancient whole grain: naturally gluten free, cooks in 5 minutes, mild and nutty. Ideal for large families, churches and groups. Shipping is added and confirmed on WhatsApp.",
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]},
  {id:'fonio5',cat:'fonio',name:'DIM Fonio, 5 kg bag',sub:'Natural whole grain superfood',who:'Ghana',usd:null,ghs:350,imgs:['media/fonio-5kg.png'],regions:['gh'],solo:true,
@@ -665,6 +674,8 @@ document.addEventListener('input',e=>{const m={fNm:'nm',fPh:'ph',fAd:'ad',fNt:'n
 document.addEventListener('change',e=>{if(e.target.id==='fPr'){personal=e.target.checked;link()}});
 $('veil').addEventListener('click',closeAll);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+const stIO=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');stIO.unobserve(e.target)}}),{threshold:.6}):null;
+document.querySelectorAll('[data-step]').forEach(el=>stIO?stIO.observe(el):el.classList.add('in'));
 if(!region)$('gate').hidden=false;else{clean();render()}
 }
 </script>
