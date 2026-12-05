@@ -145,7 +145,8 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   <h2>The Mayaresa Detox</h2>
   <figure class="poster">
     <span class="pbadge">Why cleanse?</span>
-    <img src="media/detox-poster.jpg" alt="It's time for a cleanse: clean up the past" loading="lazy">
+    <div class="neon" role="marquee" aria-label="It's time for a cleanse"><div class="neon-run" aria-hidden="true"><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i></div></div>
+    <img src="media/detox-poster2.jpg" alt="Clean up the past" loading="lazy">
     <figcaption>Over time, waste can build up in the body. The Deep Tissue Cleanse is where every Mayaresa protocol begins.</figcaption>
   </figure>
   <article class="hero">
@@ -194,6 +195,17 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 </section>
 
 <style>
+.neon{position:relative;overflow:hidden;background:#12050a;border:2px solid #ff3b3b;border-radius:12px;margin-bottom:10px;box-shadow:0 0 8px #ff3b3b,0 0 22px rgba(255,59,59,.65),inset 0 0 14px rgba(255,59,59,.45);animation:neonbox 2.6s infinite}
+.neon::before,.neon::after{content:"";position:absolute;top:0;bottom:0;width:26px;z-index:1;pointer-events:none}
+.neon::before{left:0;background:linear-gradient(90deg,#12050a,transparent)}.neon::after{right:0;background:linear-gradient(-90deg,#12050a,transparent)}
+.neon-run{display:flex;align-items:center;width:max-content;animation:mq 10s linear infinite}
+.neon span{font-weight:900;font-size:clamp(20px,6vw,26px);letter-spacing:.12em;color:#fff;white-space:nowrap;padding:10px 18px;text-shadow:0 0 3px #fff,0 0 8px #ff3b3b,0 0 18px #ff3b3b,0 0 34px #ff3b3b,0 0 56px #ff1f1f;animation:flick 2.6s infinite}
+.neon i{font-style:normal;color:#80CD29;font-size:20px;text-shadow:0 0 6px #80CD29,0 0 16px #80CD29}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes flick{0%,18%,22%,25%,53%,57%,100%{opacity:1;text-shadow:0 0 3px #fff,0 0 8px #ff3b3b,0 0 18px #ff3b3b,0 0 34px #ff3b3b,0 0 56px #ff1f1f}20%,24%,55%{opacity:.55;text-shadow:none}}
+@keyframes neonbox{0%,18%,22%,25%,53%,57%,100%{box-shadow:0 0 8px #ff3b3b,0 0 22px rgba(255,59,59,.65),inset 0 0 14px rgba(255,59,59,.45)}20%,24%,55%{box-shadow:none}}
+.poster .pbadge{z-index:3}
+@media (prefers-reduced-motion:reduce){.neon-run{animation:none}.neon span{animation:none}}
 .poster{position:relative;margin:14px 0 0;background:#fffcef;border-radius:22px;padding:10px 10px 14px;box-shadow:0 0 0 2px #80CD29,0 0 24px rgba(128,205,41,.35),0 14px 30px rgba(11,36,56,.18);transform:rotate(-1deg)}
 .poster img{display:block;width:100%;height:auto;border-radius:14px}
 .poster .pbadge{position:absolute;right:-6px;top:-12px;background:#0b2438;color:#a6e05a;font-weight:900;font-size:13px;letter-spacing:.08em;border-radius:999px;padding:7px 14px;box-shadow:0 0 0 2px #80CD29;transform:rotate(4deg)}
