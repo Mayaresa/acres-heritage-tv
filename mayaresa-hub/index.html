@@ -143,6 +143,11 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 <section class="sec" id="detox">
   <div class="stp" data-step><span class="n">1</span><span class="t"><small>STEP ONE</small><b>Start here</b></span></div>
   <h2>The Mayaresa Detox</h2>
+  <figure class="poster">
+    <span class="pbadge">Why cleanse?</span>
+    <img src="media/detox-poster.jpg" alt="It's time for a cleanse: clean up the past" loading="lazy">
+    <figcaption>Over time, waste can build up in the body. The Deep Tissue Cleanse is where every Mayaresa protocol begins.</figcaption>
+  </figure>
   <article class="hero">
     <div class="dhead">
       <svg class="lf" viewBox="0 0 66 66" aria-hidden="true"><path d="M33 60C14 48 12 22 33 6c21 16 19 42 0 54z" fill="#80CD29" opacity=".9"/><path d="M33 58V16M33 30l-9-7M33 40l10-8M33 48l-8-6" stroke="#0b2438" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
@@ -189,6 +194,17 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 </section>
 
 <style>
+.poster{position:relative;margin:14px 0 0;background:#fffcef;border-radius:22px;padding:10px 10px 14px;box-shadow:0 0 0 2px #80CD29,0 0 24px rgba(128,205,41,.35),0 14px 30px rgba(11,36,56,.18);transform:rotate(-1deg)}
+.poster img{display:block;width:100%;height:auto;border-radius:14px}
+.poster .pbadge{position:absolute;right:-6px;top:-12px;background:#0b2438;color:#a6e05a;font-weight:900;font-size:13px;letter-spacing:.08em;border-radius:999px;padding:7px 14px;box-shadow:0 0 0 2px #80CD29;transform:rotate(4deg)}
+.poster figcaption{font-size:14.5px;color:#3d4a52;margin:10px 4px 0;text-align:center;font-weight:600}
+.caphero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin-top:14px;background:radial-gradient(90% 90% at 15% 50%,rgba(128,205,41,.45),transparent 60%),linear-gradient(150deg,#163a57,#0b2438 70%);border-radius:22px;padding:16px 16px 16px 10px;color:#e8efe0;box-shadow:0 14px 30px rgba(11,36,56,.25)}
+.caphero img{width:96px;height:auto;transform:rotate(-12deg);filter:drop-shadow(0 14px 16px rgba(0,0,0,.5));animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:rotate(-8deg) translateY(-6px)}}
+#shop .card .im img[src*="box"],#pSheet .dimg img[src*="box"]{max-width:100%;width:100%;max-height:none}
+.caphero b{display:block;font-family:Lora,serif;font-size:24px;color:#fff;line-height:1.1}.caphero b em{color:#80CD29}
+.caphero span{display:block;font-size:14.5px;margin-top:6px;color:#c8d6c0}
+.caphero small{display:inline-block;margin-top:10px;background:#80CD29;color:#0b2438;font-weight:800;font-size:12px;border-radius:999px;padding:4px 10px}
 .wfc{padding:30px 16px 6px}
 .wfc .lead{color:var(--muted);margin-top:8px}
 .rz{display:flex;flex-direction:column;align-items:stretch;text-align:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:14px}
@@ -222,6 +238,10 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 <section class="wfc" id="wholefood">
   <div class="stp" data-step><span class="n">2</span><span class="t"><small>STEP TWO</small><b>Nourish</b></span></div>
   <h2 style="font-size:28px;margin-top:4px">Wholefood Concentrates</h2>
+  <div class="caphero">
+    <img src="media/capsule.png" alt="A capsule filled with whole foods" loading="lazy">
+    <div><b>Real food, <em>concentrated.</em></b><span>That's the idea behind every Mayaresa concentrate: a large amount of real food, with only the water removed, in a form you can take every day.</span><small>30+ organic foods</small></div>
+  </div>
   <p class="lead">A whole food concentrate is real, organic food with the water gently removed, so the nutrition of a large amount of food fits into a small tablet or powder. Each nutrient stays inside its original food, with the enzymes and minerals the body is used to receiving it with.</p>
   <div class="rz"><div class="rzimg"><figure><img src="media/grapes.png" alt="Fresh grapes"><figcaption>Whole food</figcaption></figure><b aria-hidden="true">→<small>water removed</small></b><figure><img src="media/raisins.png" alt="Raisins"><figcaption>Concentrate</figcaption></figure></div><span>Like a grape drying into a raisin: smaller, with nothing taken out and nothing artificial added.</span></div>
   <div class="vs">
@@ -543,11 +563,11 @@ const P=[
   desc:'Gallbladder Flush / Mucus Elimination. A two-day cleanse. Kit: 4 Fluid Flush, 1 Olive Formula and 1 Cell Detox (6 oz bottles).',
   use:'Days 1 and 2: lemon drink only (1½ cups fresh lemon juice in 2 litres of pure water, a little honey if desired). Day 1: Fluid Flush at 6 pm and 8 pm, Olive Formula at 10 pm. Day 2: Fluid Flush at 6 am and 8 am, Cell Detox at 8 pm. Repeat every 3 to 4 months.',
   blends:[['Fluid Flush × 4','Liver & gallbladder','Herbal cleanse in 6 oz bottles. Keep refrigerated.'],['Olive Formula × 1','Day 1, 10 pm','Shake well before drinking.'],['Cell Detox × 1','Day 2, 8 pm','Herbal cleanse for the deep tissues.']]},
- {id:'men',cat:'wfc',name:"Men's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/men_pack.webp'],who:'Adults & Young Adults (male)',usd:189,imgs:['img/men_label.webp','img/men_pack.webp'],regions:['us','gh'],
+ {id:'men',cat:'wfc',name:"Men's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/men_pack.webp'],who:'Adults & Young Adults (male)',usd:189,imgs:['media/boxM.png'],regions:['us','gh'],
   desc:'Five whole food tablets plus two capsules in each daily pack. Supports energy, stamina, strength and steady everyday wellbeing.',
   use:'Adults: 1 pack daily with breakfast; very active men may take 2 (breakfast and lunch). Ages 12–17: 1 pack daily with breakfast.',
   blends:[['B-Vitamin Foods','Energy','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Calcium Foods','Bones','Prion-free bovine bone meal, kale, collards, broccoli, carrot, celery seed, chia.'],['Vitamin C Foods','Immunity','Rose hips, orange, lemon, cranberry, apple, grapefruit, bell pepper.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.'],['Oil capsules','Omega-3s','Organic flaxseed oil and Norwegian cod liver oil.']]},
- {id:'women',cat:'wfc',name:"Women's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/women_pack.webp'],who:'Adults & Young Adults (female)',usd:189,imgs:['img/women_label.webp','img/women_pack.webp'],regions:['us','gh'],
+ {id:'women',cat:'wfc',name:"Women's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/women_pack.webp'],who:'Adults & Young Adults (female)',usd:189,imgs:['media/boxW.png'],regions:['us','gh'],
   desc:'The same five whole food tablets with capsules chosen for women. Supports energy, healthy bones, immunity and digestion.',
   use:'Adults: 1 pack daily with breakfast; very active women may take 2. Ages 12–17: 1 pack daily with breakfast. Pregnant, nursing or trying to conceive? Talk to Mayaresa first (cod liver oil contains vitamin A).',
   blends:[['B-Vitamin Foods','Energy','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Calcium Foods','Bones','Prion-free bovine bone meal, kale, collards, broccoli, carrot, celery seed, chia.'],['Vitamin C Foods','Immunity','Rose hips, orange, lemon, cranberry, apple, grapefruit, bell pepper.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.'],['Oil capsules','Omega-3s','Norwegian cod liver oil and non-GMO sunflower lecithin.']]},
