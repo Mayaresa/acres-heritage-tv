@@ -467,6 +467,7 @@ footer img{width:190px}footer .c{color:#f4efe3;font-size:14px}
 #pSheet .dimg{background:radial-gradient(65% 60% at 50% 45%,rgba(128,205,41,.6),rgba(128,205,41,0) 72%),linear-gradient(165deg,#163a57,#0b2438 75%);box-shadow:0 0 0 2px #80CD29,0 0 22px rgba(128,205,41,.45);padding:20px 16px 24px;position:relative;overflow:hidden}
 #pSheet .dimg .pair img{width:58%}#pSheet .dimg .pair img.pk{width:52%;margin-left:-18%;transform:rotate(6deg) translateY(6px)}
 #pSheet .price{color:#3d7a0e}
+#pSheet .inkit{margin:14px 0 6px}#pSheet .inkit .htv{margin-top:0}
 #pSheet .use{background:#0b2438;color:#e8efe0;border:0;border-left:6px solid #80CD29}#pSheet .use b{color:#a6e05a}
 #pSheet .blend{border:0;border-left:4px solid #80CD29;background:var(--card);border-radius:0 12px 12px 0;padding:10px 12px;margin-top:8px;box-shadow:0 4px 12px rgba(11,36,56,.06)}
 #pSheet .blend b small{background:#80CD29;color:#0b2438;border-radius:999px;padding:2px 9px;font-size:11.5px}
@@ -630,8 +631,9 @@ function change(id,d){cart[id]=Math.max(0,Math.min(50,(cart[id]||0)+d));if(!cart
 let openInfo=null,lastFocus=null;
 function open(s){lastFocus=document.activeElement;$('veil').classList.add('open');s.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>s.querySelector('[data-close]').focus(),50)}
 function closeAll(){openInfo=null;document.querySelectorAll('.sheet.open').forEach(s=>s.classList.remove('open'));$('veil').classList.remove('open');document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+const kitchen=()=>{const k=document.querySelector('.fon .htv');return k?'<div class="inkit">'+k.outerHTML+'</div>':''};
 function info(id){const p=P.find(x=>x.id===id);openInfo=id;$('pT').textContent=p.name;
-  $('pBody').innerHTML=`<div class="dimg">${pic(p)}</div><div class="price">${money(price(p))}<small>${esc(sub(p))}</small></div>${ced(price(p))}<p style="margin-top:8px">${esc(p.desc)}</p><div class="use"><b>How to use:</b> ${esc(p.use)}</div>${p.blends.map(b=>`<div class="blend"><b>${esc(b[0])}<small>${esc(b[1])}</small></b><p>${esc(b[2])}</p></div>`).join('')}<div style="margin-top:12px">${ctl(p)}</div>`;
+  $('pBody').innerHTML=`<div class="dimg">${pic(p)}</div><div class="price">${money(price(p))}<small>${esc(sub(p))}</small></div>${ced(price(p))}<p style="margin-top:8px">${esc(p.desc)}</p><div class="use"><b>How to use:</b> ${esc(p.use)}</div>${p.cat==='fonio'?kitchen():''}${p.blends.map(b=>`<div class="blend"><b>${esc(b[0])}<small>${esc(b[1])}</small></b><p>${esc(b[2])}</p></div>`).join('')}<div style="margin-top:12px">${ctl(p)}</div>`;
   if(!$('pSheet').classList.contains('open'))open($('pSheet'))}
 function checkout(){
   const gh=region==='gh',items=Object.entries(cart);
