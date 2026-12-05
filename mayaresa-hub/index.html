@@ -145,7 +145,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   <h2>The Mayaresa Detox</h2>
   <figure class="poster">
     <span class="pbadge">Why cleanse?</span>
-    <div class="neon" role="marquee" aria-label="It's time for a cleanse"><div class="neon-in"><div class="neon-run" aria-hidden="true"><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i></div></div></div>
+    <div class="neon" role="marquee" aria-label="It's time for a cleanse"><span class="bulbs" id="bulbs" aria-hidden="true"></span><div class="neon-in"><div class="neon-run" aria-hidden="true"><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i></div></div></div>
     <img src="media/detox-poster2.jpg" alt="Clean up the past" loading="lazy">
     <figcaption>Over time, waste can build up in the body. The Deep Tissue Cleanse is where every Mayaresa protocol begins.</figcaption>
   </figure>
@@ -195,17 +195,17 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 </section>
 
 <style>
-@property --na{syntax:"<angle>";inherits:false;initial-value:0deg}
-.neon{position:relative;padding:5px;border-radius:16px;margin-bottom:10px;isolation:isolate}
-.neon::before,.neon::after{content:"";position:absolute;inset:0;border-radius:inherit;background:conic-gradient(from var(--na),transparent 0deg,transparent 210deg,rgba(128,205,41,.35) 260deg,#80CD29 310deg,#d4ff8a 340deg,#ffffff 352deg,transparent 360deg);animation:orbit 3.2s linear infinite;z-index:-1}
-.neon::after{filter:blur(12px);opacity:1;inset:-3px}
-@keyframes orbit{to{--na:360deg}}
+.neon{position:relative;padding:11px;border-radius:18px;margin-bottom:10px}
+.bulbs{position:absolute;inset:0;pointer-events:none}
+.bulb{position:absolute;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:var(--c);box-shadow:0 0 4px 1px var(--c);opacity:.55;animation:chase 2.6s linear infinite}
+.bulb::before{content:"";position:absolute;left:50%;top:-3px;width:3px;height:3px;margin-left:-1.5px;background:#2b3a2b;border-radius:1px}
+@keyframes chase{0%{opacity:1;transform:scale(1.25);box-shadow:0 0 6px 2px var(--c),0 0 14px 4px var(--c)}12%{opacity:.55;transform:none;box-shadow:0 0 4px 1px var(--c)}100%{opacity:.55;transform:none;box-shadow:0 0 4px 1px var(--c)}}
 .neon-in{position:relative;overflow:hidden;background:#ff1a1a;border:4px solid #0d0d0d;border-radius:12px}
-.neon-run{display:flex;align-items:center;width:max-content;animation:mq 11s linear infinite}
+.neon-run{display:flex;align-items:center;width:max-content;animation:mq 16s linear infinite}
 .neon span{font-family:'Inter',sans-serif;font-weight:800;font-size:clamp(20px,6vw,27px);letter-spacing:.14em;color:#fff;white-space:nowrap;padding:9px 20px}
 .neon i{font-style:normal;color:#fff;font-size:16px;opacity:.85}
 @keyframes mq{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.neon-run,.neon::before,.neon::after{animation:none}}
+@media (prefers-reduced-motion:reduce){.neon-run,.bulb{animation:none}}
 .poster .pbadge{z-index:3}
 @media (prefers-reduced-motion:reduce){.neon-run{animation:none}.neon span{animation:none}}
 .poster{position:relative;margin:14px 0 0;background:#fffcef;border-radius:22px;padding:10px 10px 14px;box-shadow:0 0 0 2px #80CD29,0 0 24px rgba(128,205,41,.35),0 14px 30px rgba(11,36,56,.18);transform:rotate(-1deg)}
@@ -710,6 +710,10 @@ document.addEventListener('input',e=>{const m={fNm:'nm',fPh:'ph',fAd:'ad',fNt:'n
 document.addEventListener('change',e=>{if(e.target.id==='fPr'){personal=e.target.checked;link()}});
 $('veil').addEventListener('click',closeAll);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+const lights=()=>{const n=document.querySelector('.neon'),B=$('bulbs');if(!n||!B)return;const w=n.clientWidth,h=n.clientHeight,i=5.5,W=w-2*i,H=h-2*i,P=2*(W+H),N=Math.max(20,Math.round(P/17)),cols=['#ffc21a','#5fbf1f','#ff3b3b','#2f9cf0'];let out='';
+for(let k=0;k<N;k++){let d=k*P/N,x,y;if(d<W){x=i+d;y=i}else if(d<W+H){x=i+W;y=i+d-W}else if(d<2*W+H){x=i+W-(d-W-H);y=i+H}else{x=i;y=i+H-(d-2*W-H)}
+out+=`<i class="bulb" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px;--c:${cols[k%4]};animation-delay:${(-(k/N)*2.6).toFixed(2)}s"></i>`}B.innerHTML=out};
+lights();if('ResizeObserver' in window)new ResizeObserver(lights).observe(document.querySelector('.neon'));
 const stIO=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');stIO.unobserve(e.target)}}),{threshold:.6}):null;
 document.querySelectorAll('[data-step]').forEach(el=>stIO?stIO.observe(el):el.classList.add('in'));
 if(!region)$('gate').hidden=false;else{clean();render()}
