@@ -182,8 +182,11 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 <style>
 .wfc{padding:30px 16px 6px}
 .wfc .lead{color:var(--muted);margin-top:8px}
-.rz{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:14px}
-.rz svg{flex:none;width:120px;height:56px}.rz span{font-size:14.5px}
+.rz{display:flex;flex-direction:column;align-items:stretch;text-align:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:14px}
+.rzimg{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:6px;background:radial-gradient(60% 70% at 50% 50%,#eef8e2,transparent);border-radius:12px;padding:6px 4px}
+.rzimg figure{margin:0}.rzimg img{display:block;width:100%;max-height:130px;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.18))}
+.rzimg figcaption{font-weight:800;font-size:13px;margin-top:4px}
+.rzimg b{color:#4f8a14;font-size:28px;line-height:1;text-align:center}.rzimg b small{display:block;font-size:11px;color:var(--muted);font-weight:700;margin-top:2px}.rz span{font-size:14.5px}
 .vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
 .vs>div{border-radius:16px;padding:14px;font-size:14px}
 .vs .w{background:var(--navy);color:#dfe6ec}.vs .w b{color:var(--gold)}
@@ -211,7 +214,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   <div class="lab">Step two · Nourish</div>
   <h2 style="font-size:28px;margin-top:4px">Wholefood Concentrates</h2>
   <p class="lead">A whole food concentrate is real, organic food with the water gently removed, so the nutrition of a large amount of food fits into a small tablet or powder. Each nutrient stays inside its original food, with the enzymes and minerals the body is used to receiving it with.</p>
-  <div class="rz"><svg viewBox="0 0 120 56" aria-hidden="true"><g fill="#7a4a7c"><circle cx="16" cy="22" r="9"/><circle cx="30" cy="20" r="9"/><circle cx="23" cy="34" r="9"/><circle cx="37" cy="33" r="8"/></g><path d="M52 28h22M68 22l7 6-7 6" stroke="#80CD29" stroke-width="2.5" fill="none" stroke-linecap="round"/><g fill="#4a2b3c"><ellipse cx="94" cy="25" rx="8" ry="6"/><ellipse cx="106" cy="31" rx="7" ry="5.5"/><ellipse cx="96" cy="37" rx="7" ry="5"/></g></svg><span>Like a grape drying into a raisin: smaller, with nothing taken out and nothing artificial added.</span></div>
+  <div class="rz"><div class="rzimg"><figure><img src="media/grapes.png" alt="Fresh grapes"><figcaption>Whole food</figcaption></figure><b aria-hidden="true">→<small>water removed</small></b><figure><img src="media/raisins.png" alt="Raisins"><figcaption>Concentrate</figcaption></figure></div><span>Like a grape drying into a raisin: smaller, with nothing taken out and nothing artificial added.</span></div>
   <div class="vs">
     <div class="w"><b>Whole food concentrate</b><ul><li>Made from organic foods: liver, salmon, greens, sea vegetables, fruits</li><li>Nutrients come with their natural partners</li><li>Label reads like a grocery list</li><li>Gentle and easy to digest</li></ul></div>
     <div class="s"><b>Typical store multivitamin</b><ul><li>Vitamins and minerals made in a lab</li><li>Nutrients separated from their foods</li><li>Label reads like a chemistry list</li><li>"Natural" on the front doesn't say how it was made</li></ul></div>
@@ -258,6 +261,10 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .htv .big{position:absolute;left:12px;bottom:10px;background:#80CD29;color:#1d2a0c;border-radius:12px;padding:6px 12px;font-weight:900;font-size:28px;line-height:1}.htv .big small{display:block;font-size:12px;font-weight:800}
 .htv h3{font-size:22px;color:#fff}.htv p{color:#c9cfc3;font-size:15px}
 .htv ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}.htv li{display:flex;gap:8px;align-items:center;font-size:14.5px;font-weight:600}.htv li::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;background:#80CD29 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%231d2a0c' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.htv{text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .2s}.htv:hover{box-shadow:0 0 0 2px rgba(128,205,41,.5),0 0 30px rgba(128,205,41,.45),0 16px 34px rgba(0,0,0,.4)}.htv:active{transform:scale(.985)}
+.htv .play{position:absolute;left:50%;top:40%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:#FFF200;box-shadow:0 0 0 0 rgba(255,242,0,.6);animation:pp 1.8s infinite}
+.htv .play::after{content:"";position:absolute;left:24px;top:18px;border-left:20px solid #272727;border-top:13px solid transparent;border-bottom:13px solid transparent}
+@keyframes pp{70%{box-shadow:0 0 0 16px rgba(255,242,0,0)}100%{box-shadow:0 0 0 0 rgba(255,242,0,0)}}
 .htv-btn{display:flex;justify-content:center;align-items:center;gap:8px;background:#80CD29;color:#1d2a0c;text-decoration:none;font-weight:900;font-size:16px;border-radius:14px;padding:14px;min-height:54px;text-align:center}
 .basic{margin-top:16px;border-left:4px solid var(--gold);background:rgba(255,255,255,.05);border-radius:0 12px 12px 0;padding:12px 14px;font-size:15px}
 </style>
@@ -267,22 +274,23 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   <p class="lead">One of Africa's oldest cultivated grains, grown across the Sahel on dry soils with little water. It cooks in minutes, tastes mild and nutty, and fits any meal from breakfast porridge to dinner pilaf. It's our indigenous whole grain of choice for every Mayaresa protocol.</p>
   <div class="facts"><div><b>5 minutes</b>to cook on the stove</div><div><b>Gluten free</b>naturally, and vegan</div><div><b>Whole grain</b>with fiber and plant protein</div><div><b>Swap it in</b>for rice, quinoa or couscous</div></div>
   <div class="bags">
-    <div><svg viewBox="0 0 240 190" aria-hidden="true"><path d="M58 40C50 70 40 120 46 160c4 16 24 22 74 22s70-6 74-22c6-40-4-90-12-120Z" fill="#c8a978" stroke="#80CD29" stroke-width="2"/><path d="M58 40c22-10 102-10 124 0-10 8-114 8-124 0Z" fill="#b39262"/><rect x="74" y="88" width="92" height="56" rx="6" fill="#0b2438"/><text x="120" y="114" text-anchor="middle" font-family="Lora,serif" font-size="19" font-weight="700" fill="#f4efe3">FONIO</text><text x="120" y="132" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#80CD29">50 LB</text></svg><b>50 lb bag</b><span>United States · for families, churches and groups</span></div>
+    <div><img src="media/fonio-50lb.png" alt="Fonio 50 lb bag" loading="lazy"><b>50 lb bag</b><span>United States · for families, churches and groups</span></div>
     <div><img src="media/fonio-5kg.png" alt="DIM Fonio 5 kg bag" loading="lazy"><b>DIM Fonio, 5 kg</b><span>Ghana · natural whole grain superfood</span></div>
   </div>
   <p class="basic"><b>Basic fonio:</b> rinse 1 cup of fonio, add to 2 cups of boiling water with a pinch of salt, cover and simmer on low for 5 minutes. Rest 5 minutes covered, then fluff with a fork. Serves 4.</p>
-  <div class="htv">
+  <a class="htv" href="https://mayaresa.github.io/acres-heritage-tv/" target="_blank" rel="noopener" aria-label="Open The Fonio Kitchen on ACRES Heritage TV">
     <div class="fk"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 14h20v4a10 10 0 0 1-20 0z" fill="#80CD29"/><path d="M4 14h24" stroke="#FFF200" stroke-width="2.5" stroke-linecap="round"/><path d="M11 10c-2-3 2-5 0-8M16 10c-2-3 2-5 0-8M21 10c-2-3 2-5 0-8" stroke="#f4f6f1" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><span>THE FONIO KITCHEN</span></div>
     <div class="htv-top"><span class="live"><i></i>ON AIR</span><span class="ch">ACRES <b>HERITAGE</b> TV</span></div>
     <div class="htv-screen">
-      <svg viewBox="0 0 300 120" aria-hidden="true"><defs><radialGradient id="hg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#1a1a1a"/></radialGradient></defs><rect width="300" height="120" fill="url(#hg)"/><ellipse cx="150" cy="86" rx="70" ry="16" fill="#80CD29" opacity=".25"/><path d="M95 78c0 22 25 30 55 30s55-8 55-30z" fill="#f4f6f1"/><ellipse cx="150" cy="78" rx="55" ry="10" fill="#e9dcb4"/><g fill="#d9c58f"><circle cx="132" cy="76" r="2"/><circle cx="142" cy="79" r="2"/><circle cx="156" cy="75" r="2"/><circle cx="166" cy="79" r="2"/><circle cx="148" cy="73" r="2"/></g><g fill="#80CD29"><path d="M138 72c-3-6 0-10 4-11 0 5-1 8-4 11z"/><path d="M160 72c3-6 0-10-4-11 0 5 1 8 4 11z"/></g><g stroke="#f4f6f1" stroke-width="2" fill="none" opacity=".6" stroke-linecap="round"><path d="M135 58c-4-6 4-10 0-16"/><path d="M150 56c-4-6 4-10 0-16"/><path d="M165 58c-4-6 4-10 0-16"/></g><circle cx="150" cy="40" r="0"/><g transform="translate(250 22)"><circle r="16" fill="#FFF200"/><path d="M-5-8v16l13-8z" fill="#272727"/></g></svg>
+      <svg viewBox="0 0 300 120" aria-hidden="true"><defs><radialGradient id="hg" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#1a1a1a"/></radialGradient></defs><rect width="300" height="120" fill="url(#hg)"/><ellipse cx="150" cy="86" rx="70" ry="16" fill="#80CD29" opacity=".25"/><path d="M95 78c0 22 25 30 55 30s55-8 55-30z" fill="#f4f6f1"/><ellipse cx="150" cy="78" rx="55" ry="10" fill="#e9dcb4"/><g fill="#d9c58f"><circle cx="132" cy="76" r="2"/><circle cx="142" cy="79" r="2"/><circle cx="156" cy="75" r="2"/><circle cx="166" cy="79" r="2"/><circle cx="148" cy="73" r="2"/></g><g fill="#80CD29"><path d="M138 72c-3-6 0-10 4-11 0 5-1 8-4 11z"/><path d="M160 72c3-6 0-10-4-11 0 5 1 8 4 11z"/></g><g stroke="#f4f6f1" stroke-width="2" fill="none" opacity=".6" stroke-linecap="round"><path d="M135 58c-4-6 4-10 0-16"/><path d="M150 56c-4-6 4-10 0-16"/><path d="M165 58c-4-6 4-10 0-16"/></g><circle cx="150" cy="40" r="0"/></svg>
+      <span class="play" aria-hidden="true"></span>
       <span class="big">30+<small>fonio recipes</small></span>
     </div>
     <h3>Over 30 fonio recipes, all in one place</h3>
     <p>ACRES Heritage TV is our free video channel for fonio. Watch step-by-step recipe videos, from quick everyday dishes to family meals, so you always know what to cook with your bag.</p>
     <ul><li>Free to watch on your phone</li><li>Easy, family-size recipes</li><li>Order fonio right from the channel</li></ul>
-    <a class="htv-btn" href="https://mayaresa.github.io/acres-heritage-tv/" target="_blank" rel="noopener">Watch the recipes on ACRES Heritage TV <span aria-hidden="true">→</span></a>
-  </div>
+    <span class="htv-btn">Watch the recipes on ACRES Heritage TV <span aria-hidden="true">→</span></span>
+  </a>
 </section>
 
 <style>
@@ -301,20 +309,14 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 #shop .pair img{width:62%;filter:drop-shadow(0 12px 14px rgba(0,0,0,.5))}
 #shop .pair img.pk{width:55%;margin-left:-20%;transform:rotate(6deg) translateY(6px)}
 #shop .card .who{background:#80CD29;color:#0b2438;z-index:2;font-size:10.5px;padding:3px 8px}
-#shop .ced{display:block;font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.3;margin-top:-2px}.ced b{color:var(--ink);font-weight:800}
-#pSheet .ced{font-size:14px;margin:4px 0 0}.tot+.ced{text-align:right;font-size:14px}
-.card .pr{color:#3d7a0e}
+#shop .card .pr{color:#0b2438}
 #shop .card .add{background:#80CD29;color:#0b2438}
 #shop .card .step{background:#80CD29}#shop .card .step button{background:rgba(11,36,56,.12);color:#0b2438}#shop .card .step output{color:#0b2438}
 #shop .card.solo .im{aspect-ratio:auto}
 .card .inb{display:none}
 #shop .card .step output{font-size:18px}
-:root[data-theme=dark] #shop .ced{display:block;font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.3;margin-top:-2px}.ced b{color:var(--ink);font-weight:800}
-#pSheet .ced{font-size:14px;margin:4px 0 0}.tot+.ced{text-align:right;font-size:14px}
-.card .pr{color:#a6e05a}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #shop .ced{display:block;font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.3;margin-top:-2px}.ced b{color:var(--ink);font-weight:800}
-#pSheet .ced{font-size:14px;margin:4px 0 0}.tot+.ced{text-align:right;font-size:14px}
-.card .pr{color:#a6e05a}}
+:root[data-theme=dark] #shop .card .pr{color:#ffffff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #shop .card .pr{color:#ffffff}}
 .tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 16px 4px;scrollbar-width:none;position:sticky;top:calc(56px + env(safe-area-inset-top,0px));z-index:20;background:var(--bg)}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;min-height:42px}
@@ -341,7 +343,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:20px}
 </style>
 <section id="shop">
-  <div class="sec" style="padding-bottom:0"><div class="lab">Ready to order</div><h2>Shop the Hub</h2><p style="color:var(--muted);margin-top:6px">The Detox, our wholefood concentrates and fonio. Each 3-month multivitamin supply comes with a written protocol guide from Mayaresa.</p></div>
+  <div class="sec" style="padding-bottom:0"><div class="lab">Ready to order</div><h2>Shop the Hub</h2><p style="color:var(--muted);margin-top:6px">The Detox, our wholefood concentrates and fonio. Every multivitamin order comes with a written protocol guide from Mayaresa.</p></div>
   <div class="tabs" role="toolbar" aria-label="Filter products" id="tabs"></div>
   <div class="grid" id="grid"></div>
 </section>
@@ -502,7 +504,7 @@ footer img{width:190px}footer .c{color:#f4efe3;font-size:14px}
     <p class="g-tag">Detox. Multivitamin. Wholefoods</p>
     <div class="g-q"><h2>Where are you shopping from?</h2><p>We'll show prices, delivery and payment for your country.</p></div>
     <button class="g-opt" type="button" data-reg="us"><svg viewBox="0 0 60 60" aria-hidden="true"><defs><clipPath id="cu"><circle cx="30" cy="30" r="30"/></clipPath></defs><g clip-path="url(#cu)"><rect width="60" height="60" fill="#fff"/><g fill="#b22234"><rect y="0.00" width="60" height="4.62"/><rect y="9.23" width="60" height="4.62"/><rect y="18.46" width="60" height="4.62"/><rect y="27.69" width="60" height="4.62"/><rect y="36.92" width="60" height="4.62"/><rect y="46.15" width="60" height="4.62"/><rect y="55.38" width="60" height="4.62"/></g><rect width="28" height="32.3" fill="#3c3b6e"/><g fill="#fff"><circle cx="4" cy="4" r="1.1"/><circle cx="10" cy="4" r="1.1"/><circle cx="16" cy="4" r="1.1"/><circle cx="22" cy="4" r="1.1"/><circle cx="4" cy="10" r="1.1"/><circle cx="10" cy="10" r="1.1"/><circle cx="16" cy="10" r="1.1"/><circle cx="22" cy="10" r="1.1"/><circle cx="4" cy="16" r="1.1"/><circle cx="10" cy="16" r="1.1"/><circle cx="16" cy="16" r="1.1"/><circle cx="22" cy="16" r="1.1"/><circle cx="4" cy="22" r="1.1"/><circle cx="10" cy="22" r="1.1"/><circle cx="16" cy="22" r="1.1"/><circle cx="22" cy="22" r="1.1"/><circle cx="4" cy="28" r="1.1"/><circle cx="10" cy="28" r="1.1"/><circle cx="16" cy="28" r="1.1"/><circle cx="22" cy="28" r="1.1"/></g></g></svg><p><b>United States</b><span class="g-chips"><em>Prices in US $</em><em>Pay with Zelle</em></span></p><span class="g-go" aria-hidden="true">→</span></button>
-    <button class="g-opt" type="button" data-reg="gh"><svg viewBox="0 0 60 60" aria-hidden="true"><defs><clipPath id="cg"><circle cx="30" cy="30" r="30"/></clipPath></defs><g clip-path="url(#cg)"><rect width="60" height="20" fill="#ce1126"/><rect y="20" width="60" height="20" fill="#fcd116"/><rect y="40" width="60" height="20" fill="#006b3f"/><path d="M30 21.5l2.3 6.9h7.3l-5.9 4.3 2.3 6.9-6-4.3-5.9 4.3 2.3-6.9-5.9-4.3h7.2z" fill="#000"/></g></svg><p><b>Ghana</b><span class="g-chips"><em>US $ + Cedi Equivalent</em><em>Pay with MoMo</em></span></p><span class="g-go" aria-hidden="true">→</span></button>
+    <button class="g-opt" type="button" data-reg="gh"><svg viewBox="0 0 60 60" aria-hidden="true"><defs><clipPath id="cg"><circle cx="30" cy="30" r="30"/></clipPath></defs><g clip-path="url(#cg)"><rect width="60" height="20" fill="#ce1126"/><rect y="20" width="60" height="20" fill="#fcd116"/><rect y="40" width="60" height="20" fill="#006b3f"/><path d="M30 21.5l2.3 6.9h7.3l-5.9 4.3 2.3 6.9-6-4.3-5.9 4.3 2.3-6.9-5.9-4.3h7.2z" fill="#000"/></g></svg><p><b>Ghana</b><span class="g-chips"><em>Prices in GH₵</em><em>Pay with MoMo</em></span></p><span class="g-go" aria-hidden="true">→</span></button>
     <p class="g-foot">HEALING THE NATIONS</p>
   </div>
 </div>
@@ -519,26 +521,26 @@ const CFG={
   ghsPerUsd:12.60, // Cedi Equivalent rate: GH₵ per $1
 };
 const P=[
- {id:'detox',cat:'detox',name:'Mayaresa Detox',sub:'Deep Tissue Cleanse · 6 oz bottle kit',who:'Start here',usd:175,imgs:[],art:'detox',regions:['us','gh'],
+ {id:'detox',cat:'detox',name:'Mayaresa Detox',sub:'Deep Tissue Cleanse · 6 oz bottle kit',who:'Start here',usd:175,ghs:750,imgs:[],art:'detox',regions:['us','gh'],
   desc:'Gallbladder Flush / Mucus Elimination. A two-day cleanse. Kit: 4 Fluid Flush, 1 Olive Formula and 1 Cell Detox (6 oz bottles).',
   use:'Days 1 and 2: lemon drink only (1½ cups fresh lemon juice in 2 litres of pure water, a little honey if desired). Day 1: Fluid Flush at 6 pm and 8 pm, Olive Formula at 10 pm. Day 2: Fluid Flush at 6 am and 8 am, Cell Detox at 8 pm. Repeat every 3 to 4 months.',
   blends:[['Fluid Flush × 4','Liver & gallbladder','Herbal cleanse in 6 oz bottles. Keep refrigerated.'],['Olive Formula × 1','Day 1, 10 pm','Shake well before drinking.'],['Cell Detox × 1','Day 2, 8 pm','Herbal cleanse for the deep tissues.']]},
- {id:'men',cat:'wfc',name:"Men's Wholefood Multivitamin",sub:'3-month supply',who:'Adults & Young Adults (male)',usd:189,imgs:['img/men_label.webp','img/men_pack.webp'],regions:['us','gh'],
+ {id:'men',cat:'wfc',name:"Men's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/men_pack.webp'],who:'Adults & Young Adults (male)',usd:189,imgs:['img/men_label.webp','img/men_pack.webp'],regions:['us','gh'],
   desc:'Five whole food tablets plus two capsules in each daily pack. Supports energy, stamina, strength and steady everyday wellbeing.',
   use:'Adults: 1 pack daily with breakfast; very active men may take 2 (breakfast and lunch). Ages 12–17: 1 pack daily with breakfast.',
   blends:[['B-Vitamin Foods','Energy','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Calcium Foods','Bones','Prion-free bovine bone meal, kale, collards, broccoli, carrot, celery seed, chia.'],['Vitamin C Foods','Immunity','Rose hips, orange, lemon, cranberry, apple, grapefruit, bell pepper.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.'],['Oil capsules','Omega-3s','Organic flaxseed oil and Norwegian cod liver oil.']]},
- {id:'women',cat:'wfc',name:"Women's Wholefood Multivitamin",sub:'3-month supply',who:'Adults & Young Adults (female)',usd:189,imgs:['img/women_label.webp','img/women_pack.webp'],regions:['us','gh'],
+ {id:'women',cat:'wfc',name:"Women's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/women_pack.webp'],who:'Adults & Young Adults (female)',usd:189,imgs:['img/women_label.webp','img/women_pack.webp'],regions:['us','gh'],
   desc:'The same five whole food tablets with capsules chosen for women. Supports energy, healthy bones, immunity and digestion.',
   use:'Adults: 1 pack daily with breakfast; very active women may take 2. Ages 12–17: 1 pack daily with breakfast. Pregnant, nursing or trying to conceive? Talk to Mayaresa first (cod liver oil contains vitamin A).',
   blends:[['B-Vitamin Foods','Energy','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Calcium Foods','Bones','Prion-free bovine bone meal, kale, collards, broccoli, carrot, celery seed, chia.'],['Vitamin C Foods','Immunity','Rose hips, orange, lemon, cranberry, apple, grapefruit, bell pepper.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.'],['Oil capsules','Omega-3s','Norwegian cod liver oil and non-GMO sunflower lecithin.']]},
- {id:'kids',cat:'wfc',name:"Kids' Wholefood Powder",sub:'3-month supply',who:'Little ones 4–7',usd:95,imgs:['img/kids_label.webp','img/kids_pack.webp'],regions:['us','gh'],
+ {id:'kids',cat:'wfc',name:"Kids' Wholefood Powder",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/kids_pack.webp'],who:'Little ones 4–7',usd:95,imgs:['img/kids_label.webp','img/kids_pack.webp'],regions:['us','gh'],
   desc:'One level scoop a day, stirred into a drink or breakfast. No tablets to swallow. Supports growth, brain development and everyday energy.',
   use:'1 level scoop daily with breakfast, in 1–2 oz of water or juice, or in fonio porridge, oatmeal, applesauce or yogurt. An adult measures every scoop; store out of reach.',
   blends:[['B-Vitamin Foods','Growth','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.']]},
- {id:'fonio',cat:'fonio',name:'Fonio Grain, 50 lb bag',sub:'Plus shipping · about $7.96 per lb',who:'USA',usd:398,imgs:[],regions:['us'],solo:true,
+ {id:'fonio',cat:'fonio',name:'Fonio Grain, 50 lb bag',sub:'Plus shipping · about $7.96 per lb',who:'USA',usd:398,imgs:['media/fonio-50lb.png'],regions:['us'],solo:true,
   desc:"West Africa's ancient whole grain: naturally gluten free, cooks in 5 minutes, mild and nutty. Ideal for large families, churches and groups. Shipping is added and confirmed on WhatsApp.",
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]},
- {id:'fonio5',cat:'fonio',name:'DIM Fonio, 5 kg bag',sub:'Natural whole grain superfood · GH₵350 per bag',who:'Ghana',usd:350/12.60,cedi:350,imgs:['media/fonio-5kg.png'],regions:['gh'],solo:true,
+ {id:'fonio5',cat:'fonio',name:'DIM Fonio, 5 kg bag',sub:'Natural whole grain superfood',who:'Ghana',usd:null,ghs:350,imgs:['media/fonio-5kg.png'],regions:['gh'],solo:true,
   desc:'Gluten free and vegan. A natural whole grain superfood and a healthy alternative to rice, quinoa and couscous. Cooks in about 5 minutes.',
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]}
 ];
@@ -551,16 +553,18 @@ const sackSvg='<svg viewBox="0 0 240 190" style="width:80%"><path d="M58 40C50 7
 const lblB=(x,y,t1,t2,c)=>`<g transform="translate(${x} ${y})"><use href="#btl"/><rect x="8" y="112" width="84" height="8" fill="${c}"/><rect x="8" y="120" width="84" height="54" fill="#fff"/><text x="50" y="140" class="l1">${t1}</text><text x="50" y="157" class="l2" fill="${c}">${t2}</text><text x="50" y="169" class="l3">6 fl oz</text></g>`;
 const B='#3d63e0',O='#e08a0b',R='#d9342b';
 const detoxSvg='<svg class="bots six" viewBox="0 0 330 462" role="img" aria-label="Six-bottle detox kit">'+lblB(8,0,'FLUID','FLUSH',B)+lblB(115,0,'FLUID','FLUSH',B)+lblB(222,0,'FLUID','FLUSH',B)+lblB(8,236,'FLUID','FLUSH',B)+lblB(115,236,'OLIVE','FORMULA',O)+lblB(222,236,'CELL','DETOX',R)+'</svg>';
-const pic=p=>p.art==='detox'?detoxSvg:p.imgs.length>1?`<span class="pair"><img src="${p.imgs[0]}" alt="" loading="lazy"><img class="pk" src="${p.imgs[1]}" alt="" loading="lazy"></span>`:p.imgs.length?`<img src="${p.imgs[0]}" alt="" loading="lazy">`:sackSvg;
+const pic=p=>{const I=ims(p);return p.art==='detox'?detoxSvg:I.length>1?`<span class="pair"><img src="${I[0]}" alt="" loading="lazy"><img class="pk" src="${I[1]}" alt="" loading="lazy"></span>`:I.length?`<img src="${I[0]}" alt="" loading="lazy">`:sackSvg};
 const avail=p=>p.regions.includes(region);
-const price=p=>p.usd;
+const price=p=>region==='gh'?p.ghs:p.usd;
+const sub=p=>region==='gh'&&p.subGh?p.subGh:p.sub;
+const ims=p=>region==='gh'&&p.imgsGh?p.imgsGh:p.imgs;
 const fmt=n=>{n=Math.round(n*100)/100;return n.toLocaleString('en-US',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})};
-const money=n=>'$'+fmt(n);
+const money=n=>(region==='gh'?'GH₵':'$')+fmt(n);
 const cediAmt=n=>Math.round(n*CFG.ghsPerUsd*100)/100;
 const cedi=n=>'GH₵'+fmt(cediAmt(n));
-const ced=n=>region==='gh'?`<span class="ced"><b>${cedi(n)}</b> Cedi Equivalent</span>`:'';
-const both=n=>region==='gh'?money(n)+' (Cedi Equivalent '+cedi(n)+')':money(n);
-const imgOf=p=>p.imgs[0]||'';
+const ced=n=>'';
+const both=n=>money(n);
+const imgOf=p=>ims(p)[0]||'';
 function clean(){Object.keys(cart).forEach(k=>{const p=P.find(x=>x.id===k);if(!p||!avail(p)||cart[k]<1)delete cart[k]});store.set('cart',cart)}
 function count(){return Object.values(cart).reduce((a,b)=>a+b,0)}
 function total(){return Object.entries(cart).reduce((t,[k,q])=>t+price(P.find(p=>p.id===k))*q,0)}
@@ -570,7 +574,7 @@ function render(){
   $('regTxt').textContent=region==='gh'?'GH ₵':'US $';
     $('tabs').innerHTML=TABS.map(t=>`<button type="button" data-tab="${t[0]}" aria-pressed="${t[0]===tab}">${t[1]}</button>`).join('');
   const list=P.filter(p=>avail(p)&&(tab==='all'||p.cat===tab));
-  $('grid').innerHTML=list.length?list.map(p=>`<article class="card${p.solo?' solo':''}"><button class="im${p.art?' art':''}" type="button" data-info="${p.id}" aria-label="Details: ${esc(p.name)}">${pic(p)}<span class="who">${esc(p.who)}</span></button><div class="bd"><h3>${esc(p.name)}</h3><p class="sub">${esc(p.sub)}</p><button class="more" type="button" data-info="${p.id}">What's inside</button><div class="pr">${money(price(p))}</div>${ced(price(p))}${ctl(p)}</div></article>`).join(''):'<p class="empty">Nothing here for your country yet. Message us on WhatsApp.</p>';
+  $('grid').innerHTML=list.length?list.map(p=>`<article class="card${p.solo?' solo':''}"><button class="im${p.art?' art':''}" type="button" data-info="${p.id}" aria-label="Details: ${esc(p.name)}">${pic(p)}<span class="who">${esc(p.who)}</span></button><div class="bd"><h3>${esc(p.name)}</h3><p class="sub">${esc(sub(p))}</p><button class="more" type="button" data-info="${p.id}">What's inside</button><div class="pr">${money(price(p))}</div>${ced(price(p))}${ctl(p)}</div></article>`).join(''):'<p class="empty">Nothing here for your country yet. Message us on WhatsApp.</p>';
   payBox();cartBar();
   if($('cSheet').classList.contains('open'))checkout();
   if(openInfo)info(openInfo);
@@ -578,10 +582,10 @@ function render(){
 function payBox(){
   const gh=region==='gh';
   $('howPay').textContent=gh?'Mayaresa confirms your total and delivery in Accra, then you pay with Mobile Money.':'Mayaresa confirms your total and shipping, then you pay with Zelle.';
-  $('payBox').innerHTML=gh?`<div class="ttl"><b>Pay with Mobile Money</b><span class="badge">Ghana</span></div><div class="kv"><p><small>Account name</small><strong>${esc(CFG.momo.name)}</strong></p></div><div class="kv"><p><small>MoMo number</small><strong>${CFG.momo.number?esc(CFG.momo.number):'Sent with your order confirmation'}</strong></p>${CFG.momo.number?`<button class="cp" type="button" data-copy="${esc(CFG.momo.number)}">Copy</button>`:''}</div><p class="fine">Easy pickup or express delivery in Accra. Delivery cost depends on your location and is confirmed before you pay. Prices are in US dollars; pay the Cedi Equivalent by MoMo, at GH₵${CFG.ghsPerUsd.toFixed(2)} per $1.</p>`
+  $('payBox').innerHTML=gh?`<div class="ttl"><b>Pay with Mobile Money</b><span class="badge">Ghana</span></div><div class="kv"><p><small>Account name</small><strong>${esc(CFG.momo.name)}</strong></p></div><div class="kv"><p><small>MoMo number</small><strong>${CFG.momo.number?esc(CFG.momo.number):'Sent with your order confirmation'}</strong></p>${CFG.momo.number?`<button class="cp" type="button" data-copy="${esc(CFG.momo.number)}">Copy</button>`:''}</div><p class="fine">Easy pickup or express delivery in Accra. Delivery cost depends on your location and is confirmed before you pay. Prices are in Ghana cedis (GH₵).</p>`
   :`<div class="ttl"><b>Pay with Zelle</b><span class="badge">United States</span></div><div class="kv"><p><small>Zelle number</small><strong>${esc(CFG.zelle.number)}</strong></p><button class="cp" type="button" data-copy="${esc(CFG.zelle.number)}">Copy</button></div><div class="kv"><p><small>Name on Zelle</small><strong>${esc(CFG.zelle.name)}</strong></p></div><p class="fine">Shipping within the United States is confirmed on WhatsApp before you pay. Put your order number in the Zelle memo.</p>`;
 }
-function cartBar(){const n=count();$('cart').hidden=!n;$('cN').textContent=n;$('cV').innerHTML=money(total())+(region==='gh'?'<small style="display:block;font-size:11.5px;font-weight:700;opacity:.9">'+cedi(total())+'</small>':'');$('cS').textContent=n===1?'1 item · send on WhatsApp':n+' items · send on WhatsApp'}
+function cartBar(){const n=count();$('cart').hidden=!n;$('cN').textContent=n;$('cV').textContent=money(total());$('cS').textContent=n===1?'1 item · send on WhatsApp':n+' items · send on WhatsApp'}
 function bump(){const c=$('cart');c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump');setTimeout(()=>c.classList.remove('bump'),260)}
 function change(id,d){cart[id]=Math.max(0,Math.min(50,(cart[id]||0)+d));if(!cart[id])delete cart[id];store.set('cart',cart);render();if(d>0)bump()}
 /* sheets */
@@ -589,14 +593,14 @@ let openInfo=null,lastFocus=null;
 function open(s){lastFocus=document.activeElement;$('veil').classList.add('open');s.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>s.querySelector('[data-close]').focus(),50)}
 function closeAll(){openInfo=null;document.querySelectorAll('.sheet.open').forEach(s=>s.classList.remove('open'));$('veil').classList.remove('open');document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus()}
 function info(id){const p=P.find(x=>x.id===id);openInfo=id;$('pT').textContent=p.name;
-  $('pBody').innerHTML=`<div class="dimg">${pic(p)}</div><div class="price">${money(price(p))}<small>${esc(p.sub)}</small></div>${ced(price(p))}<p style="margin-top:8px">${esc(p.desc)}</p><div class="use"><b>How to use:</b> ${esc(p.use)}</div>${p.blends.map(b=>`<div class="blend"><b>${esc(b[0])}<small>${esc(b[1])}</small></b><p>${esc(b[2])}</p></div>`).join('')}<div style="margin-top:12px">${ctl(p)}</div>`;
+  $('pBody').innerHTML=`<div class="dimg">${pic(p)}</div><div class="price">${money(price(p))}<small>${esc(sub(p))}</small></div>${ced(price(p))}<p style="margin-top:8px">${esc(p.desc)}</p><div class="use"><b>How to use:</b> ${esc(p.use)}</div>${p.blends.map(b=>`<div class="blend"><b>${esc(b[0])}<small>${esc(b[1])}</small></b><p>${esc(b[2])}</p></div>`).join('')}<div style="margin-top:12px">${ctl(p)}</div>`;
   if(!$('pSheet').classList.contains('open'))open($('pSheet'))}
 function checkout(){
   const gh=region==='gh',items=Object.entries(cart);
   if(!items.length){$('cBody').innerHTML='<p class="fine" style="font-size:15px">Your basket is empty. Add the Detox or a multivitamin to get started.</p>';return}
   const f=id=>{const e=$(id);return e?e.value:''};
   const keep={nm:f('fNm'),ph:f('fPh'),ad:f('fAd'),nt:f('fNt')};
-  $('cBody').innerHTML=items.map(([k,q])=>{const p=P.find(x=>x.id===k);return `<div class="line">${p.imgs.length?`<img src="${imgOf(p)}" alt="">`:'<img alt="">'}<p><b>${esc(p.name)}</b><small>${money(price(p))} each${region==='gh'?' · '+cedi(price(p)):''}</small></p><div class="mini"><button type="button" data-dec="${k}" aria-label="One fewer">−</button><output>${q}</output><button type="button" data-inc="${k}" aria-label="One more">+</button></div></div>`}).join('')+
+  $('cBody').innerHTML=items.map(([k,q])=>{const p=P.find(x=>x.id===k);return `<div class="line">${p.imgs.length?`<img src="${imgOf(p)}" alt="">`:'<img alt="">'}<p><b>${esc(p.name)}</b><small>${money(price(p))} each</small></p><div class="mini"><button type="button" data-dec="${k}" aria-label="One fewer">−</button><output>${q}</output><button type="button" data-inc="${k}" aria-label="One more">+</button></div></div>`}).join('')+
   `<div class="tot"><span style="font-weight:700">Products total</span><b>${money(total())}</b></div>${ced(total())}<p class="fine">${gh?'Delivery cost is confirmed on WhatsApp before you pay.':'Shipping is confirmed on WhatsApp before you pay.'}</p>
   <div class="fld"><label for="fNm">Your name</label><input id="fNm" autocomplete="name"></div>
   <div class="fld"><label for="fPh">Your WhatsApp number</label><input id="fPh" type="tel" inputmode="tel" autocomplete="tel" placeholder="${gh?'e.g. 024 000 0000':'e.g. (704) 555-0100'}"></div>
@@ -617,13 +621,13 @@ function msg(){
   const L=['*MAYARESA HUB ORDER* · '+orderRef,'Country: '+(gh?'Ghana':'United States'),'','Name: '+v('fNm'),'WhatsApp: '+v('fPh')];
   if(gh)L.push(ghDel==='Pickup'?'Pickup (Accra)':'Delivery to: '+v('fAd'));else L.push('Ship to: '+v('fAd'));
   L.push('');Object.entries(cart).forEach(([k,q])=>{const p=P.find(x=>x.id===k);L.push('• '+p.name+' × '+q+' = '+both(price(p)*q))});
-  L.push('','*Products total: '+money(total())+'*');if(gh)L.push('*Cedi Equivalent: '+cedi(total())+'* (at GH₵'+CFG.ghsPerUsd.toFixed(2)+' per $1)');L.push(gh?'Payment: Mobile Money (MoMo)':'Payment: Zelle');
+  L.push('','*Products total: '+money(total())+'*');L.push(gh?'Payment: Mobile Money (MoMo)':'Payment: Zelle');
   if(v('fNt'))L.push('For: '+v('fNt'));if(personal)L.push('I would like a personal protocol.');
   L.push('','Please confirm my total and '+(gh?'delivery':'shipping')+'.');return L.join('\n');
 }
 function link(){const a=$('sendBtn');if(a)a.href='https://api.whatsapp.com/send?phone='+CFG.whatsapp+'&text='+encodeURIComponent(msg())}
 function sent(){
-  const gh=region==='gh',t=gh?money(total())+' (Cedi Equivalent '+cedi(total())+')':money(total()),r=orderRef;
+  const gh=region==='gh',t=money(total()),r=orderRef;
   $('cT').textContent='Order ready to send';
   $('cBody').innerHTML=`<div class="done"><div class="ok">✓</div><p>Your order number</p><p class="ref">${esc(r)}</p><p class="fine" style="font-size:14.5px">Press send in WhatsApp. Mayaresa will confirm your total of ${t} plus ${gh?'delivery':'shipping'}, then you pay.</p></div><div class="pay" style="margin-top:14px">${$('payBox').innerHTML}</div><button class="add" type="button" id="newOrder" style="margin-top:14px">Done, start a new basket</button><p class="fine" style="text-align:center;margin-top:10px">WhatsApp didn't open? Message +1 240 408 0158 with your order number.</p>`;
   cart={};store.set('cart',cart);orderRef=ref();cartBar();render();
