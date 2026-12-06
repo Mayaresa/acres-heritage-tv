@@ -820,7 +820,9 @@ if(al){const ik=inkOf(T,size);T.style.marginLeft='0px';const P=T.parentElement.g
 fitFF();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitFF);addEventListener('resize',fitFF);
 const stIO=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');stIO.unobserve(e.target)}}),{threshold:.6}):null;
 document.querySelectorAll('[data-step]').forEach(el=>stIO?stIO.observe(el):el.classList.add('in'));
-if(!region){$('gate').hidden=false;requestAnimationFrame(fitFF)}else{clean();render()}
+const goHash=()=>{const h=(location.hash||'').slice(1),el=h&&document.getElementById(h);if(el){const go=()=>el.scrollIntoView({block:'start'});setTimeout(go,60);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>setTimeout(go,60))}};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-reg]');if(t)goHash()});
+if(!region){$('gate').hidden=false;requestAnimationFrame(fitFF)}else{clean();render();goHash()}
 }
 </script>
 </body>
