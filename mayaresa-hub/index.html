@@ -547,7 +547,7 @@ footer img{width:190px}footer .c{color:#f4efe3;font-size:14px}
 .g-word{display:flex;justify-content:center;align-items:center;gap:9px}
 .g-word b{font-family:Lora,Georgia,serif;font-weight:700;font-size:clamp(28px,8.4vw,36px);letter-spacing:.14em;background:linear-gradient(180deg,#fff 35%,#cfe9b0);-webkit-background-clip:text;background-clip:text;color:transparent}
 .g-word span{background:#80CD29;color:#0b2438;font-weight:900;font-size:14px;letter-spacing:.2em;border-radius:7px;padding:5px 6px 5px 9px;box-shadow:0 0 16px rgba(128,205,41,.6)}
-.g-tag{margin-top:-19.5px;text-align:left}.g-tag .ff{display:inline-block;font-family:Lora,Georgia,serif;font-style:italic;font-weight:700;font-size:34px;line-height:1;color:#a6e05a;text-shadow:0 0 14px rgba(128,205,41,.45);white-space:nowrap}
+.g-tag{margin-top:-23px;text-align:left}.g-tag .ff{display:inline-block;font-family:Lora,Georgia,serif;font-style:italic;font-weight:700;font-size:34px;line-height:1;color:#a6e05a;text-shadow:0 0 14px rgba(128,205,41,.45);white-space:nowrap}
 .g-q{margin-top:12px}.g-q h2{font-size:clamp(25px,7vw,30px);color:#fff}.g-q p{color:#b9c7d6;font-size:15px;margin-top:6px}
 .g-opt{position:relative;display:flex;align-items:center;gap:14px;text-align:left;width:100%;border:1.5px solid rgba(128,205,41,.45);background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.03));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;border-radius:22px;padding:16px;min-height:96px;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:transform .2s,border-color .2s,box-shadow .2s;animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
 .g-opt+.g-opt{animation-delay:.12s}
@@ -708,7 +708,7 @@ document.addEventListener('click',e=>{
   else if('close' in ds){closeAll()}
   else if(ds.copy){const o=t.textContent;try{navigator.clipboard.writeText(ds.copy).then(()=>{t.textContent='Copied';setTimeout(()=>t.textContent=o,1500)},()=>{t.textContent='Hold to copy'})}catch(_){t.textContent='Hold to copy'}}
   else if(t.id==='cart'){$('cT').textContent='Your basket';checkout();open($('cSheet'))}
-  else if(t.id==='regBtn'){$('gate').hidden=false}
+  else if(t.id==='regBtn'){$('gate').hidden=false;requestAnimationFrame(fitFF)}
   else if(t.id==='newOrder'){closeAll()}
   else if(t.id==='sendBtn'){
     const nm=$('fNm'),ph=$('fPh'),ad=$('fAd'),need=[nm,ph];if(!(region==='gh'&&ghDel==='Pickup'))need.push(ad);
@@ -721,7 +721,10 @@ document.addEventListener('input',e=>{const m={fNm:'nm',fPh:'ph',fAd:'ad',fNt:'n
 document.addEventListener('change',e=>{if(e.target.id==='fPr'){personal=e.target.checked;link()}});
 $('veil').addEventListener('click',closeAll);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
-const fitFF=()=>{[['.bar .wm','.bar .ff'],['.g-word b','.g-tag .ff']].forEach(([a,b])=>{const A=document.querySelector(a),T=document.querySelector(b);if(!A||!T)return;const w=A.getBoundingClientRect().width;if(!w)return;T.style.fontSize='20px';const tw=T.getBoundingClientRect().width;if(tw)T.style.fontSize=(20*w/tw).toFixed(1)+'px';if(b==='.g-tag .ff'){T.style.marginLeft='0px';const P=T.parentElement.getBoundingClientRect();T.style.marginLeft=(A.getBoundingClientRect().left-P.left).toFixed(1)+'px'}})};
+const inkOf=(el,size)=>{const cs=getComputedStyle(el),c=document.createElement('canvas').getContext('2d');c.font=`${cs.fontStyle} ${cs.fontWeight} ${size}px ${cs.fontFamily}`;const t=c.measureText(el.textContent);return{l:t.actualBoundingBoxLeft,w:t.actualBoundingBoxLeft+t.actualBoundingBoxRight}};
+const fitFF=()=>{[['.bar .wm','.bar .ff',.0],['.g-word b','.g-tag .ff',1]].forEach(([a,b,al])=>{const A=document.querySelector(a),T=document.querySelector(b);if(!A||!T)return;const R=A.getBoundingClientRect();if(!R.width)return;
+const ls=parseFloat(getComputedStyle(A).letterSpacing)||0,target=R.width-ls;const i20=inkOf(T,20);if(!i20.w)return;const size=20*target/i20.w;T.style.fontSize=size.toFixed(2)+'px';
+if(al){const ik=inkOf(T,size);T.style.marginLeft='0px';const P=T.parentElement.getBoundingClientRect();T.style.marginLeft=(R.left-P.left+ik.l).toFixed(1)+'px'}})};
 fitFF();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitFF);addEventListener('resize',fitFF);
 const stIO=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');stIO.unobserve(e.target)}}),{threshold:.6}):null;
 document.querySelectorAll('[data-step]').forEach(el=>stIO?stIO.observe(el):el.classList.add('in'));
