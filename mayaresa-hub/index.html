@@ -367,6 +367,10 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .svc .allow{display:flex;align-items:center;gap:10px;line-height:1.3;background:#0b2438;color:#fff;border-radius:14px;padding:10px 12px;font-size:14px;font-weight:700}
 .svc .allow b{flex:none;color:#80CD29;font-size:17px}
 .svc .need{font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:9px}.svc .need b{color:var(--ink)}
+.sample{display:flex;align-items:center;gap:10px;text-decoration:none;border:1.5px solid #80CD29;background:rgba(128,205,41,.1);color:var(--ink);font-weight:800;font-size:15px;border-radius:14px;padding:11px 14px;min-height:48px}
+.sample svg{flex:none;width:22px;height:22px;fill:none;stroke:#4f8a14;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sample span{margin-left:auto;font-size:12px;font-weight:800;background:#80CD29;color:#0b2438;border-radius:999px;padding:3px 9px}
+.sample.soon{border-style:dashed;color:var(--muted);background:transparent;font-weight:700}.sample.soon svg{stroke:var(--muted)}
 .midflow{margin-top:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .midflow div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center;font-size:13px;color:var(--muted)}
 .midflow b{display:grid;place-items:center;width:30px;height:30px;margin:0 auto 6px;border-radius:50%;background:#80CD29;color:#0b2438;font-weight:900}
@@ -389,10 +393,11 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   <article class="svc">
     <div class="sh2"><span class="num">1</span><h3>Face Scan Health Check<small>VISERA remote health check</small></h3></div>
     <div class="bd2">
-      <p>A short scan of your face with your phone's camera gives a snapshot of your vital signs and health risks, with a nutrition &amp; lifestyle protocol to match.</p>
+      <p>A 1-minute scan of your face with your phone's camera gives a snapshot of your vital signs and health risks, with a nutrition &amp; lifestyle protocol to match.</p>
       <div class="chips2"><span>Wellness score</span><span>Blood pressure</span><span>Heart rate &amp; HRV</span><span>Breathing</span><span>Stroke risk</span><span>Heart attack risk</span><span>Cardiovascular risk</span><span>Mental stress</span><span>Skin age</span><span>BMI &amp; waist</span></div>
       <div class="allow"><b>Unlimited</b>scans all year: weekly, biweekly or monthly</div>
       <p class="need"><b>We'll need:</b> full name, email, phone number and date of birth.</p>
+      <a class="sample" href="https://mayaresa.github.io/acres-heritage-tv/mayaresa-hub/samples/mayaresa-id-sample.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>See a sample report<span>PDF ↗</span></a>
     </div>
   </article>
   <article class="svc">
@@ -402,6 +407,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
       <div class="chips2"><span>Macro nutrients</span><span>Digestion</span><span>Excesses</span><span>Minerals</span><span>Vitamins</span><span>Toxic metals</span><span>Glands</span><span>Metabolic balance</span></div>
       <div class="allow"><b>Up to 3</b>analyses a year</div>
       <p class="need"><b>We'll need:</b> full name and email address.</p>
+      <a class="sample" href="https://mayaresa.github.io/acres-heritage-tv/mayaresa-hub/samples/nutribody-sample.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>See a sample report<span>PDF ↗</span></a>
     </div>
   </article>
   <article class="svc">
@@ -411,6 +417,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
       <div class="chips2"><span>Medications</span><span>Supplements</span><span>Lab results</span><span>Medical reports</span></div>
       <div class="allow"><b>Up to 3</b>reviews a year</div>
       <p class="need"><b>We'll need:</b> photos or a list, sent on WhatsApp.</p>
+      <span class="sample soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Sample report coming soon</span>
     </div>
   </article>
   <div class="midflow">
@@ -419,7 +426,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
     <div><b>3</b><strong>Reports</strong>Within 24 hours of each completion</div>
   </div>
   <a class="midgo" href="#shop" data-goto="mid">Get MAYARESA ID in the Hub ↓</a>
-  <p class="middisc">For general wellness and education. Not a diagnosis or a substitute for your doctor. Mayaresa's information is checked and cross-checked against trusted sources.</p>
+  <p class="middisc">Sample reports use fictitious names. For general wellness and education. Not a diagnosis or a substitute for your doctor. Mayaresa's information is checked and cross-checked against trusted sources.</p>
 </section>
 
 <style>
@@ -680,7 +687,7 @@ const P=[
  {id:'fonio',cat:'fonio',name:'Fonio Grain, 50 lb bag',sub:'Plus shipping',who:'USA',usd:378,imgs:['media/fonio-50lb.png'],regions:['us'],solo:true,
   desc:"West Africa's ancient whole grain: naturally gluten free, cooks in 5 minutes, mild and nutty. Ideal for large families, churches and groups. Shipping is added and confirmed on WhatsApp.",
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]},
- {id:'mid',cat:'mid',name:'MAYARESA ID · 1-year membership',sub:'3 remote services · use anytime for 12 months',who:'Remote services',usd:150,ghs:null,imgs:['media/mid-phone.png'],regions:['us','gh'],solo:true,
+ {id:'mid',cat:'mid',name:'MAYARESA ID · 1-year membership',sub:'3 remote services · use anytime for 12 months',who:'Remote services',usd:150,ghs:950,imgs:['media/mid-phone.png'],regions:['us','gh'],solo:true,
   desc:'Face Scan Health Check (unlimited scans), Body Symptoms Analysis (up to 3 a year) and Medical Report & Medication Audit (up to 3 a year). Every report within 24 hours of completion.',
   use:'After you join, Mayaresa sends your face-scan link and questionnaire by email. Send medication photos or reports on WhatsApp whenever you need a review.',
   blends:[['Face Scan Health Check','Unlimited','Blood pressure, heart rate, stroke and heart attack risk, stress, skin age and more, with a nutrition & lifestyle protocol.'],['Body Symptoms Analysis','Up to 3 a year','Nutri-Body® Analysis questionnaire scored across 11 areas.'],['Medical Report & Medication Audit','Up to 3 a year','PDF report with recommendations.']]},
