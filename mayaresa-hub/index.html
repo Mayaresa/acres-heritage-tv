@@ -225,6 +225,32 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   <p class="middisc">Sample reports use fictitious names. For general wellness and education. Not a diagnosis or a substitute for your doctor. Mayaresa's information is checked and cross-checked against trusted sources.</p>
 </section>
 
+<style>
+.ac-opt{display:flex;align-items:center;gap:10px;margin:26px 0 0}
+.ac-opt span{flex:none;background:#0b2438;color:#80CD29;font-weight:900;font-size:11.5px;letter-spacing:.16em;border-radius:999px;padding:6px 12px}
+.ac-opt::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#80CD29,transparent)}
+.ac .dhead{background:linear-gradient(120deg,#0b2438 0%,#12314a 55%,#7a1f1a 85%,#b8322a 100%)}
+.ac .dhead b em{color:#ff8f7a;text-shadow:0 0 18px rgba(255,120,100,.4)}
+.ac .dhead .row span{background:#ff8f7a}
+.ac-pic{background:#fff;text-align:center;padding:14px 14px 6px}
+.ac-pic img{width:min(100%,360px);height:auto}
+.ac-rib{display:inline-block;margin-top:4px;background:#0b2438;color:#a6e05a;font-weight:900;font-size:12px;letter-spacing:.1em;border-radius:999px;padding:6px 14px}
+.ac-why{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.ac-why figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ac-why img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.ac-why figcaption{font-size:11.5px;line-height:1.3;padding:6px 7px 8px;color:var(--navy);font-weight:600}
+.ac-why figcaption i{font-style:normal;display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#b8322a;color:#fff;font-size:10px;font-weight:900;margin-right:4px}
+.ac-who{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ac-who span{border:1.5px solid var(--line);border-radius:999px;padding:5px 11px;font-size:13px;font-weight:700;color:var(--navy)}
+.ac-use{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.ac-use div{border-radius:14px;padding:10px;background:var(--c2);border-top:4px solid var(--c)}
+.ac-use small{display:block;font-size:10px;font-weight:900;letter-spacing:.12em;color:var(--c)}
+.ac-use b{display:block;font-family:Lora,serif;font-size:20px;color:var(--navy);line-height:1.1;margin:2px 0}
+.ac-use p{font-size:12px;line-height:1.35;color:var(--ink)}
+.ac-price{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;border:2px solid #80CD29;border-radius:16px;padding:10px 14px;background:#f6faef}
+.ac-price b{font-family:Lora,serif;font-size:30px;color:var(--navy)}
+.ac-price span{font-size:13px;color:var(--muted);line-height:1.35;text-align:right}
+</style>
 <section class="sec" id="detox">
   <div class="stp" data-step><span class="n">2</span><span class="t"><small>STEP TWO</small><b>Cleanse</b></span></div>
   <h2>The Mayaresa Detox</h2>
@@ -234,7 +260,8 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
     <img src="media/detox-poster2.jpg" alt="Clean up the past" loading="lazy">
     <figcaption>Over time, waste can build up in the body. The Deep Tissue Cleanse is where every Mayaresa protocol begins.</figcaption>
   </figure>
-  <article class="hero">
+  <div class="ac-opt"><span>CLEANSE OPTION 1 · DEEP TISSUE</span></div>
+  <article class="hero" style="margin-top:10px">
     <div class="dhead">
       <svg class="lf" viewBox="0 0 66 66" aria-hidden="true"><path d="M33 60C14 48 12 22 33 6c21 16 19 42 0 54z" fill="#80CD29" opacity=".9"/><path d="M33 58V16M33 30l-9-7M33 40l10-8M33 48l-8-6" stroke="#0b2438" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
       <span class="k"><i></i>GALLBLADDER FLUSH</span>
@@ -275,6 +302,35 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
         <li class="cd"><time>8 pm</time><span>Drink the whole bottle of <strong>CELL DETOX</strong></span><i></i></li></ol></div>
       <a class="full" href="media/Mayaresa-Detox-Guide.pdf" target="_blank" rel="noopener">Download the Detox Guide with the soup recipe (PDF)</a>
       <p class="cau">Pregnant or nursing, diabetic, on medication, or managing a kidney, liver or gallbladder condition? Message Mayaresa before you start so we can guide you.</p>
+    </div>
+  </article>
+
+  <div class="ac-opt"><span>CLEANSE OPTION 2 · FOR BLOOD FLOW</span></div>
+  <article class="hero ac" id="arterial" style="margin-top:10px">
+    <div class="dhead">
+      <svg class="lf" viewBox="0 0 66 66" aria-hidden="true"><path d="M33 58S8 43 8 24a12 12 0 0 1 25-5 12 12 0 0 1 25 5c0 19-25 34-25 34z" fill="#ff8f7a" opacity=".9"/><path d="M14 30h10l4-8 6 16 4-8h14" stroke="#0b2438" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="k"><i></i>RTRE · 25+ YEARS</span>
+      <b>ARTERIAL <em>CLEANSING</em></b>
+      <div class="row"><span>3-month package</span><small>3 bottles · 300 tablets each</small></div>
+    </div>
+    <div class="ac-pic"><img src="media/rtre-3.jpg" alt="Three bottles of RTRE by Rowland Formulas, a 3-month supply" loading="lazy"><br><span class="ac-rib">3 BOTTLES = 3 MONTHS</span></div>
+    <div class="bd">
+      <div><h3>Complete nourishment. Better blood flow.</h3><p style="color:var(--muted);margin-top:6px">RTRE provides complete supplemental nourishment to the body while specifically cleansing the arteries to enhance blood flow. For adults on medication, or managing blood pressure, blood sugar, prostate health or circulation.</p></div>
+      <div class="ac-why">
+        <figure><img src="media/art1.jpg" alt="An artery narrowed by plaque" loading="lazy"><figcaption><i>1</i>Plaque builds up in the artery</figcaption></figure>
+        <figure><img src="media/art2.jpg" alt="An artery blocked by a clot" loading="lazy"><figcaption><i>2</i>A clot can block blood flow</figcaption></figure>
+        <figure><img src="media/art3.jpg" alt="A blocked artery in the brain" loading="lazy"><figcaption><i>3</i>A stroke can occur</figcaption></figure>
+      </div>
+      <div class="ac-who"><span>Hypertension</span><span>Diabetes</span><span>Prostate issues</span><span>Circulation</span></div>
+      <div class="ac-use">
+        <div style="--c:#b8322a;--c2:#fdf3f1"><small>CLEANSING</small><b>10 a day</b><p>With meals: 4 breakfast, 3 lunch, 3 supper.</p></div>
+        <div style="--c:#a8802c;--c2:#fbf6ea"><small>HOW LONG</small><b>1 month</b><p>per 10 years of age (50 = 5 months).</p></div>
+        <div style="--c:#3f7f12;--c2:#eef6e2"><small>MAINTENANCE</small><b>6 a day</b><p>Plus one month a year at 10 a day.</p></div>
+      </div>
+      <div class="ac-price"><b>$395</b><span>3-month package · 3 bottles<br>United States</span></div>
+      <a class="add" href="#shop" data-goto="detox" style="display:block;text-align:center;text-decoration:none;background:#80CD29;color:#0b2438">Order Arterial Cleansing in the Hub ↓</a>
+      <a class="full" href="media/Mayaresa-Arterial-Cleansing-Protocol.pdf" target="_blank" rel="noopener">Download the Arterial Cleansing Protocol (PDF)</a>
+      <p class="cau">Before you start, send Mayaresa your medication list. Keep taking your prescribed medication. Not for use during pregnancy.</p>
     </div>
   </article>
 </section>
@@ -754,6 +810,10 @@ const P=[
   desc:'Gallbladder Flush / Mucus Elimination. A two-day cleanse. Kit: 4 Fluid Flush, 1 Olive Formula and 1 Cell Detox (6 oz bottles).',
   use:'Days 1 and 2: Detox Water (1½ cups fresh lemon juice in 2 litres of pure water, a little honey if desired) and the Mayaresa Detox Soup are your only food and fluids. Day 1: Fluid Flush at 6 pm and 8 pm, Olive Formula at 10 pm, then lie on your right side with knees drawn up for about 20 minutes. Day 2: Fluid Flush at 6 am and 8 am, Cell Detox at 8 pm. Repeat every 3 to 4 months.',
   blends:[['Fluid Flush × 4','Liver & gallbladder','Herbal cleanse in 6 oz bottles. Keep refrigerated.'],['Olive Formula × 1','Day 1, 10 pm','Shake well before drinking.'],['Cell Detox × 1','Day 2, 8 pm','Herbal cleanse for the deep tissues.']]},
+ {id:'rtre',cat:'detox',name:'Arterial Cleansing Protocol',sub:'RTRE · 3-month package (3 bottles)',who:'For blood flow',usd:395,imgs:['media/rtre-3.webp'],regions:['us'],
+  desc:'RTRE provides complete supplemental nourishment to the body while specifically cleansing the arteries to enhance blood flow. For adults on medication, or managing blood pressure, blood sugar, prostate health or circulation. Sold only as a 3-month package: 3 bottles of 300 tablets.',
+  use:'10 tablets a day with meals (4 breakfast, 3 lunch, 3 supper) for one month for every 10 years of age. Then 6 a day for maintenance, with one month a year at 10 a day. Send Mayaresa your medication list before you start. Not for use during pregnancy.',
+  blends:[['Vitamins','A, D3, E, C, B-complex','The full spectrum in every tablet.'],['Minerals','Magnesium, potassium, zinc','Plus selenium, chromium, calcium and more.'],['Amino acids & lipotropics','Choline, methionine, L-cysteine','With lemon bioflavonoids and antioxidants.']]},
  {id:'men',cat:'wfc',name:"Men's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/men_pack.webp'],who:'Adults & Young Adults (male)',usd:189,imgs:['media/boxM.png'],regions:['us','gh'],
   desc:'Five whole food tablets plus two capsules in each daily pack. Supports energy, stamina, strength and steady everyday wellbeing.',
   use:'Adults: 1 pack daily with breakfast; very active men may take 2 (breakfast and lunch). Ages 12–17: 1 pack daily with breakfast.',
@@ -773,7 +833,7 @@ const P=[
   desc:'Gluten free and vegan. A natural whole grain superfood and a healthy alternative to rice, quinoa and couscous. Cooks in about 5 minutes.',
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]}
 ];
-const TABS=[['all','All'],['mid','MAYARESA ID'],['detox','Detox'],['wfc','Wholefood Concentrates'],['fonio','Fonio']];
+const TABS=[['all','All'],['mid','MAYARESA ID'],['detox','Cleanse'],['wfc','Wholefood Concentrates'],['fonio','Fonio']];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k){try{return JSON.parse(localStorage.getItem('myrhub_'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('myrhub_'+k,JSON.stringify(v))}catch(e){}}};
