@@ -74,11 +74,105 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .jump a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;line-height:1.2;border-radius:12px;padding:9px 6px;min-height:48px;display:flex;align-items:center;justify-content:center}
 .jump .g{background:var(--gold);color:var(--navy)}.jump .o{border:1.5px solid rgba(244,239,227,.4);color:#f4efe3}
 </style>
+<style>
+/* ---- wow top ---- */
+.bar{background:linear-gradient(180deg,#071623,#0b2438);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom:0;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.bar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,#80CD29 20%,#e8cf8a 50%,#e63946 80%,transparent);background-size:200% 100%;animation:mhbarline 6s linear infinite}
+@keyframes mhbarline{to{background-position:-200% 0}}
+.bar .wm{background:linear-gradient(100deg,#fff 0 40%,#e9ffd0 48%,#fff 56% 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;animation:mhshine 5s ease-in-out infinite}
+@keyframes mhshine{0%,60%{background-position:100% 0}100%{background-position:-60% 0}}
+.logo{box-shadow:0 0 0 2.5px #80CD29,0 0 18px rgba(128,205,41,.7);animation:mhhalo 3.2s ease-in-out infinite}
+@keyframes mhhalo{50%{box-shadow:0 0 0 2.5px #80CD29,0 0 26px rgba(128,205,41,.95)}}
+.shopnow{box-shadow:0 0 0 0 rgba(128,205,41,.6);animation:mhping 2.6s ease-out infinite}
+@keyframes mhping{0%{box-shadow:0 0 0 0 rgba(128,205,41,.55)}70%,100%{box-shadow:0 0 0 12px rgba(128,205,41,0)}}
+.tv{padding-top:6px;background:radial-gradient(70% 40% at 50% 26%,rgba(128,205,41,.32),transparent 70%),radial-gradient(50% 30% at 88% 18%,rgba(230,57,70,.22),transparent 70%),radial-gradient(60% 40% at 8% 20%,rgba(232,207,138,.18),transparent 70%),linear-gradient(180deg,#071623 0%,#0b2438 55%,#0f2d46 100%)}
+.tv::after{display:none}
+.stage{position:relative;height:330px;margin:0 -16px;overflow:hidden}
+.stage .sky{position:absolute;inset:0;background-image:radial-gradient(1.4px 1.4px at 12% 18%,#fff8,transparent),radial-gradient(1.2px 1.2px at 32% 8%,#fff6,transparent),radial-gradient(1.6px 1.6px at 68% 14%,#cff5a6aa,transparent),radial-gradient(1.2px 1.2px at 84% 34%,#fff7,transparent),radial-gradient(1.4px 1.4px at 6% 56%,#e8cf8a99,transparent),radial-gradient(1.2px 1.2px at 92% 62%,#fff6,transparent),radial-gradient(1.6px 1.6px at 48% 4%,#fff8,transparent);animation:mhtwinkle 4s ease-in-out infinite alternate}
+@keyframes mhtwinkle{to{opacity:.45}}
+.stage .ring{position:absolute;left:50%;top:54%;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;background:conic-gradient(from 0deg,transparent,#80CD29 18%,transparent 34%,#e8cf8a 52%,transparent 66%,#e63946 82%,transparent);-webkit-mask:radial-gradient(closest-side,transparent 96%,#000 97%);mask:radial-gradient(closest-side,transparent 96%,#000 97%);animation:mhspin 14s linear infinite;opacity:.85}
+.stage .ring.r2{width:230px;height:230px;margin:-115px 0 0 -115px;animation-duration:22s;animation-direction:reverse;opacity:.5}
+@keyframes mhspin{to{transform:rotate(360deg)}}
+.stage .pulse{position:absolute;left:0;right:0;top:57%;height:60px;width:100%}
+.stage .pulse path{stroke-dasharray:640;stroke-dashoffset:640;animation:mhbeat 3.6s ease-in-out infinite}
+@keyframes mhbeat{40%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-640}}
+.stage .ped{position:absolute;left:50%;bottom:22px;width:250px;height:40px;margin-left:-125px;border-radius:50%;background:radial-gradient(closest-side,rgba(128,205,41,.55),rgba(128,205,41,.12) 60%,transparent);filter:blur(2px)}
+.it{position:absolute;bottom:40px;display:flex;flex-direction:column;align-items:center;animation:mhfloat 6s ease-in-out infinite}
+.it img{display:block;filter:drop-shadow(0 18px 18px rgba(0,0,0,.5))}
+.it .tg{margin-top:8px;font:800 11px/1 Inter,sans-serif;letter-spacing:.08em;color:#0b2438;background:#80CD29;border-radius:999px;padding:5px 9px;white-space:nowrap;box-shadow:0 0 14px rgba(128,205,41,.55)}
+.it .tg i{font-style:normal;display:inline-grid;place-items:center;width:15px;height:15px;border-radius:50%;background:#0b2438;color:#80CD29;font-size:9.5px;margin-right:5px}
+.it.i1{left:4%;bottom:52px;animation-delay:-1.5s}.it.i1 img{height:150px;transform:rotate(-8deg)}
+.it.i2{left:25%;bottom:86px;animation-delay:-3s;z-index:1}.it.i2 img{height:118px}.it.i2 .tg{background:#e63946;color:#fff;box-shadow:0 0 14px rgba(230,57,70,.6)}.it.i2 .tg i{color:#e63946}
+.it.i3{left:50%;margin-left:-38px;bottom:34px;z-index:3;animation-delay:0s}.it.i3 img{height:230px;transform:rotate(-4deg);filter:drop-shadow(0 24px 24px rgba(0,0,0,.55)) drop-shadow(0 0 24px rgba(128,205,41,.45))}
+.it.i4{right:4%;bottom:56px;animation-delay:-4.5s}.it.i4 img{height:140px;transform:rotate(6deg)}.it.i4 .tg{background:#e8cf8a}.it.i4 .tg i{color:#b8902f}
+@keyframes mhfloat{50%{transform:translateY(-10px)}}
+.tv .kick{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:2px}
+.tv .kick span{font:800 11px/1 Inter,sans-serif;letter-spacing:.16em;color:#cfe9b0;border:1px solid rgba(128,205,41,.45);background:rgba(128,205,41,.08);border-radius:999px;padding:7px 12px}
+.tv h1{text-align:center;margin-top:14px}
+.tv>p{text-align:center}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
+.trust div{text-align:center;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);padding:9px 4px}
+.trust b{display:block;font-family:Lora,serif;font-size:20px;color:#a6e05a;line-height:1}
+.trust small{display:block;font-size:10.5px;color:#b9c7d6;margin-top:4px;line-height:1.2}
+@media(min-width:520px){.stage{height:360px}.it.i3 img{height:250px}.it.i1 img{height:165px}.it.i4 img{height:155px}}
+
+/* bold & broad */
+.it .tg{position:relative;z-index:5}
+.it.i1{left:calc(50% - 192px);right:auto;bottom:70px}.it.i1 img{height:146px}
+.it.i2{left:calc(50% - 118px);bottom:118px}.it.i2 img{height:112px}
+.it.i3{left:50%;margin-left:-45px;bottom:30px}.it.i3 img{height:236px}
+.it.i4{left:calc(50% + 52px);right:auto;bottom:74px}.it.i4 img{height:132px}
+.tv h1{font-size:clamp(36px,10.4vw,56px);font-weight:700;letter-spacing:-.01em;line-height:1.02;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.tv h1 .cu{display:block}.tv h1 em{display:block;font-weight:600}
+.tv>p{font-size:17px;max-width:520px;margin-left:auto;margin-right:auto}
+.ready{max-width:620px;margin-left:auto;margin-right:auto}.trust,.jump{max-width:620px;margin-left:auto;margin-right:auto}
+.trust b{font-size:24px}
+@media(min-width:720px){
+ .app>.bar,.app>.tv{width:100vw;margin-left:calc(50% - 50vw);box-sizing:border-box}
+ .app>.bar{padding-left:max(24px,calc(50vw - 520px));padding-right:max(24px,calc(50vw - 520px))}
+ .bar .logo{width:58px;height:58px}.bar .logo img{width:42px;height:42px}
+ .bar .wm{font-size:30px}.bar .hub{font-size:15px}.bar .nm small{font-size:24px}
+ .shopnow{font-size:17px;padding:12px 26px}.reg{font-size:15px;padding:10px 16px}
+ .app>.tv{padding:10px max(24px,calc(50vw - 520px)) 46px}
+ .stage{height:520px;margin:0}
+ .stage .ring{width:470px;height:470px;margin:-235px 0 0 -235px}.stage .ring.r2{width:360px;height:360px;margin:-180px 0 0 -180px}
+ .stage .ped{width:520px;margin-left:-260px;height:60px}
+ .it.i1{left:calc(50% - 400px);bottom:90px}.it.i1 img{height:250px}
+ .it.i2{left:calc(50% - 235px);bottom:150px}.it.i2 img{height:190px}
+ .it.i3{margin-left:-70px;bottom:40px}.it.i3 img{height:380px}
+ .it.i4{left:calc(50% + 110px);bottom:96px}.it.i4 img{height:235px}
+ .it .tg{font-size:14px;padding:8px 14px}.it .tg i{width:19px;height:19px;font-size:11px}
+ .tv .kick span{font-size:13px;padding:9px 16px}
+ .tv h1{font-size:68px}.tv>p{font-size:19px;max-width:640px}
+ .trust b{font-size:30px}.trust small{font-size:12.5px}
+}
+@media (prefers-reduced-motion:reduce){.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
+
+@media(max-width:719px){
+ .it.i1{left:calc(50% - 190px);bottom:76px}.it.i1 img{height:122px}
+ .it.i2{left:calc(50% - 124px);bottom:120px}.it.i2 img{height:98px}
+ .it.i3 img{height:226px}
+ .it.i4{left:calc(50% + 50px);bottom:80px}.it.i4 img{height:120px}
+ .it .tg{font-size:10px;padding:5px 8px}
+}
+</style>
 <section class="tv" aria-label="Welcome">
+  <div class="stage" aria-hidden="true">
+    <div class="sky"></div>
+    <div class="ring"></div><div class="ring r2"></div>
+    <svg class="pulse" viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M0 30H120l12-18 14 36 14-40 12 22H400" fill="none" stroke="#80CD29" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg>
+    <div class="ped"></div>
+    <div class="it i1"><img src="media/mid-phone.png" alt=""><span class="tg"><i>1</i>KNOW</span></div>
+    <div class="it i2"><img src="media/rtre-bottle.png" alt=""><span class="tg"><i>2</i>CLEANSE</span></div>
+    <div class="it i3"><img src="media/capsule.png" alt=""><span class="tg"><i>3</i>NOURISH</span></div>
+    <div class="it i4"><img src="media/fonio-5kg.png" alt=""><span class="tg"><i>4</i>REAL FOOD</span></div>
+  </div>
+  <div class="kick"><span>FOOD &amp; FARMACY</span><span>US &amp; GHANA</span></div>
   <h1>Know your body, <span class="cu">clean up the past</span> <em>&amp; nourish yourself.</em></h1>
   <p>Four steps: know your body, cleanse, nourish and eat real food. Shop every step here and send your order to Mayaresa on WhatsApp.</p>
   <a class="ready" href="#shop"><span>Ready to shop?<small>Go straight to the order page</small></span><b aria-hidden="true">→</b></a>
-  <div class="jump"><a class="o" href="#mayaresa-id"><i>1</i>MAYARESA ID</a><a class="o" href="#detox"><i>2</i>The Detox</a><a class="o" href="#wholefood"><i>3</i>Concentrates</a><a class="o" href="#fonio"><i>4</i>Fonio Wholegrain</a><a class="wdj" href="#welldrobe" hidden><i>5</i>Welldrobe</a></div>
+  <div class="trust"><div><b>4</b><small>simple steps</small></div><div><b>30+</b><small>organic foods</small></div><div><b>25+</b><small>years of cleansing</small></div><div><b>1 tap</b><small>order on WhatsApp</small></div></div>
+  <div class="jump"><a class="o" href="#mayaresa-id"><i>1</i>MAYARESA ID</a><a class="o" href="#detox"><i>2</i>Cleanse</a><a class="o" href="#wholefood"><i>3</i>Concentrates</a><a class="o" href="#fonio"><i>4</i>Fonio Wholegrain</a><a class="wdj" href="#welldrobe" hidden><i>5</i>Welldrobe</a></div>
 </section>
 
 <style>
