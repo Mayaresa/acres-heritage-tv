@@ -56,7 +56,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 </style>
 <header class="bar">
   <a class="logo" href="#top" aria-label="Mayaresa Hub home"><img src="icon_dark.png" alt=""></a>
-  <div class="nm"><span class="wm">MAYARESA</span><span class="hub">HUB</span><span class="br"></span><small class="ff">Food &amp; Farmacy</small></div>
+  <div class="nm brand"><span class="wm">MAYARESA</span><span class="hub">HUB</span><span class="br"></span><span class="tagx"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15C3 12 2 6 8 1c6 5 5 11 0 14z" fill="#80CD29"/><path d="M8 14V5" stroke="#06131f" stroke-width="1.3" stroke-linecap="round"/></svg>FOOD<i>&amp;</i>FARMACY<svg viewBox="0 0 16 16" aria-hidden="true"><g transform="rotate(-40 8 8)"><rect x="2" y="5" width="12" height="6" rx="3" fill="#e8cf8a"/><path d="M8 5h3a3 3 0 0 1 0 6H8z" fill="#e63946"/></g></svg></span></div>
   <a class="shopnow" href="#shop">Shop</a>
   <button class="reg" id="regBtn" type="button" aria-label="Change country"><i></i><span id="regTxt">Choose</span></button>
 </header>
@@ -149,7 +149,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 
 /* cleanse duo */
 .duo{display:flex;align-items:flex-end}
-.duo img.cdx{margin-right:-6px;position:relative;z-index:0;transform:rotate(-7deg);filter:drop-shadow(0 14px 14px rgba(0,0,0,.5))}
+.duo img.cdx{margin-right:2px;position:relative;z-index:0;transform:rotate(-7deg);filter:drop-shadow(0 14px 14px rgba(0,0,0,.5))}
 .duo img+img{position:relative;z-index:1}
 .it.i2 .duo img{height:112px}
 @media(max-width:719px){.it.i1{left:calc(50% - 196px)}.it.i1 img{height:114px}.it.i2{left:calc(50% - 132px)}.it.i2 .duo img{height:96px}}
@@ -170,11 +170,23 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 @media(min-width:720px){.logo{width:64px;height:64px}.logo img{width:46px;height:46px}.bar .wm{font-size:36px}.bar .hub{font-size:17px;padding:6px 8px 6px 11px}.shopnow{font-size:18px;padding:13px 28px}}
 
 .it.i2 .duo img.cdx{height:96px}
-@media(max-width:719px){.it.i2 .duo img.cdx{height:82px;margin-right:-5px}}
-@media(min-width:720px){.it.i2 .duo img.cdx{height:160px;margin-right:-8px}}
+@media(max-width:719px){.it.i2 .duo img.cdx{height:84px;margin-right:1px}}
+@media(min-width:720px){.it.i2 .duo img.cdx{height:165px;margin-right:4px}}
 @media(max-width:420px){.bar{gap:7px;padding-left:10px;padding-right:10px}.logo{width:44px;height:44px}.logo img{width:32px;height:32px}.bar .nm{column-gap:6px;flex-wrap:wrap}.bar .wm{font-size:18px;letter-spacing:.08em}.bar .hub{font-size:10.5px;letter-spacing:.16em;padding:3px 4px 3px 6px}.shopnow{font-size:13.5px;padding:8px 12px}.reg{padding:6px 9px;font-size:12.5px}}
 @media(max-width:375px){.bar .wm{font-size:16px;letter-spacing:.05em}.bar .hub{font-size:9.5px}.logo{width:40px;height:40px}.logo img{width:29px;height:29px}.shopnow{padding:7px 10px;font-size:13px}}
 @media(max-width:380px){.it.i1{left:calc(50% - 180px)}.it.i1 img{height:104px}.it.i2{left:calc(50% - 124px)}.it.i2 .duo img{height:88px}.it.i2 .duo img.cdx{height:74px}}
+
+/* brand lockup redesign */
+.bar .brand{flex:1;display:flex;flex-wrap:wrap;align-items:center;column-gap:0;row-gap:4px;line-height:1}
+.bar .brand .wm{font-family:Lora,Georgia,serif;font-weight:700;font-size:28px;letter-spacing:.14em;background:linear-gradient(180deg,#ffffff 0%,#fff6dc 55%,#e8cf8a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;animation:none;filter:drop-shadow(0 2px 12px rgba(232,207,138,.35))}
+.bar .brand .hub{margin-left:10px;font-family:Inter,sans-serif;font-weight:900;font-size:14px;letter-spacing:.24em;color:#06131f;background:linear-gradient(135deg,#b9ec74,#80CD29 60%,#5fae16);padding:6px 12px 6px 12px;border-radius:4px 12px 12px 4px;position:relative;box-shadow:0 0 18px rgba(128,205,41,.7),inset 0 1px 0 rgba(255,255,255,.55)}
+.bar .brand .hub::before{content:"";position:absolute;left:-6px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#06131f;box-shadow:0 0 0 2px #80CD29}
+.bar .brand .tagx{display:inline-flex;align-items:center;gap:7px;padding-top:6px;margin-top:2px;border-top:1px solid;border-image:linear-gradient(90deg,#e8cf8a,rgba(128,205,41,.8),transparent) 1;font-family:Inter,sans-serif;font-weight:800;font-size:12px;letter-spacing:.32em;color:#cfeeb0}
+.bar .brand .tagx i{font-family:Lora,serif;font-style:italic;font-weight:700;font-size:16px;letter-spacing:0;color:#e8cf8a;margin:0 -2px}
+.bar .brand .tagx svg{width:14px;height:14px;flex:none}
+@media(max-width:420px){.bar .brand .wm{font-size:19px;letter-spacing:.1em}.bar .brand .hub{font-size:10px;letter-spacing:.18em;padding:4px 7px 4px 9px;margin-left:11px}.bar .brand .hub::before{width:6px;height:6px;margin-top:-3px;left:-4px}.bar .brand .tagx{font-size:8.6px;letter-spacing:.2em;gap:4px;padding-top:4px}.bar .brand .tagx i{font-size:12px}.bar .brand .tagx svg{width:11px;height:11px}}
+@media(max-width:375px){.bar .brand .wm{font-size:16.5px;letter-spacing:.07em}.bar .brand .hub{font-size:9px;padding:3px 6px 3px 8px}.bar .brand .tagx{font-size:7.6px;letter-spacing:.14em}}
+@media(min-width:720px){.bar .brand .wm{font-size:38px;letter-spacing:.16em}.bar .brand .hub{font-size:18px;padding:8px 16px;margin-left:14px}.bar .brand .tagx{font-size:14px;letter-spacing:.42em;gap:10px;padding-top:8px}.bar .brand .tagx i{font-size:20px}.bar .brand .tagx svg{width:18px;height:18px}}
 @media (prefers-reduced-motion:reduce){.logo::before,.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
 
 @media(max-width:719px){
