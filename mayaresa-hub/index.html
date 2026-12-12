@@ -860,10 +860,10 @@ const P=[
   desc:'One level scoop a day, stirred into a drink or breakfast. No tablets to swallow. Supports growth, brain development and everyday energy.',
   use:'1 level scoop daily with breakfast, in 1–2 oz of water or juice, or in fonio porridge, oatmeal, applesauce or yogurt. An adult measures every scoop; store out of reach.',
   blends:[['B-Vitamin Foods','Growth','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.']]},
- {id:'fonio',cat:'fonio',name:'Fonio Grain, 50 lb bag',sub:'Plus shipping',who:'USA',usd:378,imgs:['media/fonio-50lb.png'],regions:['us'],solo:true,
+ {id:'fonio',cat:'fonio',name:'Fonio Grain, 50 lb bag',sub:'Plus shipping',who:'USA',usd:378,imgs:['media/fonio-50lb.png'],regions:['us'],fill:true,
   desc:"West Africa's ancient whole grain: naturally gluten free, cooks in 5 minutes, mild and nutty. Ideal for large families, churches and groups. Shipping is added and confirmed on WhatsApp.",
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]},
- {id:'fonio5',cat:'fonio',name:'DIM Fonio, 5 kg bag',sub:'Natural whole grain superfood',who:'Ghana',usd:null,ghs:350,imgs:['media/fonio-5kg.png'],regions:['gh'],solo:true,
+ {id:'fonio5',cat:'fonio',name:'DIM Fonio, 5 kg bag',sub:'Natural whole grain superfood',who:'Ghana',usd:null,ghs:350,imgs:['media/fonio-5kg.png'],regions:['gh'],fill:true,
   desc:'Gluten free and vegan. A natural whole grain superfood and a healthy alternative to rice, quinoa and couscous. Cooks in about 5 minutes.',
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]}
 ];
@@ -898,7 +898,8 @@ function render(){
   $('regTxt').textContent=region==='gh'?'GH ₵':'US $';
     $('tabs').innerHTML=TABS.map(t=>`<button type="button" data-tab="${t[0]}" aria-pressed="${t[0]===tab}">${t[1]}</button>`).join('');
   const list=P.filter(p=>avail(p)&&(tab==='all'||p.cat===tab));
-  $('grid').innerHTML=list.length?list.map(p=>`<article class="card${p.solo?' solo':''}"><button class="im${p.art?' art':''}" type="button" data-info="${p.id}" aria-label="Details: ${esc(p.name)}">${pic(p)}<span class="who">${esc(p.who)}</span></button><div class="bd"><h3>${esc(p.name)}</h3><p class="sub">${esc(sub(p))}</p><button class="more" type="button" data-info="${p.id}">What's inside</button><div class="pr">${pm(p)}</div>${ced(price(p))}${ctl(p)}</div></article>`).join(''):'<p class="empty">Nothing here for your country yet. Message us on WhatsApp.</p>';
+  let _k=0;const _solo=list.map(p=>{if(p.solo)return true;const alone=p.fill&&_k%2===0&&list.filter(q=>!q.solo).indexOf(p)===list.filter(q=>!q.solo).length-1;if(!alone)_k++;return alone});
+  $('grid').innerHTML=list.length?list.map((p,_i)=>`<article class="card${_solo[_i]?' solo':''}"><button class="im${p.art?' art':''}" type="button" data-info="${p.id}" aria-label="Details: ${esc(p.name)}">${pic(p)}<span class="who">${esc(p.who)}</span></button><div class="bd"><h3>${esc(p.name)}</h3><p class="sub">${esc(sub(p))}</p><button class="more" type="button" data-info="${p.id}">What's inside</button><div class="pr">${pm(p)}</div>${ced(price(p))}${ctl(p)}</div></article>`).join(''):'<p class="empty">Nothing here for your country yet. Message us on WhatsApp.</p>';
   payBox();cartBar();
   if($('cSheet').classList.contains('open'))checkout();
   if(openInfo)info(openInfo);
