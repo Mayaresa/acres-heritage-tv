@@ -215,6 +215,20 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
  .it.i4{left:calc(50% + 122px);bottom:92px}.it.i4 img{height:185px}
  .it .tg{font-size:12.5px;padding:7px 12px}
 }
+
+/* fluid large layout: fills wider screens */
+@media(min-width:720px){
+ .stage{height:min(64vw,880px)}
+ .stage .ring{width:min(58vw,800px);height:min(58vw,800px);margin:calc(min(58vw,800px) / -2) 0 0 calc(min(58vw,800px) / -2)}
+ .stage .ring.r2{width:min(45vw,620px);height:min(45vw,620px);margin:calc(min(45vw,620px) / -2) 0 0 calc(min(45vw,620px) / -2)}
+ .stage .ped{width:min(62vw,860px);margin-left:calc(min(62vw,860px) / -2);height:min(6vw,80px)}
+ .it.i1{left:calc(50% - min(44vw,616px));bottom:min(12vw,168px)}.it.i1 img{height:min(28vw,392px)}
+ .it.i2{left:calc(50% - min(28vw,392px));bottom:min(19vw,266px)}.it.i2 .duo img{height:min(22vw,308px)}.it.i2 .duo img.cdx{height:min(24vw,336px)}
+ .it.i3{margin-left:max(-2vw,-28px);bottom:min(5vw,70px)}.it.i3 img{height:min(46vw,644px)}
+ .it.i4{left:calc(50% + min(18vw,252px));bottom:min(13vw,182px)}.it.i4 img{height:min(27vw,378px)}
+ .it .tg{font-size:min(1.6vw,20px);padding:min(.9vw,12px) min(1.6vw,22px)}.it .tg i{width:min(2.1vw,28px);height:min(2.1vw,28px);font-size:min(1.25vw,16px)}
+}
+@media(min-width:720px){.app>.tv .stage{margin-left:calc(-1 * max(24px,50vw - 520px));margin-right:calc(-1 * max(24px,50vw - 520px))}}
 @media (prefers-reduced-motion:reduce){.logo::before,.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
 
 </style>
