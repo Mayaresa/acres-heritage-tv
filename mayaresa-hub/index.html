@@ -226,6 +226,15 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 </section>
 
 <style>
+.cop{display:flex;align-items:center;gap:14px;margin:30px 0 0;padding:14px 16px;border-radius:18px;background:linear-gradient(110deg,#0b2438 0%,#12314a 70%,#2f6a12 100%);color:#fff;box-shadow:0 10px 24px rgba(11,36,56,.18);border-left:6px solid #80CD29}
+.cop .cn{flex:none;width:52px;height:52px;border-radius:50%;background:#80CD29;color:#0b2438;display:grid;place-items:center;font-family:Lora,serif;font-weight:700;font-size:30px;box-shadow:0 0 16px rgba(128,205,41,.55)}
+.cop p{display:grid;gap:1px}
+.cop small{font-size:11px;font-weight:900;letter-spacing:.18em;color:#a6e05a}
+.cop b{font-family:Lora,serif;font-size:clamp(22px,6.4vw,27px);line-height:1.1}
+.cop em{font-style:normal;font-size:13px;color:#cfdbe6}
+.cop.c2{background:linear-gradient(110deg,#0b2438 0%,#12314a 65%,#7a1f1a 100%);border-left-color:#ff8f7a}
+.cop.c2 .cn{background:#ff8f7a;box-shadow:0 0 16px rgba(255,143,122,.55)}
+.cop.c2 small{color:#ffb3a4}
 .ac-opt{display:flex;align-items:center;gap:10px;margin:26px 0 0}
 .ac-opt span{flex:none;background:#0b2438;color:#80CD29;font-weight:900;font-size:11.5px;letter-spacing:.16em;border-radius:999px;padding:6px 12px}
 .ac-opt::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#80CD29,transparent)}
@@ -260,7 +269,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
     <img src="media/detox-poster2.jpg" alt="Clean up the past" loading="lazy">
     <figcaption>Over time, waste can build up in the body. The Deep Tissue Cleanse is where every Mayaresa protocol begins.</figcaption>
   </figure>
-  <div class="ac-opt"><span>CLEANSE OPTION 1 · DEEP TISSUE</span></div>
+  <div class="cop"><span class="cn">1</span><p><small>CLEANSE OPTION 1</small><b>The Mayaresa Detox</b><em>Deep tissue · 2 days · start here</em></p></div>
   <article class="hero" style="margin-top:10px">
     <div class="dhead">
       <svg class="lf" viewBox="0 0 66 66" aria-hidden="true"><path d="M33 60C14 48 12 22 33 6c21 16 19 42 0 54z" fill="#80CD29" opacity=".9"/><path d="M33 58V16M33 30l-9-7M33 40l10-8M33 48l-8-6" stroke="#0b2438" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
@@ -305,7 +314,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
     </div>
   </article>
 
-  <div class="ac-opt"><span>CLEANSE OPTION 2 · FOR BLOOD FLOW</span></div>
+  <div class="cop c2"><span class="cn">2</span><p><small>CLEANSE OPTION 2</small><b>The Arterial Cleanse</b><em>For blood flow · 3 months</em></p></div>
   <article class="hero ac" id="arterial" style="margin-top:10px">
     <div class="dhead">
       <svg class="lf" viewBox="0 0 66 66" aria-hidden="true"><path d="M33 58S8 43 8 24a12 12 0 0 1 25-5 12 12 0 0 1 25 5c0 19-25 34-25 34z" fill="#ff8f7a" opacity=".9"/><path d="M14 30h10l4-8 6 16 4-8h14" stroke="#0b2438" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
