@@ -146,7 +146,36 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
  .tv h1{font-size:68px}.tv>p{font-size:19px;max-width:640px}
  .trust b{font-size:30px}.trust small{font-size:12.5px}
 }
-@media (prefers-reduced-motion:reduce){.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
+
+/* cleanse duo */
+.duo{display:flex;align-items:flex-end}
+.duo img.cdx{margin-right:-6px;position:relative;z-index:0;transform:rotate(-7deg);filter:drop-shadow(0 14px 14px rgba(0,0,0,.5))}
+.duo img+img{position:relative;z-index:1}
+.it.i2 .duo img{height:112px}
+@media(max-width:719px){.it.i1{left:calc(50% - 196px)}.it.i1 img{height:114px}.it.i2{left:calc(50% - 132px)}.it.i2 .duo img{height:96px}}
+@media(min-width:720px){.it.i2{left:calc(50% - 262px)}.it.i2 .duo img{height:190px}}
+/* header makeover */
+.bar{padding-top:calc(12px + env(safe-area-inset-top,0px));padding-bottom:12px;gap:12px;background:radial-gradient(60% 140% at 12% 0%,rgba(128,205,41,.22),transparent 60%),radial-gradient(50% 160% at 95% 0%,rgba(230,57,70,.16),transparent 60%),linear-gradient(180deg,#06131f,#0b2438)}
+.logo{position:relative;width:54px;height:54px;background:#fff;box-shadow:0 0 22px rgba(128,205,41,.6);animation:none}
+.logo::before{content:"";position:absolute;inset:-4px;border-radius:50%;background:conic-gradient(#80CD29,#e8cf8a,#e63946,#80CD29);z-index:-1;animation:mhspin 8s linear infinite}
+.logo img{width:40px;height:40px}
+.bar .nm{row-gap:5px;column-gap:9px}
+.bar .wm{font-weight:700;font-size:27px;letter-spacing:.16em;text-shadow:none;filter:drop-shadow(0 2px 10px rgba(166,224,90,.35))}
+.bar .hub{font-size:14px;font-weight:900;letter-spacing:.22em;padding:5px 7px 5px 9px;border-radius:8px;background:linear-gradient(135deg,#a6e05a,#80CD29 55%,#5fae16);color:#06131f;box-shadow:0 0 16px rgba(128,205,41,.75),inset 0 1px 0 rgba(255,255,255,.5)}
+.bar .nm small{font-style:italic;font-weight:700;background:linear-gradient(90deg,#e8cf8a,#a6e05a);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 8px rgba(232,207,138,.3))}
+.shopnow{font-size:15px;font-weight:900;padding:10px 18px;background:linear-gradient(135deg,#a6e05a,#80CD29);color:#06131f}
+.reg{background:rgba(255,255,255,.08)}
+@media(max-width:420px){.bar{gap:8px}.logo{width:46px;height:46px}.logo img{width:34px;height:34px}.bar .wm{font-size:19px;letter-spacing:.1em}.bar .hub{font-size:11.5px;padding:3px 5px 3px 7px;border-radius:6px}.shopnow{font-size:14px;padding:9px 13px}}
+@media(max-width:385px){.bar .wm{font-size:17px;letter-spacing:.07em}.logo{width:42px;height:42px}.logo img{width:30px;height:30px}.bar .hub{font-size:10.5px}}
+@media(min-width:720px){.logo{width:64px;height:64px}.logo img{width:46px;height:46px}.bar .wm{font-size:36px}.bar .hub{font-size:17px;padding:6px 8px 6px 11px}.shopnow{font-size:18px;padding:13px 28px}}
+
+.it.i2 .duo img.cdx{height:96px}
+@media(max-width:719px){.it.i2 .duo img.cdx{height:82px;margin-right:-5px}}
+@media(min-width:720px){.it.i2 .duo img.cdx{height:160px;margin-right:-8px}}
+@media(max-width:420px){.bar{gap:7px;padding-left:10px;padding-right:10px}.logo{width:44px;height:44px}.logo img{width:32px;height:32px}.bar .nm{column-gap:6px;flex-wrap:wrap}.bar .wm{font-size:18px;letter-spacing:.08em}.bar .hub{font-size:10.5px;letter-spacing:.16em;padding:3px 4px 3px 6px}.shopnow{font-size:13.5px;padding:8px 12px}.reg{padding:6px 9px;font-size:12.5px}}
+@media(max-width:375px){.bar .wm{font-size:16px;letter-spacing:.05em}.bar .hub{font-size:9.5px}.logo{width:40px;height:40px}.logo img{width:29px;height:29px}.shopnow{padding:7px 10px;font-size:13px}}
+@media(max-width:380px){.it.i1{left:calc(50% - 180px)}.it.i1 img{height:104px}.it.i2{left:calc(50% - 124px)}.it.i2 .duo img{height:88px}.it.i2 .duo img.cdx{height:74px}}
+@media (prefers-reduced-motion:reduce){.logo::before,.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
 
 @media(max-width:719px){
  .it.i1{left:calc(50% - 190px);bottom:76px}.it.i1 img{height:122px}
@@ -163,7 +192,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
     <svg class="pulse" viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M0 30H120l12-18 14 36 14-40 12 22H400" fill="none" stroke="#80CD29" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg>
     <div class="ped"></div>
     <div class="it i1"><img src="media/mid-phone.png" alt=""><span class="tg"><i>1</i>KNOW</span></div>
-    <div class="it i2"><img src="media/rtre-bottle.png" alt=""><span class="tg"><i>2</i>CLEANSE</span></div>
+    <div class="it i2"><div class="duo"><img class="cdx" src="media/cell-detox.png" alt=""><img src="media/rtre-bottle.png" alt=""></div><span class="tg"><i>2</i>CLEANSE</span></div>
     <div class="it i3"><img src="media/capsule.png" alt=""><span class="tg"><i>3</i>NOURISH</span></div>
     <div class="it i4"><img src="media/fonio-5kg.png" alt=""><span class="tg"><i>4</i>REAL FOOD</span></div>
   </div>
