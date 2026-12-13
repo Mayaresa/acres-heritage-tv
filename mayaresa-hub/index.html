@@ -434,6 +434,8 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .cop small{font-size:11px;font-weight:900;letter-spacing:.18em;color:#a6e05a}
 .cop b{font-family:Lora,serif;font-size:clamp(22px,6.4vw,27px);line-height:1.1}
 .cop em{font-style:normal;font-size:13px;color:#cfdbe6}
+.solo{margin:12px 0 0;padding:14px 16px;border-radius:18px;background:var(--card);border:2px solid #80CD29;box-shadow:0 8px 20px rgba(128,205,41,.15)}.solo .so-k{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.2em;background:#0b2438;color:#80CD29;border-radius:999px;padding:5px 11px}.solo b{display:block;font-size:22px;margin:8px 0 4px;color:var(--ink)}.solo p{margin:0;color:var(--muted);font-size:14.5px}
+.solo-buy{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;margin-top:14px;border:0;border-radius:16px;padding:15px 18px;background:#80CD29;color:#0b2438;font-weight:900;font-size:16px;text-align:left;cursor:pointer;box-shadow:0 10px 24px rgba(128,205,41,.35)}.solo-buy b{flex:none;width:36px;height:36px;border-radius:50%;background:#0b2438;color:#80CD29;display:grid;place-items:center}
 .cop.c2{background:linear-gradient(110deg,#0b2438 0%,#12314a 65%,#7a1f1a 100%);border-left-color:#ff8f7a}
 .cop.c2 .cn{background:#ff8f7a;box-shadow:0 0 16px rgba(255,143,122,.55)}
 .cop.c2 small{color:#ffb3a4}
@@ -485,6 +487,16 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 <section class="sec" id="detox">
   <div class="stp" data-step><span class="n">2</span><span class="t"><small>STEP TWO</small><b>Cleanse</b></span></div>
 <style>
+.fbtn{display:grid;gap:10px;width:100%;margin:4px 0 6px;padding:16px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);text-align:left;cursor:pointer;box-shadow:0 8px 22px rgba(11,36,56,.08)}
+.fbtn .ft{font-size:16px;line-height:1.4;font-weight:600}
+.fbtn .fi{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 10px;background:#0b2438;color:#fff;border-radius:14px;padding:10px 14px}
+.fbtn .fo,.fbtn .fc{font-weight:900;font-size:15px;color:#80CD29}.fbtn .fc{display:none}
+.fbtn small{grid-column:1;font-size:12.5px;color:#c9d6e0}
+.fbtn i{grid-row:1/3;grid-column:2;font-style:normal;width:34px;height:34px;border-radius:50%;background:#80CD29;color:#0b2438;display:grid;place-items:center;font-weight:900;transition:transform .3s;animation:mhfb 2.2s ease-in-out infinite}
+@keyframes mhfb{50%{transform:translateY(3px)}}
+.fbtn[aria-expanded=true] .fo{display:none}.fbtn[aria-expanded=true] .fc{display:inline}.fbtn[aria-expanded=true] small{display:none}.fbtn[aria-expanded=true] i{transform:rotate(180deg);animation:none}.fbtn[aria-expanded=true] .ft{display:none}
+.fbtn[aria-expanded=true]{padding:8px;background:none;border:0;box-shadow:none}
+@media (prefers-reduced-motion:reduce){.fbtn i{animation:none}}
 .ssn{margin:4px 0 22px;border-radius:26px;overflow:hidden;background:radial-gradient(120% 80% at 0% 0%,#1f4f2a 0%,#0b2438 55%),#0b2438;color:#fff;box-shadow:0 18px 40px rgba(11,36,56,.28);position:relative;isolation:isolate}
 .ssn::before{content:"";position:absolute;inset:-40% -30% auto auto;width:80%;height:120%;background:conic-gradient(from 200deg,#5fb8ff33,#80CD2944,#ffb02033,#e8743b44,#5fb8ff33);filter:blur(40px);z-index:-1;animation:mhspin 26s linear infinite}
 .ssn-h{padding:22px 18px 6px;text-align:center}
@@ -548,7 +560,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   <div class="ssn-g" id="ssnG"></div>
   <div class="ssn-p">
     <div><i>1</i><span><b>A whole month</b>Do your 2-day Detox any time that month.</span></div>
-    <div><i>2</i><span><b>Free 15-min consultation</b>Optional, with Nana, during your season.</span></div>
+    <div><i>2</i><span><b>Free 15-min consultation</b>Optional, with Mayaresa, during your season.</span></div>
     <div><i>3</i><span><b>Private Season Room</b>Guide video and updates, by code.</span></div>
     <div><i>4</i><span><b>Then nourish</b>Rebuild with wholefood multivitamins.</span></div>
   </div>
@@ -561,6 +573,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
     <figcaption><b class="why">Why cleanse?</b>Over time, waste can build up in the body. The Deep Tissue Cleanse is where every Mayaresa protocol begins.</figcaption>
   </figure>
   <div class="cop"><span class="cn">1</span><p><small>CLEANSE OPTION 1</small><b>The Mayaresa Detox</b><em>Deep tissue · 2 days · start here</em></p></div>
+  <div class="solo"><span class="so-k">WANT TO GO SOLO?</span><b>Cleanse at your convenience.</b><p>No season needed. Read the 2-day protocol below, then order your kit and start whenever it suits you.</p></div>
   <article class="hero" style="margin-top:10px">
     <div class="dhead">
       <svg class="lf" viewBox="0 0 66 66" aria-hidden="true"><path d="M33 60C14 48 12 22 33 6c21 16 19 42 0 54z" fill="#80CD29" opacity=".9"/><path d="M33 58V16M33 30l-9-7M33 40l10-8M33 48l-8-6" stroke="#0b2438" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
@@ -602,6 +615,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
         <li class="cd"><time>8 pm</time><span>Drink the whole bottle of <strong>CELL DETOX</strong></span><i></i></li></ol></div>
       <a class="full" href="media/Mayaresa-Detox-Guide.pdf" target="_blank" rel="noopener">Download the Detox Guide with the soup recipe (PDF)</a>
       <p class="cau">Pregnant or nursing, diabetic, on medication, or managing a kidney, liver or gallbladder condition? Message Mayaresa before you start so we can guide you.</p>
+      <button type="button" class="solo-buy" data-inc="detox" data-goshop>Going solo? Add the Detox kit to my basket <b aria-hidden="true">→</b></button>
     </div>
   </article>
 
@@ -929,6 +943,7 @@ body #shop .card .pr{color:#ffffff}
 .ced{display:block;font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.3;margin-top:-2px}.ced b{color:var(--ink);font-weight:800}
 #pSheet .ced{font-size:14px;margin:4px 0 0}.tot+.ced{text-align:right;font-size:14px}
 .card .pr{font-family:Lora,serif;font-weight:700;font-size:20px;margin-top:auto;white-space:nowrap}
+.psum{list-style:none;margin:6px 0 10px;padding:0;display:grid;gap:7px}.psum li{position:relative;padding:8px 10px 8px 30px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:13px;line-height:1.3;color:#c9d6e0}.psum li::before{content:"✓";position:absolute;left:9px;top:8px;width:15px;height:15px;border-radius:50%;background:#80CD29;color:#0b2438;font-weight:900;font-size:10px;display:grid;place-items:center}.psum b{display:block;color:#fff;font-size:14px}.psum li.pz{background:none;border:0;padding:2px 0 0;color:#9fdc55;font-weight:700}.psum li.pz::before{display:none}
 .card .more{border:0;background:none;padding:0;text-align:left;font-size:13px;font-weight:700;color:var(--golddeep);text-decoration:underline;min-height:28px}
 .card .add,.card .step{min-height:46px;border-radius:12px;font-size:15px;padding:10px}.card .step{padding:4px}.card .step button{width:38px;height:38px}
 .card.solo{grid-column:1/-1;flex-direction:row}.card.solo .im{width:42%;aspect-ratio:auto}
@@ -1132,6 +1147,7 @@ const P=[
  {id:'mid',cat:'mid',name:'MAYARESA ID · 1-year membership',sub:'3 remote services · use anytime for 12 months',who:'Remote services',usd:75,ghs:950,imgs:['media/mid-phone.png'],regions:['us','gh'],solo:true,
   desc:'Face Scan Health Check (unlimited scans), Body Symptoms Analysis (up to 3 a year) and Medical Report & Medication Audit (up to 3 a year). Every report within 24 hours of completion.',
   use:'After you join, Mayaresa sends your face-scan link and questionnaire by email. Send medication photos or reports on WhatsApp whenever you need a review.',
+  sum:[['Face Scan Health Check','Unlimited scans · BP, heart rate, stroke & heart risk, stress'],['Body Symptoms Analysis','Up to 3 a year · scored across 11 body areas'],['Medical Report & Medication Audit','Up to 3 a year · PDF report with recommendations']],
   blends:[['Face Scan Health Check','Unlimited','Blood pressure, heart rate, stroke and heart attack risk, stress, skin age and more, with a nutrition & lifestyle protocol.'],['Body Symptoms Analysis','Up to 3 a year','Nutri-Body® Analysis questionnaire scored across 11 areas.'],['Medical Report & Medication Audit','Up to 3 a year','PDF report with recommendations.']]},
  {id:'detox',cat:'detox',name:'Mayaresa Detox',sub:'Deep Tissue Cleanse · 6 oz bottle kit',who:'Start here',usd:175,ghs:750,imgs:[],art:'detox',regions:['us','gh'],
   desc:'Gallbladder Flush / Mucus Elimination. A two-day cleanse. Kit: 4 Fluid Flush, 1 Olive Formula and 1 Cell Detox (6 oz bottles).',
@@ -1192,7 +1208,7 @@ function render(){
     $('tabs').innerHTML=TABS.map(t=>`<button type="button" data-tab="${t[0]}" aria-pressed="${t[0]===tab}">${t[1]}</button>`).join('');
   const list=P.filter(p=>avail(p)&&(tab==='all'||p.cat===tab));
   let _k=0;const _solo=list.map(p=>{if(p.solo)return true;const alone=p.fill&&_k%2===0&&list.filter(q=>!q.solo).indexOf(p)===list.filter(q=>!q.solo).length-1;if(!alone)_k++;return alone});
-  $('grid').innerHTML=list.length?list.map((p,_i)=>`<article class="card${_solo[_i]?' solo':''}"><button class="im${p.art?' art':''}" type="button" data-info="${p.id}" aria-label="Details: ${esc(p.name)}">${pic(p)}<span class="who">${esc(p.who)}</span></button><div class="bd"><h3>${esc(p.name)}</h3><p class="sub">${esc(sub(p))}</p><button class="more" type="button" data-info="${p.id}">What's inside</button><div class="pr">${pm(p)}</div>${ced(price(p))}${ctl(p)}</div></article>`).join(''):'<p class="empty">Nothing here for your country yet. Message us on WhatsApp.</p>';
+  $('grid').innerHTML=list.length?list.map((p,_i)=>`<article class="card${_solo[_i]?' solo':''}"><button class="im${p.art?' art':''}" type="button" data-info="${p.id}" aria-label="Details: ${esc(p.name)}">${pic(p)}<span class="who">${esc(p.who)}</span></button><div class="bd"><h3>${esc(p.name)}</h3><p class="sub">${esc(sub(p))}</p><button class="more" type="button" data-info="${p.id}">What's inside</button>${p.sum?`<ul class="psum">${p.sum.map(x=>`<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join('')}<li class="pz">All from your phone · every report within 24 hours</li></ul>`:''}<div class="pr">${pm(p)}</div>${ced(price(p))}${ctl(p)}</div></article>`).join(''):'<p class="empty">Nothing here for your country yet. Message us on WhatsApp.</p>';
   payBox();cartBar();
   if($('cSheet').classList.contains('open'))checkout();
   if(openInfo)info(openInfo);
@@ -1304,7 +1320,7 @@ if(!region){$('gate').hidden=false;requestAnimationFrame(fitFF)}else{clean();ren
 <script>
 {
 const WA='12404080158';
-/*ROOMS*/const ROOMS={"newyear":["8Ucxc+7p4Ut0ZRCLVTTsmw==","IJmOZNJaTWslnqwe","Y1cQUKl9Ew1xvkW4hV+vjU0NQz90ktqNCVP8Z07OJL8t5LKgKjERyLbuTGWcQbSq6IutNGrf+2aA+N0uIs3nqDkBciq5fIHkaVnWmM5+JzUk/Ue8pzn/1COSzjh0Pl+w150NO1Ax29nZ/83KMSE3midCifCx9P2UxGT9Vm0Ze7yXm8Y/eWv946uhtNhYy/tRtachaAgRolwz2f7uYT51qcGfR+GJvt0RfFjOt2PcOVaHuUN26SwuWjhe+dclqLOir8FS9zUcyJRznpcymqAsZW3wmraZ/8OEC3B12ZfKEaRA/qHmYTvnERbyIxofZBgDNxWlXHukoyEvaT6nczAOimeFKoCtuO9AkuC3BnCFsle0P5LJWkHxfLShyRcg62qrPxlXG77iubhXe8LpWaYrnTA9Jl40rLrnWHUqDA=="],"spring":["hzUB1hbSVkwRRiz53HtTKw==","Tj93U0No8m9amm4f","CpzoLe9nuJ2vbOa6Oz3VFjq7EqYR1oBs7cQEDxIbcVmtbQA1nhjVW8i5FcUCd2W2k0yuGsTZ/ibXXCoZ2WcbyNUYBJ5I/DPrHov0SjYvymInTIG12aN0zifYiZRR28GgHvh9ttLuXqEhcb/ef9UgR6BK1AAcrcSgKgUOkQT3Ci6uUoDSt5gmWzDyqY54HqrBfUQdBXZukgYp6kNmx7uxB1njs6eZF3VmJysxgMYM"],"midyear":["oKXv7q2thd4LX9wyEFiQYw==","/qHbrWrQTzDc5Apz","9YL3aXNgUh7qc8WtfgW3Z/Qw2DGMNAQ4EbdY8vuEAaCyIMldvHwBwKnWKh1VieEnhd323s4wPDd6B2TwJv2gdcziaSgp+3yfWSpxhnniLZIBEeYIzgYAH3f2gR3t4aB0E7VmFFjA5NowJVvcdekhRq0Gldas6l3Cxn1srYfvRQuQ6VXQU5lOtmQSj7L3QstiMllbMEHVeywEolZsVG+/hTFZ2kVcHCcl8siibh4M"],"holiday":["JY0n13VxHgx8tCbi2YlbbQ==","TgEPZpOqNI+JGkuY","l730utwXrOZlnZaVQnQhgsPlRJB7ziYqb26JExRANNlPqQtM6pGnggAHkCxevPme1KZx/CBhF5i15hw6ViIeXeTo67ljXWvuV5b0iWjKMv1SDwFPLpBerJv92jbYUKJ7gIfiaJLnWs/YcFzlW9I6uM0A71AEABioY406wS4s+QsTELa7evs7EIXipuxKFm/OwOecDQU8Xixq4cpw/8bVjl3UKohEV7xLZNn1cmKCLXmxNIw2+L9gI+F6"]},ROOM_ITER=150000;/*/ROOMS*/
+/*ROOMS*/const ROOMS={"newyear":["usTeiyr0GE+8WBDbrNHFHg==","HS+Em3Klrl1tzLR6","iGI0l1MBgo4j/ZFEzScc6ibERA9hDWNnUgDd6JqJEPGySxcHlhF9C6O9g71MUaZ7LMvwizNTwaUdfpuarOBEOUy+zDdGL7YxzaxrRR6PusVFOM+2KTpmnMpaQNovsDYfQnze2wz43wRDM0UXR10Y3j29COpbCzADJ4tku47HuwzSjzppR4STFFiCR9HBDgCokiGXbpYNjhiupw8S1JTZDmUXGR5r998mbScHvzmzHlmcvJbxdgkOsTowfv8keL5WLcLOMrmOfZnukMRTS4mFeT3ZUv3NT9vsp2eH226Zh2yYsxbiKkGzNrCGZj6ocbArNXs9lhB8wnVbP4f7anPHgddvSEwe66lKD7JBCyN8hlLDMeoUzaZxS8eDAnHC/AFTB4cxfv4NSJ7Ps5BbxAilml/23Qq4BgT+ds3p/w=="],"spring":["PDLjsaeRwBI8CKXspt+7Cw==","niQryFap319H3TeL","2saPXw0VSQcrZvYDKr/BZkzbZiRBlTUzN3OhIysuJqLqc5DeMJEyBj2eCNsvQltITto2nrWoeDd0GBBwn38Gccl9aUtv9TW8TYumKP3dtMKqvnPFrwW+AVvR2dSBF/0/OG6SG3Ks7MI1U/OAYmCFTNA3Ssy4QDf5QAU++4RdBbbBVwiW2d/ZXbeGtvZuipdPNmiBlDMA1lOguT+nno0kyMTuyzziOAN6W3bTXf/n"],"midyear":["NZ0r2BwWcSsWMxtRiupdvQ==","yKGbmeIm8AbTwOmQ","H3hrTj/3TKMRF82ohxWQi1whtdomT5frByIt1xHa/PGKmZAyfFMyPvbFXTse4QPyePMZrnrjf1g+giHZ5vg/UL8JNI/R0ztNVnK0LRJ+02JyXQXFbeRUG3ig5ZtJ8g+i3vb91Wt67r03xIR2dXzTG8AdA7Go4FHMarFbi+EViXwu1JFelqeZfxWQZT/SHX0vN7vvlcUBulBRybpJqTWK2Mzfi8nMiPcknDMjGaWL"],"holiday":["UpxsvtAbMkTBaXUw+B/KJQ==","zBEKo7z4TEGLbASX","PwEyOnqf8y9QfxvJMTTxhrWZQN9Q2wVRw9N9IH4waPS5Oi6a9Lh1MPj97i47rZZWwnB9MYBf1zsRYkKqBQOM1t6WN76C2QyhD4Cg2D8gJml7jOY21y8Sz0otMG+yNY13fjlX+fQVj1fvZ9A/ufYLadIAvsjHI1bVjFZqYuKzeF8oMFjAqmFVkDPMwktFVym6PEh2LNguvEYqSXXMh/sMntlQLRbPgODsiMgQLr01IaB3e8tz9Fm9fIyc"]},ROOM_ITER=150000;/*/ROOMS*/
 const IC={
  newyear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M4.2 6.5l15.6 9M4.2 17.5l15.6-9M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg>',
  spring:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 5-3 8-8 7z" fill="currentColor" fill-opacity=".25"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 6.5 7 5.5z" fill="currentColor" fill-opacity=".25"/></svg>',
@@ -1312,13 +1328,14 @@ const IC={
  holiday:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l2.2 4.6 4.8-1.3-1.3 4.8L22 12l-4.3 1.9 1.3 4.8-4.8-1.3L12 22l-2.2-4.6-4.8 1.3 1.3-4.8L2 12l4.3-1.9L5 5.3l4.8 1.3z" fill="currentColor" fill-opacity=".25"/><path d="M12 8v8"/></svg>'};
 const SEASONS=[
  {id:'newyear',name:'New Year Reset',m:0,start:'2027-01-11',by:'2027-01-01',c:'#5fb8ff'},
- {id:'spring',name:'Spring Cleanse',m:3,start:'2027-04-05',by:'2027-03-26',c:'#80CD29'},
+ {id:'spring',name:'Spring Cleanse',gh:'Easter Cleanse',m:3,start:'2027-04-05',by:'2027-03-26',c:'#80CD29'},
  {id:'midyear',name:'Mid-Year Reset',m:6,start:'2027-07-12',by:'2027-07-02',c:'#ffb020'},
  {id:'holiday',name:'Pre-Holiday Cleanse',m:10,start:'2027-11-01',by:'2027-10-22',c:'#e8743b'}];
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const fd=s=>pd(s).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+const nm=s=>reg()==='gh'&&s.gh?s.gh:s.name;
 const reg=()=>{try{return JSON.parse(localStorage.getItem('myrhub_region'))||'us'}catch(e){return'us'}};
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
 function state(s){const y=+s.start.slice(0,4),a=new Date(y,s.m,1),b=new Date(y,s.m+1,0),t=today();
@@ -1326,27 +1343,27 @@ function state(s){const y=+s.start.slice(0,4),a=new Date(y,s.m,1),b=new Date(y,s
 function nextSeason(){return SEASONS.find(s=>state(s).k==='now')||SEASONS.find(s=>state(s).k==='soon')||null}
 function chip(s){const st=state(s);if(st.k==='now')return st.left?`Happening now · ${st.left} day${st.left===1?'':'s'} left`:'Last day today';if(st.k==='past')return'Next year';
  return st.days<=60?`Starts in ${st.days} days`:`${MON[s.m]} ${st.y}`}
-function cards(){const nx=nextSeason();$('ssnG').innerHTML=SEASONS.map(s=>{const st=state(s);return`<div class="sc${nx&&nx.id===s.id?' nx':''}" style="--c:${s.c}">${IC[s.id]}<span class="ch">${chip(s)}</span><b>${s.name}</b><span class="mo">All of ${MON[s.m]}</span><span class="st">${st.k==='past'?'Dates for next year coming soon.':`Suggested start: ${fd(s.start)}<br>Order your kit by ${fd(s.by).replace(/^\w+, /,'')}`}</span><button type="button" data-season="${s.id}"${st.k==='past'?' disabled style="opacity:.5"':''}>${st.k==='now'?'Join now':'Join'}</button></div>`}).join('');
- const strip=$('nxs');if(strip&&nx){const st=state(nx);strip.style.setProperty('--c',nx.c);strip.innerHTML=`${IC[nx.id]}<span>${nx.name} ${st.y}<small>${st.k==='now'?'Happening now · join any day this '+MON[nx.m]:'All of '+MON[nx.m]+' · suggested start '+fd(nx.start)}</small></span><b>Join</b>`;strip.hidden=false}}
+function cards(){const nx=nextSeason();$('ssnG').innerHTML=SEASONS.map(s=>{const st=state(s);return`<div class="sc${nx&&nx.id===s.id?' nx':''}" style="--c:${s.c}">${IC[s.id]}<span class="ch">${chip(s)}</span><b>${nm(s)}</b><span class="mo">All of ${MON[s.m]}</span><span class="st">${st.k==='past'?'Dates for next year coming soon.':`Suggested start: ${fd(s.start)}<br>Order your kit by ${fd(s.by).replace(/^\w+, /,'')}`}</span><button type="button" data-season="${s.id}"${st.k==='past'?' disabled style="opacity:.5"':''}>${st.k==='now'?'Join now':'Join'}</button></div>`}).join('');
+ const strip=$('nxs');if(strip&&nx){const st=state(nx);strip.style.setProperty('--c',nx.c);strip.innerHTML=`${IC[nx.id]}<span>${nm(nx)} ${st.y}<small>${st.k==='now'?'Happening now · join any day this '+MON[nx.m]:'All of '+MON[nx.m]+' · suggested start '+fd(nx.start)}</small></span><b>Join</b>`;strip.hidden=false}}
 function openS(sh){$('veil').classList.add('open');sh.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>{const x=sh.querySelector('[data-close]');x&&x.focus()},50)}
 let cur=null,startOpt='suggested',kitOpt='send',gender='';
 function joinForm(id){cur=SEASONS.find(s=>s.id===id)||nextSeason()||SEASONS[0];const gh=reg()==='gh',price=gh?'GH₵750':'$175';
- $('sT').textContent='Join the '+cur.name;
- $('sBody').innerHTML=`<div class="sj-top" style="--c:${cur.c}"><span style="color:${cur.c}">${IC[cur.id]}</span><span><b>${cur.name} ${cur.start.slice(0,4)}</b><small>All of ${MON[cur.m]} · suggested start ${fd(cur.start)}</small></span></div>
+ $('sT').textContent='Join the '+nm(cur);
+ $('sBody').innerHTML=`<div class="sj-top" style="--c:${cur.c}"><span style="color:${cur.c}">${IC[cur.id]}</span><span><b>${nm(cur)} ${cur.start.slice(0,4)}</b><small>All of ${MON[cur.m]} · suggested start ${fd(cur.start)}</small></span></div>
  <div class="fld"><label for="sNm">Your name</label><input id="sNm" autocomplete="name"></div>
  <div class="fld"><label for="sPh">Your WhatsApp number</label><input id="sPh" type="tel" inputmode="tel" autocomplete="tel" placeholder="${gh?'e.g. 024 000 0000':'e.g. (704) 555-0100'}"></div>
  <div class="fld"><label for="sCt">${gh?'Your town or area':'Your city and state'}</label><input id="sCt" autocomplete="${gh?'off':'address-level2'}" placeholder="${gh?'e.g. East Legon, Accra':'e.g. Charlotte, NC'}"></div>
  <div class="fld"><span class="l">Gender</span><div class="seg" role="group" aria-label="Gender"><button type="button" data-sg="Female" aria-pressed="${gender==='Female'}">Female</button><button type="button" data-sg="Male" aria-pressed="${gender==='Male'}">Male</button></div></div>
  <div class="fld"><span class="l">When will you start?</span><div class="seg" role="group" aria-label="Start"><button type="button" data-ss="suggested" aria-pressed="${startOpt==='suggested'}">${fd(cur.start).replace(/^\w+, /,'')} (suggested)</button><button type="button" data-ss="later" aria-pressed="${startOpt==='later'}">Another day in ${MON[cur.m]}</button></div></div>
- <div class="fld"><span class="l">Your Detox kit</span><div class="seg" role="group" aria-label="Detox kit"><button type="button" data-sk="send" aria-pressed="${kitOpt==='send'}">Send me a kit · ${price}</button><button type="button" data-sk="have" aria-pressed="${kitOpt==='have'}">I have my kit</button></div></div>
- <label class="chk"><input type="checkbox" id="sCn" checked><span><b>I'd like my free 15-minute consultation</b> with Nana during ${MON[cur.m]}.</span></label>
+ <div class="fld"><span class="l">Your Detox kit</span><div class="seg" role="group" aria-label="Detox kit"><button type="button" data-sk="send" aria-pressed="${kitOpt==='send'}">Send me a kit · ${price}</button><button type="button" data-sk="have" aria-pressed="${kitOpt==='have'}">I've already purchased a kit</button></div></div>
+ <label class="chk"><input type="checkbox" id="sCn"><span><b>I'd like my free 15-minute consultation</b> with Mayaresa during ${MON[cur.m]}.</span></label>
  <p class="err" id="sErr" hidden></p>
  <a class="send" id="sSend" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true" width="22" height="22"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>Send my request on WhatsApp</a>
  <p class="sj-note">Mayaresa will confirm your place${kitOpt==='send'?', your kit total and '+(gh?'delivery':'shipping'):''} on WhatsApp, and send your Season Room code.</p>`;
  sLink()}
 const v=id=>{const e=$(id);return e?e.value.trim():''};
 function sMsg(){const gh=reg()==='gh',y=cur.start.slice(0,4),ref='MDS-'+Date.now().toString(36).toUpperCase().slice(-5);
- return['MAYARESA DETOX SEASONS · JOIN REQUEST',`Season: ${cur.name} ${y} (${MON[cur.m]})`,`Start: ${startOpt==='suggested'?fd(cur.start)+' (suggested)':'Another day in '+MON[cur.m]}`,`Name: ${v('sNm')}`,`WhatsApp: ${v('sPh')}`,`Location: ${v('sCt')}`,`Country: ${gh?'Ghana':'US'}`,`Gender: ${gender||'-'}`,`Detox kit: ${kitOpt==='send'?'Please send my kit ('+(gh?'GH₵750':'$175')+')':'I already have my kit'}`,`Free 15-min consultation: ${$('sCn')&&$('sCn').checked?'Yes please':'No thanks'}`,`Ref: ${ref}`].join('\n')}
+ return['MAYARESA DETOX SEASONS · JOIN REQUEST',`Season: ${nm(cur)} ${y} (${MON[cur.m]})`,`Start: ${startOpt==='suggested'?fd(cur.start)+' (suggested)':'Another day in '+MON[cur.m]}`,`Name: ${v('sNm')}`,`WhatsApp: ${v('sPh')}`,`Location: ${v('sCt')}`,`Country: ${gh?'Ghana':'US'}`,`Gender: ${gender||'-'}`,`Detox kit: ${kitOpt==='send'?'Please send my kit ('+(gh?'GH₵750':'$175')+')':"I've already purchased a kit"}`,`Free 15-min consultation: ${$('sCn')&&$('sCn').checked?'Yes please':'No thanks'}`,`Ref: ${ref}`].join('\n')}
 function sLink(){const a=$('sSend');if(a)a.href='https://api.whatsapp.com/send?phone='+WA+'&text='+encodeURIComponent(sMsg())}
 document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
  if('close' in d&&(t.getAttribute('href')||'').startsWith('#')){document.querySelectorAll('.sheet.open').forEach(x=>x.classList.remove('open'));$('veil').classList.remove('open');document.body.style.overflow=''}
@@ -1370,29 +1387,46 @@ function roomGate(msg){let saved='';try{saved=sessionStorage.getItem('mhRoom')||
  if(saved&&!msg){$('rBody').innerHTML='<p class="fine">Opening your Season Room…</p>';tryCode(saved).then(r=>r?showRoom(r):roomGate(' '));return}
  $('rT').textContent='Season Room';
  $('rBody').innerHTML=`<div class="rh"><small>MEMBERS ONLY</small><h4>Enter your room code</h4><p>When you join a Detox Season, Mayaresa sends you a private code on WhatsApp.</p></div>
- <div class="fld"><label for="rcIn">Room code</label><div class="rc-in"><input id="rcIn" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. AB12-3456"><button type="button" id="rcGo">Enter</button></div></div>
+ <div class="fld"><label for="rcIn">Room code</label><div class="rc-in"><input id="rcIn" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. AB27"><button type="button" id="rcGo">Enter</button></div></div>
  <p class="err" id="rcErr"${msg&&msg.trim()?'':' hidden'}>${esc(msg||'')}</p>
  <p class="fine">No code yet? <a href="#seasons" data-close>Join a Detox Season</a> first.</p>`;
  setTimeout(()=>{const i=$('rcIn');if(i){i.focus();i.addEventListener('keydown',e=>{if(e.key==='Enter')unlock()})}},80)}
 async function unlock(){const i=$('rcIn'),code=i?i.value:'';const b=$('rcGo');if(b){b.disabled=true;b.textContent='…'}
  const r=await tryCode(code);if(!r){roomGate('That code didn’t work. Check it and try again.');return}
  try{sessionStorage.setItem('mhRoom',code)}catch(e){}showRoom(r)}
-function showRoom(r){const s=SEASONS.find(x=>x.id===r.s)||SEASONS[0],y=s.start.slice(0,4);$('rT').textContent=s.name+' Room';
+function showRoom(r){const s=SEASONS.find(x=>x.id===r.s)||SEASONS[0],y=s.start.slice(0,4);$('rT').textContent=nm(s)+' Room';
  const yt=(r.video||'').match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
- const consult=`Hello Nana, I'm in the ${s.name} ${y} and I'd like to book my free 15-minute consultation.`;
- $('rBody').innerHTML=`<div class="rh" style="background:radial-gradient(120% 90% at 0 0,${s.c}55,#0b2438 62%)"><small>${MON[s.m].toUpperCase()} ${y} · SEASON ROOM</small><h4>Welcome to the ${esc(s.name)}</h4><p>Your season runs all of ${MON[s.m]}. Suggested start: ${fd(s.start)}. Any two days in ${MON[s.m]} work.</p></div>
- ${yt?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}?rel=0" title="${esc(s.name)} guide video" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>`:`<div class="vph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="15" height="14" rx="3"/><path d="M17 10l5-3v10l-5-3z"/></svg><b>Nana’s guide video is coming</b><p>It will appear right here before ${fd(s.start)}.</p></div>`}
+ const consult=`Hello Mayaresa, I'm in the ${nm(s)} ${y} and I'd like to book my free 15-minute consultation.`;
+ $('rBody').innerHTML=`<div class="rh" style="background:radial-gradient(120% 90% at 0 0,${s.c}55,#0b2438 62%)"><small>${MON[s.m].toUpperCase()} ${y} · SEASON ROOM</small><h4>Welcome to the ${esc(nm(s))}</h4><p>Your season runs all of ${MON[s.m]}. Suggested start: ${fd(s.start)}. Any two days in ${MON[s.m]} work.</p></div>
+ ${yt?`<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}?rel=0" title="${esc(nm(s))} guide video" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>`:`<div class="vph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="15" height="14" rx="3"/><path d="M17 10l5-3v10l-5-3z"/></svg><b>Your guide video is coming</b><p>It will appear right here before ${fd(s.start)}.</p></div>`}
  <div class="rb">
-  <a class="wa" href="https://api.whatsapp.com/send?phone=${WA}&text=${encodeURIComponent(consult)}" target="_blank" rel="noopener"><span>Book my free 15-minute consultation<small>With Nana, any time in ${MON[s.m]}</small></span><span aria-hidden="true">→</span></a>
+  <a class="wa" href="https://api.whatsapp.com/send?phone=${WA}&text=${encodeURIComponent(consult)}" target="_blank" rel="noopener"><span>Book my free 15-minute consultation<small>With Mayaresa, any time in ${MON[s.m]}</small></span><span aria-hidden="true">→</span></a>
   <a href="#detox" data-close><span>Your 2-day protocol, step by step<small>Detox Water, Detox Soup and bottle timings</small></span><span aria-hidden="true">→</span></a>
   <a href="media/Mayaresa-Detox-Guide.pdf" target="_blank" rel="noopener"><span>Download the Detox Guide (PDF)<small>With the Detox Soup recipe</small></span><span aria-hidden="true">↓</span></a>
   <a href="#wholefood" data-close><span>After your detox: nourish<small>Wholefood multivitamins to rebuild</small></span><span aria-hidden="true">→</span></a>
   ${r.channel?`<a href="${esc(r.channel)}" target="_blank" rel="noopener"><span>Follow the Detox Seasons channel<small>Tap the bell to get notified of updates</small></span><span aria-hidden="true">🔔</span></a>`:''}
  </div>
  <div class="nw"><h5>Season updates</h5><ul style="margin:0;padding-left:18px">${(r.news||[]).slice().reverse().map(n=>`<li><time>${esc(n[0])}</time>${esc(n[1])}</li>`).join('')||'<li>No updates yet.</li>'}</ul></div>
- <p class="fine">This room is for ${esc(s.name)} participants. Please keep your code to yourself. <a href="#" id="rcOut">Use a different code</a></p>`;
+ <p class="fine">This room is for ${esc(nm(s))} participants. Please keep your code to yourself. <a href="#" id="rcOut">Use a different code</a></p>`;
  const o=$('rcOut');if(o)o.onclick=ev=>{ev.preventDefault();try{sessionStorage.removeItem('mhRoom')}catch(e){}roomGate()}}
-cards();setInterval(cards,36e5);
+/*FOLDJS*/
+/* Folded sections */
+const FOLDS={'mayaresa-id':['Check your health remotely: a face-scan health check, a body symptoms analysis and a medication review, all from your phone.','the 3 services, what you get and samples'],
+ detox:['Clean up the past. Join a Detox Season, go solo any time, or take the 3-month Arterial Cleanse.','Detox Seasons, the 2-day protocol and the Arterial Cleanse'],
+ wholefood:['Multivitamins made from 100% organic food, for men, women, kids and young adults.','what is inside every daily pack and each formula'],
+ fonio:['Fonio, the healing grain. Gluten-free, quick to cook and full of goodness.','why fonio, how to cook it and the bag sizes']};
+Object.entries(FOLDS).forEach(([id,[t,d]])=>{const sec=$(id);if(!sec||sec.querySelector('.fold'))return;const stp=sec.querySelector(':scope>.stp');if(!stp)return;
+ const fold=document.createElement('div');fold.className='fold';fold.hidden=true;let n=stp.nextSibling;while(n){const x=n.nextSibling;fold.appendChild(n);n=x}
+ const b=document.createElement('button');b.type='button';b.className='fbtn';b.setAttribute('aria-expanded','false');
+ b.innerHTML=`<span class="ft">${t}</span><span class="fi"><span class="fo">Tap for details</span><span class="fc">Hide details</span><small>${d}</small><i aria-hidden="true">▾</i></span>`;
+ b.onclick=()=>{const o=fold.hidden;fold.hidden=!o;b.setAttribute('aria-expanded',o);sec.classList.toggle('open',o);if(!o)sec.scrollIntoView({block:'start'})};
+ stp.after(b);b.after(fold)});
+const openTo=el=>{const f=el&&el.closest&&el.closest('.fold');const sec=f?f.parentElement:el&&FOLDS[el.id]?el:null;if(!sec)return;const fd=sec.querySelector(':scope>.fold'),b=sec.querySelector(':scope>.fbtn');if(fd&&fd.hidden){fd.hidden=false;sec.classList.add('open');b&&b.setAttribute('aria-expanded','true')}};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href').length>1)openTo(document.getElementById(a.getAttribute('href').slice(1)));
+ const g=e.target.closest('[data-goshop]');if(g){openTo($('shop'));setTimeout(()=>{const s=$('shop');s&&s.scrollIntoView({behavior:'smooth',block:'start'})},80)}},true);
+if(location.hash.length>1){const el=document.getElementById(location.hash.slice(1));if(el&&el.closest('.fold')){openTo(el);setTimeout(()=>el.scrollIntoView({block:'start'}),120)}}
+
+cards();setInterval(cards,36e5);document.addEventListener('click',e=>{if(e.target.closest('[data-reg]'))setTimeout(cards,60)});
 if(location.hash==='#room'||location.hash==='#season-room'){setTimeout(()=>{roomGate();openS($('rSheet'))},400)}
 }
 </script>
