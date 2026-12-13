@@ -242,6 +242,12 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .tv h1 em{white-space:nowrap}
 @media(max-width:719px){.tv h1 em{font-size:min(1em,9.2vw)}}
 .jump .jl{display:flex;flex-direction:column;align-items:center;line-height:1.15}.jump .jl small{font-size:11px;font-weight:600;color:#cfeeb0;margin-top:2px}
+.mvb{display:inline-block;font-family:Inter,sans-serif;font-size:.62em;font-weight:900;letter-spacing:.04em;color:#06131f;background:linear-gradient(135deg,#b9ec74,#80CD29);border-radius:999px;padding:4px 12px;vertical-align:middle;box-shadow:0 0 14px rgba(128,205,41,.5)}
+.mvcall{display:flex;align-items:center;gap:14px;margin:14px 0 4px;padding:14px 16px;border-radius:18px;background:linear-gradient(110deg,#0b2438,#12314a 70%,#2f6a12);color:#fff;border-left:6px solid #80CD29;box-shadow:0 10px 24px rgba(11,36,56,.2)}
+.mvcall .mvi{flex:none;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:#80CD29;color:#06131f;font-family:Lora,serif;font-weight:700;font-size:19px;box-shadow:0 0 18px rgba(128,205,41,.6)}
+.mvcall p{font-family:Lora,serif;font-size:19px;line-height:1.35;font-weight:600;margin:0}
+.mvcall p b{color:#a6e05a}
+@media(min-width:720px){.mvcall p{font-size:23px}}
 @media (prefers-reduced-motion:reduce){.logo::before,.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
 
 </style>
@@ -612,7 +618,8 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 </style>
 <section class="wfc" id="wholefood">
   <div class="stp" data-step><span class="n">3</span><span class="t"><small>STEP THREE</small><b>Nourish</b></span></div>
-  <h2 style="font-size:28px;margin-top:4px">Wholefood Concentrates</h2>
+  <h2 style="font-size:28px;margin-top:4px">Wholefood Concentrates <span class="mvb">(Multivitamin)</span></h2>
+  <div class="mvcall"><span class="mvi" aria-hidden="true">100%</span><p>A wholefood concentrate is a <b>multivitamin</b> made from <b>100% organic food</b>.</p></div>
   <div class="caphero">
     <img src="media/capsule.png" alt="A capsule filled with whole foods" loading="lazy">
     <div><b>Real food, <em>concentrated.</em></b><span>That's the idea behind every Mayaresa concentrate: a large amount of real food, with only the water removed, in a form you can take every day.</span><small>30+ organic foods</small></div>
@@ -753,7 +760,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   <h3>How you earn it</h3>
   <ol class="wd-steps">
     <li><i>1</i><p><b>Set your goal</b><span>A personal goal set with your coach and tracked with your MAYARESA ID face scans: weight or waist, blood pressure, wellness score, stress or energy. For kids, healthy daily habits.</span></p></li>
-    <li><i>2</i><p><b>Walk the steps</b><span>MAYARESA ID, the Detox, Wholefood Concentrates and real food, with an accountability coach checking in.</span></p></li>
+    <li><i>2</i><p><b>Walk the steps</b><span>MAYARESA ID, the Detox, Wholefood Concentrates (multivitamins) and real food, with an accountability coach checking in.</span></p></li>
     <li><i>3</i><p><b>Hold it for 90 days</b><span>Reach your goal and keep it for 90 days, confirmed by your face scans and coach check-ins.</span></p></li>
     <li><i>4</i><p><b>Be pinned</b><span>Receive your brooch and certificate at a presentation, then wear it on anything you own.</span></p></li>
   </ol>
@@ -1049,7 +1056,7 @@ const P=[
   desc:'Gluten free and vegan. A natural whole grain superfood and a healthy alternative to rice, quinoa and couscous. Cooks in about 5 minutes.',
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]}
 ];
-const TABS=[['all','All'],['mid','MAYARESA ID'],['detox','Cleanse'],['wfc','Wholefood Concentrates'],['fonio','Fonio']];
+const TABS=[['all','All'],['mid','MAYARESA ID'],['detox','Cleanse'],['wfc','Concentrates (Multivitamin)'],['fonio','Fonio']];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k){try{return JSON.parse(localStorage.getItem('myrhub_'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('myrhub_'+k,JSON.stringify(v))}catch(e){}}};
