@@ -248,6 +248,9 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .mvcall p{font-family:Lora,serif;font-size:19px;line-height:1.35;font-weight:600;margin:0}
 .mvcall p b{color:#a6e05a}
 @media(min-width:720px){.mvcall p{font-size:23px}}
+.chew{display:flex;align-items:center;gap:12px;margin:10px 0 12px;padding:11px 14px;border-radius:16px;background:#fff;border:2px solid #80CD29;box-shadow:0 0 0 4px rgba(128,205,41,.15),0 8px 20px rgba(11,36,56,.1)}
+.chew .cb{flex:none;background:linear-gradient(135deg,#b9ec74,#80CD29);color:#06131f;font-weight:900;font-size:12px;letter-spacing:.12em;border-radius:999px;padding:7px 12px;box-shadow:0 0 12px rgba(128,205,41,.5)}
+.chew p{margin:0;font-size:15px;line-height:1.4;color:#1c2a33}.chew p b{color:#0b2438}
 @media (prefers-reduced-motion:reduce){.logo::before,.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
 
 </style>
@@ -632,6 +635,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
   </div>
   <p class="tip"><b>Check any bottle:</b> if the ingredients read like liver, kale, rose hips, pineapple, it's whole food. If they read like ascorbic acid, cyanocobalamin, dl-alpha tocopherol, the nutrients were made in a lab.</p>
   <h3 class="ih">Five food blends in every daily pack</h3>
+  <div class="chew"><span class="cb">CHEWABLE</span><p><b>All 5 tablets are chewable.</b> Only the 2 oil softgels are swallowed whole.</p></div>
   <div class="ib"><svg class="pack" viewBox="0 0 380 162" role="img" aria-label="One daily pack: five whole food tablets and two oil capsules">
 <defs><linearGradient id="gPk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/></linearGradient><radialGradient id="gSpot" cx="50%" cy="55%" r="60%"><stop offset="0" stop-color="#80CD29" stop-opacity=".28"/><stop offset="1" stop-color="#80CD29" stop-opacity="0"/></radialGradient></defs>
 <rect x="6" y="20" width="368" height="138" rx="18" fill="url(#gPk)" stroke="#80CD29" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="5 5"/>
@@ -836,7 +840,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:20px}
 </style>
 <section id="shop">
-  <div class="sec" style="padding-bottom:0"><div class="lab">Ready to order</div><h2>Shop the Hub</h2><p style="color:var(--muted);margin-top:6px">MAYARESA ID, the Detox, our wholefood concentrates and fonio. Every multivitamin order comes with a written protocol guide from Mayaresa.</p></div>
+  <div class="sec" style="padding-bottom:0"><div class="lab">Ready to order</div><h2>Shop the Hub</h2><p style="color:var(--muted);margin-top:6px">MAYARESA ID, the Detox, our wholefood concentrates and fonio.</p></div>
   <div class="hiw" aria-label="How it works">
     <h3>How it works</h3>
   <ol>
@@ -1038,11 +1042,11 @@ const P=[
   use:'10 tablets a day with meals (4 breakfast, 3 lunch, 3 supper) for one month for every 10 years of age. Then 6 a day for maintenance, with one month a year at 10 a day. Send Mayaresa your medication list before you start. Not for use during pregnancy.',
   blends:[['Vitamins','A, D3, E, C, B-complex','The full spectrum in every tablet.'],['Minerals','Magnesium, potassium, zinc','Plus selenium, chromium, calcium and more.'],['Amino acids & lipotropics','Choline, methionine, L-cysteine','With lemon bioflavonoids and antioxidants.']]},
  {id:'men',cat:'wfc',name:"Men's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/men_pack.webp'],who:'Adults & Young Adults (male)',usd:189,imgs:['media/boxM.png'],regions:['us','gh'],
-  desc:'Five whole food tablets plus two capsules in each daily pack. Supports energy, stamina, strength and steady everyday wellbeing.',
+  desc:'Five chewable whole food tablets plus two oil softgels (swallow these) in each daily pack. Supports energy, stamina, strength and steady everyday wellbeing.',
   use:'Adults: 1 pack daily with breakfast; very active men may take 2 (breakfast and lunch). Ages 12–17: 1 pack daily with breakfast.',
   blends:[['B-Vitamin Foods','Energy','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Calcium Foods','Bones','Prion-free bovine bone meal, kale, collards, broccoli, carrot, celery seed, chia.'],['Vitamin C Foods','Immunity','Rose hips, orange, lemon, cranberry, apple, grapefruit, bell pepper.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.'],['Oil capsules','Omega-3s','Organic flaxseed oil and Norwegian cod liver oil.']]},
  {id:'women',cat:'wfc',name:"Women's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/women_pack.webp'],who:'Adults & Young Adults (female)',usd:189,imgs:['media/boxW.png'],regions:['us','gh'],
-  desc:'The same five whole food tablets with capsules chosen for women. Supports energy, healthy bones, immunity and digestion.',
+  desc:'The same five chewable whole food tablets, with oil softgels chosen for women (swallow these). Supports energy, healthy bones, immunity and digestion.',
   use:'Adults: 1 pack daily with breakfast; very active women may take 2. Ages 12–17: 1 pack daily with breakfast. Pregnant, nursing or trying to conceive? Talk to Mayaresa first (cod liver oil contains vitamin A).',
   blends:[['B-Vitamin Foods','Energy','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Calcium Foods','Bones','Prion-free bovine bone meal, kale, collards, broccoli, carrot, celery seed, chia.'],['Vitamin C Foods','Immunity','Rose hips, orange, lemon, cranberry, apple, grapefruit, bell pepper.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.'],['Oil capsules','Omega-3s','Norwegian cod liver oil and non-GMO sunflower lecithin.']]},
  {id:'kids',cat:'wfc',name:"Kids' Wholefood Powder",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/kids_pack.webp'],who:'Little ones 4–7',usd:95,imgs:['img/kids_label.webp','img/kids_pack.webp'],regions:['us','gh'],
