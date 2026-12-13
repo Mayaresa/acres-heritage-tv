@@ -57,7 +57,6 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 <header class="bar">
   <a class="logo" href="#top" aria-label="Mayaresa Hub home"><img src="icon_dark.png" alt=""></a>
   <div class="nm brand"><span class="wm">MAYARESA</span><span class="hub">HUB</span><span class="br"></span><span class="tagx"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15C3 12 2 6 8 1c6 5 5 11 0 14z" fill="#80CD29"/><path d="M8 14V5" stroke="#06131f" stroke-width="1.3" stroke-linecap="round"/></svg>FOOD<i>&amp;</i>FARMACY<svg viewBox="0 0 16 16" aria-hidden="true"><g transform="rotate(-40 8 8)"><rect x="2" y="5" width="12" height="6" rx="3" fill="#e8cf8a"/><path d="M8 5h3a3 3 0 0 1 0 6H8z" fill="#e63946"/></g></svg></span></div>
-  <a class="shopnow" href="#shop">Shop</a>
   <button class="reg" id="regBtn" type="button" aria-label="Change country"><i></i><span id="regTxt">Choose</span></button>
 </header>
 
@@ -229,6 +228,17 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
  .it .tg{font-size:min(1.6vw,20px);padding:min(.9vw,12px) min(1.6vw,22px)}.it .tg i{width:min(2.1vw,28px);height:min(2.1vw,28px);font-size:min(1.25vw,16px)}
 }
 @media(min-width:720px){.app>.tv .stage{margin-left:calc(-1 * max(24px,50vw - 520px));margin-right:calc(-1 * max(24px,50vw - 520px))}}
+
+/* HUB spans both lines */
+.bar .brand{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:12px;row-gap:5px;align-items:center;flex:0 1 auto;margin-right:auto}
+.bar .brand .wm{grid-column:1;grid-row:1}
+.bar .brand .tagx{grid-column:1;grid-row:2;margin-top:0}
+.bar .brand .br{display:none}
+.bar .brand .hub{grid-column:2;grid-row:1 / 3;align-self:stretch;margin-left:0;display:flex;align-items:center;justify-content:center;font-size:40px;line-height:1;letter-spacing:.06em;padding:0 16px 0 18px;border-radius:8px 18px 18px 8px;font-weight:900}
+.bar .brand .hub::before{left:-7px;width:10px;height:10px;margin-top:-5px}
+@media(max-width:420px){.bar .brand{column-gap:9px;row-gap:4px}.bar .brand .wm{font-size:21px;letter-spacing:.1em}.bar .brand .tagx{font-size:9.4px;letter-spacing:.22em}.bar .brand .hub{font-size:25px;padding:0 9px 0 11px;border-radius:6px 12px 12px 6px;margin-left:0}.bar .brand .hub::before{width:7px;height:7px;margin-top:-3.5px;left:-5px}}
+@media(max-width:375px){.bar .brand .wm{font-size:18px;letter-spacing:.07em}.bar .brand .tagx{font-size:8px;letter-spacing:.16em}.bar .brand .hub{font-size:21px;padding:0 7px 0 9px}}
+@media(min-width:720px){.bar .brand{column-gap:16px;row-gap:7px}.bar .brand .hub{font-size:54px;padding:0 22px 0 24px;margin-left:0}}
 @media (prefers-reduced-motion:reduce){.logo::before,.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
 
 </style>
