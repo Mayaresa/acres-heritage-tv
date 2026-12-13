@@ -251,7 +251,15 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .chew{display:flex;align-items:center;gap:12px;margin:10px 0 12px;padding:11px 14px;border-radius:16px;background:#fff;border:2px solid #80CD29;box-shadow:0 0 0 4px rgba(128,205,41,.15),0 8px 20px rgba(11,36,56,.1)}
 .chew .cb{flex:none;background:linear-gradient(135deg,#b9ec74,#80CD29);color:#06131f;font-weight:900;font-size:12px;letter-spacing:.12em;border-radius:999px;padding:7px 12px;box-shadow:0 0 12px rgba(128,205,41,.5)}
 .chew p{margin:0;font-size:15px;line-height:1.4;color:#1c2a33}.chew p b{color:#0b2438}
-@media (prefers-reduced-motion:reduce){.logo::before,.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
+.shophead{position:relative;margin:14px 12px 4px;padding:28px 18px 24px;border-radius:24px;text-align:center;overflow:hidden;background:radial-gradient(70% 90% at 50% 0%,rgba(128,205,41,.35),transparent 65%),radial-gradient(50% 60% at 100% 100%,rgba(230,57,70,.22),transparent 70%),radial-gradient(50% 60% at 0% 100%,rgba(232,207,138,.2),transparent 70%),linear-gradient(160deg,#071623,#0b2438 55%,#12314a);box-shadow:0 0 0 2px #80CD29,0 0 30px rgba(128,205,41,.35),0 18px 40px rgba(11,36,56,.3)}
+.shophead::before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(128,205,41,.18) 15%,transparent 30%,rgba(232,207,138,.14) 55%,transparent 70%);animation:mhspin 16s linear infinite}
+.shophead>*{position:relative}
+.shophead .sh-ic{width:58px;height:58px;display:block;margin:0 auto 6px;filter:drop-shadow(0 0 14px rgba(128,205,41,.7));animation:mhfloat 4s ease-in-out infinite}
+.shophead .sh-k{display:inline-block;font:900 12px/1 Inter,sans-serif;letter-spacing:.24em;color:#06131f;background:#80CD29;border-radius:999px;padding:7px 14px}
+.shophead h2{font-family:Lora,serif;font-size:clamp(40px,12vw,64px);line-height:1.02;color:#fff;margin:12px 0 0;letter-spacing:-.01em;text-shadow:0 4px 24px rgba(0,0,0,.45)}
+.shophead h2 em{font-style:italic;color:#a6e05a}
+.shophead .sh-line{display:block;width:140px;height:5px;margin:14px auto 0;border-radius:5px;background:linear-gradient(90deg,#80CD29,#e8cf8a,#e63946)}
+@media (prefers-reduced-motion:reduce){.shophead::before,.sh-ic,.logo::before,.it,.ring,.pulse path,.sky,.bar::after,.bar .wm,.logo,.shopnow{animation:none!important}.pulse path{stroke-dashoffset:0}}
 
 </style>
 <section class="tv" aria-label="Welcome">
@@ -839,7 +847,12 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:20px}
 </style>
 <section id="shop">
-  <div class="sec" style="padding-bottom:0"><div class="lab">Ready to order</div><h2>Shop the Hub</h2><p style="color:var(--muted);margin-top:6px">MAYARESA ID, the Detox, our wholefood concentrates and fonio.</p></div>
+  <div class="shophead">
+    <svg class="sh-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h32l-3 24a4 4 0 0 1-4 3.5H15a4 4 0 0 1-4-3.5z" fill="#80CD29"/><path d="M17 18v-5a7 7 0 0 1 14 0v5" stroke="#06131f" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="17" cy="20" r="2.4" fill="#06131f"/><circle cx="31" cy="20" r="2.4" fill="#06131f"/></svg>
+    <span class="sh-k">READY TO ORDER</span>
+    <h2>Shop the <em>Hub</em></h2>
+    <span class="sh-line" aria-hidden="true"></span>
+  </div>
   <div class="hiw" aria-label="How it works">
     <h3>How it works</h3>
   <ol>
