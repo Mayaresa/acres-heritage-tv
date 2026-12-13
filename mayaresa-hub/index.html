@@ -579,7 +579,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 </style>
 <div class="ssn" id="seasons">
   <div class="ssn-h">
-    <span class="ssn-k">GET MOTIVATED.</span>
+    <span class="ssn-k">GET MOTIVATED. JOIN OTHERS.</span>
     <h2>Cleanse <em>in Season!</em></h2>
     <p>Four Mayaresa Detox Seasons a year. Each season runs a whole month, so you can start on the suggested Monday or any day that suits you that month.</p>
   </div>
@@ -947,7 +947,11 @@ body #shop .card .pr{color:#ffffff}
 #shop .card .im::after{content:"";position:absolute;left:14%;right:14%;bottom:9%;height:10%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);pointer-events:none}
 #shop .card .im>*:not(.who){position:relative;z-index:1}
 #shop .pair img{width:62%;filter:drop-shadow(0 12px 14px rgba(0,0,0,.5))}
+#shop .card .pair img.pk[src*="fonio-bowl"]{width:50%;margin-left:-16%;transform:translateY(20%);border-radius:50%;filter:drop-shadow(0 12px 18px rgba(0,0,0,.6))}
+.ssn-h .ssn-k{letter-spacing:.2em;font-size:12.5px}
 #shop .pair img.pk{width:55%;margin-left:-20%;transform:rotate(6deg) translateY(6px)}
+#shop .card.solo .pair{align-items:center}#shop .card.solo .pair img{width:72%}#shop .card.solo .im .pair img.pk[src*="fonio-bowl"]{width:58%;margin-left:-20%;transform:translateY(24%)}
+#pSheet .dimg .pair img.pk[src*="fonio-bowl"]{transform:translateY(18%);border-radius:50%}
 #shop .card .who{background:#80CD29;color:#0b2438;z-index:2;font-size:10.5px;padding:3px 8px}
 #shop .card .pr{color:#0b2438}
 #shop .card .add{background:#80CD29;color:#0b2438}
@@ -1203,10 +1207,10 @@ const P=[
   desc:'One level scoop a day, stirred into a drink or breakfast. No tablets to swallow. Supports growth, brain development and everyday energy.',
   use:'1 level scoop daily with breakfast, in 1–2 oz of water or juice, or in fonio porridge, oatmeal, applesauce or yogurt. An adult measures every scoop; store out of reach.',
   blends:[['B-Vitamin Foods','Growth','Grass-fed beef liver, wild Alaskan salmon, sunflower seed, pumpkin seed, spinach, kale, turmeric.'],['Green Foods','Minerals','Alfalfa, kelp, chlorella, spinach, celery, parsley, dulse.'],['Fruit Enzyme Foods','Digestion','Pineapple, papaya, mango, blackberry, blueberry, pomegranate, cherry.']]},
- {id:'fonio',cat:'fonio',name:'Fonio Grain, 50 lb bag',sub:'Family & group size · about 500 servings · plus shipping',who:'Share the bag',usd:378,imgs:['media/fonio-50lb.png'],regions:['us'],fill:true,
+ {id:'fonio',cat:'fonio',name:'Fonio Grain, 50 lb bag',sub:'Family & group size · about 500 servings · plus shipping',who:'Share the bag',usd:378,imgs:['media/fonio-50lb.png','media/fonio-bowl.webp'],regions:['us'],fill:true,
   desc:"West Africa's ancient whole grain: naturally gluten free, cooks in 5 minutes, mild and nutty. A 50 lb bag makes about 500 servings, so it is made for sharing: a large family, two or three families splitting one bag, a small group or a church. Shipping is added and confirmed on WhatsApp.",
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]},
- {id:'fonio5',cat:'fonio',name:'DIM Fonio, 5 kg bag',sub:'Natural whole grain superfood',who:'Ghana',usd:null,ghs:350,imgs:['media/fonio-5kg.png'],regions:['gh'],fill:true,
+ {id:'fonio5',cat:'fonio',name:'DIM Fonio, 5 kg bag',sub:'Natural whole grain superfood',who:'Ghana',usd:null,ghs:350,imgs:['media/fonio-5kg.png','media/fonio-bowl.webp'],regions:['gh'],fill:true,
   desc:'Gluten free and vegan. A natural whole grain superfood and a healthy alternative to rice, quinoa and couscous. Cooks in about 5 minutes.',
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]}
 ];
