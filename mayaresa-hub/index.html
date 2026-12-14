@@ -998,6 +998,64 @@ body #shop .card .pr{color:#ffffff}
     <h2>Shop the <em>Hub</em></h2>
     <span class="sh-line" aria-hidden="true"></span>
   </div>
+<style>
+.cartw{position:relative;margin:6px 12px 6px;border-radius:26px;padding:10px 6px 16px;background:radial-gradient(70% 60% at 50% 45%,rgba(128,205,41,.22),transparent 70%);text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent;border:0;width:calc(100% - 24px);color:#fff;font:inherit;display:block}
+.cartw:focus-visible{outline:3px solid #80CD29;outline-offset:4px}
+.cv{position:relative;width:min(100%,560px);margin:0 auto;aspect-ratio:600/420;animation:mhcart 4.5s ease-in-out infinite}
+@keyframes mhcart{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1deg)}}
+.cv svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cv .gd{position:absolute;filter:drop-shadow(0 10px 12px rgba(0,0,0,.55))}
+.cv .gd img{display:block;width:100%;height:auto}
+.cv .wh{transform-box:fill-box;transform-origin:center;animation:mhwh 3s linear infinite}
+@keyframes mhwh{to{transform:rotate(360deg)}}
+.cv .spk{position:absolute;width:10px;height:10px;border-radius:50%;background:#ffd166;box-shadow:0 0 14px #ffd166;animation:mhspk 2.6s ease-in-out infinite;opacity:0}
+@keyframes mhspk{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
+.ct-l{margin-top:6px}
+.ct-l b{display:block;font-size:clamp(20px,5.6vw,26px);line-height:1.15}
+.ct-l small{display:block;color:#c9d6e0;font-size:14px;margin-top:4px}
+.ct-go{display:inline-flex;align-items:center;gap:10px;margin-top:12px;background:#80CD29;color:#0b2438;font-weight:900;font-size:17px;border-radius:999px;padding:13px 24px;box-shadow:0 0 0 0 rgba(128,205,41,.6),0 12px 26px rgba(128,205,41,.35);animation:mhpulse 2s infinite}
+@keyframes mhpulse{0%{box-shadow:0 0 0 0 rgba(128,205,41,.55),0 12px 26px rgba(128,205,41,.35)}70%{box-shadow:0 0 0 16px rgba(128,205,41,0),0 12px 26px rgba(128,205,41,.35)}100%{box-shadow:0 0 0 0 rgba(128,205,41,0),0 12px 26px rgba(128,205,41,.35)}}
+.ct-go i{font-style:normal;transition:transform .3s}
+.cartw[aria-expanded=true] .ct-go i{transform:rotate(180deg)}
+.cartw[aria-expanded=true] .ct-go{animation:none;background:#fff}
+.cartw[aria-expanded=true] .cv{animation-play-state:paused}
+.shopbody{animation:mhopen .45s ease}
+@keyframes mhopen{from{opacity:0;transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.cv,.cv .wh,.cv .spk,.ct-go{animation:none}.cv .spk{opacity:.8}}
+</style>
+<button type="button" class="cartw" id="cartw" aria-expanded="false" aria-controls="shopbody">
+  <div class="cv" aria-hidden="true">
+    <svg viewBox="0 0 600 420">
+      <defs>
+        <linearGradient id="cgRim" x1="0" x2="1"><stop offset="0" stop-color="#ffd166"/><stop offset=".5" stop-color="#9fe043"/><stop offset="1" stop-color="#80CD29"/></linearGradient>
+        <linearGradient id="cgBack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12314a"/><stop offset="1" stop-color="#06131f"/></linearGradient>
+        <clipPath id="cgClip"><path d="M96 150 L548 150 L506 318 L146 318 Z"/></clipPath>
+      </defs>
+      <ellipse cx="330" cy="404" rx="230" ry="14" fill="rgba(0,0,0,.45)"/>
+      <path d="M96 150 L548 150 L506 318 L146 318 Z" fill="url(#cgBack)" opacity=".92"/>
+    </svg>
+    <div class="gd" style="left:17%;top:5%;width:15%;transform:rotate(-10deg)"><img src="media/mid-phone.png" alt="" loading="lazy"></div>
+    <div class="gd" style="left:29%;top:6%;width:13%;transform:rotate(-4deg)"><img src="media/cell-detox.png" alt="" loading="lazy"></div>
+    <div class="gd" style="left:66%;top:2%;width:23%;transform:rotate(8deg)"><img src="media/fonio-50lb.png" alt="" loading="lazy"></div>
+    <div class="gd" style="left:51%;top:-14%;width:16%;transform:rotate(14deg)"><img src="media/capsule.png" alt="" loading="lazy"></div>
+    <div class="gd" style="left:39%;top:12%;width:14%;transform:rotate(3deg)"><img src="media/rtre-bottle.png" alt="" loading="lazy"></div>
+    <svg viewBox="0 0 600 420">
+      <g clip-path="url(#cgClip)" stroke="#80CD29" stroke-opacity=".55" stroke-width="3">
+        <path d="M150 140V330M200 140V330M250 140V330M300 140V330M350 140V330M400 140V330M450 140V330M500 140V330"/>
+        <path d="M80 192H560M80 234H560M80 276H560"/>
+      </g>
+      <path d="M96 150 L548 150 L506 318 L146 318 Z" fill="none" stroke="url(#cgRim)" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M96 150 L74 88 L18 88" fill="none" stroke="url(#cgRim)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="4" y="78" width="36" height="20" rx="10" fill="#ffd166"/>
+      <path d="M146 318 L160 356 L512 356" fill="none" stroke="url(#cgRim)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="wh"><circle cx="196" cy="380" r="22" fill="#0b2438" stroke="#9fe043" stroke-width="7"/><path d="M196 362v36M178 380h36" stroke="#9fe043" stroke-width="4"/></g>
+      <g class="wh"><circle cx="476" cy="380" r="22" fill="#0b2438" stroke="#9fe043" stroke-width="7"/><path d="M476 362v36M458 380h36" stroke="#9fe043" stroke-width="4"/></g>
+    </svg>
+    <i class="spk" style="left:12%;top:20%;animation-delay:.2s"></i><i class="spk" style="left:86%;top:12%;animation-delay:1.1s"></i><i class="spk" style="left:48%;top:-6%;animation-delay:1.8s"></i><i class="spk" style="left:92%;top:52%;animation-delay:.7s"></i>
+  </div>
+  <div class="ct-l"><b>Everything for your health, in one cart</b><small>MAYARESA ID · Detox · Arterial Cleanse · Wholefood Multivitamins · Fonio</small><span class="ct-go"><span class="ct-t">Tap to start shopping</span><i aria-hidden="true">▾</i></span></div>
+</button>
+<div class="shopbody" id="shopbody" hidden>
   <div class="hiw" aria-label="How it works">
     <h3>How it works</h3>
   <ol>
@@ -1008,6 +1066,7 @@ body #shop .card .pr{color:#ffffff}
   </div>
   <div class="tabs" role="toolbar" aria-label="Filter products" id="tabs"></div>
   <div class="grid" id="grid"></div>
+  </div>
 </section>
 
 <style>
@@ -1480,6 +1539,15 @@ function fw(root){if(!root||root.nodeType!==1||root.closest&&root.closest('.fw,s
  L.forEach(n=>{const parts=n.nodeValue.split(/(fonio)/i);if(parts.length<2)return;const fr=document.createDocumentFragment();parts.forEach((t,i)=>{if(!t)return;if(i%2){const sp=document.createElement('span');sp.className='fw';sp.textContent=t;fr.appendChild(sp)}else fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})}
 fw(document.body);
 new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType===1)fw(n);else if(n.nodeType===3&&n.parentElement)fw(n.parentElement)}))).observe(document.body,{childList:true,subtree:true});
+
+/* Shop cart */
+const SB=$('shopbody'),CW=$('cartw');
+function openShop(){if(!SB||!SB.hidden)return;SB.hidden=false;CW.setAttribute('aria-expanded','true');CW.querySelector('.ct-t').textContent='Close the shop'}
+function closeShop(){if(!SB||SB.hidden)return;SB.hidden=true;CW.setAttribute('aria-expanded','false');CW.querySelector('.ct-t').textContent='Tap to start shopping'}
+if(CW)CW.addEventListener('click',()=>{if(SB.hidden){openShop();setTimeout(()=>SB.scrollIntoView({behavior:'smooth',block:'start'}),60)}else{closeShop();$('shop').scrollIntoView({block:'start'})}});
+const _siv=Element.prototype.scrollIntoView;Element.prototype.scrollIntoView=function(...a){if(SB&&SB.hidden&&(this.id==='grid'||this.id==='tabs'||SB.contains(this)))openShop();return _siv.apply(this,a)};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#shop"],a[href="#grid"],a[href="#tabs"],[data-goshop]');if(a)openShop()},true);
+if(/^#(shop|grid)$/.test(location.hash))openShop();
 cards();setInterval(cards,36e5);document.addEventListener('click',e=>{if(e.target.closest('[data-reg]'))setTimeout(cards,60)});
 if(location.hash==='#room'||location.hash==='#season-room'){setTimeout(()=>{roomGate();openS($('rSheet'))},400)}
 }
