@@ -1112,7 +1112,7 @@ footer img{width:190px}footer .c{color:#f4efe3;font-size:14px}
 
 <style>
 .line{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;margin-bottom:8px}
-.line img{width:52px;height:52px;border-radius:10px;object-fit:cover;background:var(--navy2)}
+.line img{width:52px;height:52px;border-radius:10px;object-fit:cover;background:var(--navy2)}.line img.th{object-fit:contain;padding:3px}
 .line b{display:block;font-size:14.5px;line-height:1.2}.line small{color:var(--muted);font-size:13px}
 .mini{display:flex;align-items:center;gap:4px}.mini button{width:36px;height:36px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-weight:800;font-size:18px}.mini output{min-width:22px;text-align:center;font-weight:800}
 .fld{display:grid;gap:5px;margin-top:12px}.fld label,.fld .l{font-size:13.5px;font-weight:700}
@@ -1194,7 +1194,7 @@ const P=[
   use:'After you join, Mayaresa sends your face-scan link and questionnaire by email. Send medication photos or reports on WhatsApp whenever you need a review.',
   sum:[['Face Scan Health Check','Unlimited scans · BP, heart rate, stroke & heart risk, stress'],['Body Symptoms Analysis','Up to 3 a year · scored across 11 body areas'],['Medical Report & Medication Audit','Up to 3 a year · PDF report with recommendations']],
   blends:[['Face Scan Health Check','Unlimited','Blood pressure, heart rate, stroke and heart attack risk, stress, skin age and more, with a nutrition & lifestyle protocol.'],['Body Symptoms Analysis','Up to 3 a year','Nutri-Body® Analysis questionnaire scored across 11 areas.'],['Medical Report & Medication Audit','Up to 3 a year','PDF report with recommendations.']]},
- {id:'detox',cat:'detox',name:'Mayaresa Detox',sub:'Deep Tissue Cleanse · 6 oz bottle kit',who:'Start here',usd:175,ghs:750,imgs:[],art:'detox',regions:['us','gh'],
+ {id:'detox',cat:'detox',name:'Mayaresa Detox',sub:'Deep Tissue Cleanse · 6 oz bottle kit',who:'Start here',usd:175,ghs:750,imgs:[],thumb:'media/cell-detox.png',art:'detox',regions:['us','gh'],
   desc:'Gallbladder Flush / Mucus Elimination. A two-day cleanse. Kit: 4 Fluid Flush, 1 Olive Formula and 1 Cell Detox (6 oz bottles).',
   use:'Days 1 and 2: Detox Water (1½ cups fresh lemon juice in 2 litres of pure water, a little honey if desired) and the Mayaresa Detox Soup are your only food and fluids. Day 1: Fluid Flush at 6 pm and 8 pm, Olive Formula at 10 pm, then lie on your right side with knees drawn up for about 20 minutes. Day 2: Fluid Flush at 6 am and 8 am, Cell Detox at 8 pm. Repeat every 3 to 4 months.',
   blends:[['Fluid Flush × 4','Liver & gallbladder','Herbal cleanse in 6 oz bottles. Keep refrigerated.'],['Olive Formula × 1','Day 1, 10 pm','Shake well before drinking.'],['Cell Detox × 1','Day 2, 8 pm','Herbal cleanse for the deep tissues.']]},
@@ -1280,7 +1280,7 @@ function checkout(){
   if(!items.length){$('cBody').innerHTML='<p class="fine" style="font-size:15px">Your basket is empty. Add the Detox or a multivitamin to get started.</p>';return}
   const f=id=>{const e=$(id);return e?e.value:''};
   const keep={nm:f('fNm'),ph:f('fPh'),ad:f('fAd'),nt:f('fNt'),em:f('fEm'),db:f('fDb')};
-  $('cBody').innerHTML=items.map(([k,q])=>{const p=P.find(x=>x.id===k);return `<div class="line">${p.imgs.length?`<img src="${imgOf(p)}" alt="">`:'<img alt="">'}<p><b>${esc(p.name)}</b><small>${pm(p)}${price(p)==null?'':' each'}</small></p><div class="mini"><button type="button" data-dec="${k}" aria-label="One fewer">−</button><output>${q}</output><button type="button" data-inc="${k}" aria-label="One more">+</button></div></div>`}).join('')+
+  $('cBody').innerHTML=items.map(([k,q])=>{const p=P.find(x=>x.id===k);return `<div class="line">${p.thumb||p.imgs.length?`<img src="${p.thumb||imgOf(p)}" alt=""${p.thumb?' class="th"':''}>`:'<img alt="">'}<p><b>${esc(p.name)}</b><small>${pm(p)}${price(p)==null?'':' each'}</small></p><div class="mini"><button type="button" data-dec="${k}" aria-label="One fewer">−</button><output>${q}</output><button type="button" data-inc="${k}" aria-label="One more">+</button></div></div>`}).join('')+
   `<div class="tot"><span style="font-weight:700">Products total</span><b>${money(total())}</b></div>${ced(total())}<p class="fine">${onlyMid?'MAYARESA ID is delivered remotely, no shipping needed.':gh?'Delivery cost is confirmed on WhatsApp before you pay.':'Shipping is confirmed on WhatsApp before you pay.'}</p>
   <div class="fld"><label for="fNm">${hasMid?'Full name':'Your name'}</label><input id="fNm" autocomplete="name"></div>
   <div class="fld"><label for="fPh">Your WhatsApp number</label><input id="fPh" type="tel" inputmode="tel" autocomplete="tel" placeholder="${gh?'e.g. 024 000 0000':'e.g. (704) 555-0100'}"></div>
