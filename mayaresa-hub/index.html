@@ -287,7 +287,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 @media (prefers-reduced-motion:reduce){.sb2 .ph{animation:none}}
 @media(max-width:370px){.sb2 .st em{display:inline-block!important}}
 </style>
-<style>.shophead{-webkit-tap-highlight-color:transparent;transition:transform .15s}.shophead:active{transform:scale(.98)}.shophead:focus-visible{outline:3px solid #80CD29;outline-offset:4px;border-radius:18px}</style></head>
+<style>.shophead{-webkit-tap-highlight-color:transparent;transition:transform .15s}.shophead:active{transform:scale(.98)}.shophead:focus-visible{outline:3px solid #80CD29;outline-offset:4px;border-radius:18px}</style><style>#sSheet textarea#sMd{width:100%;box-sizing:border-box;font:inherit;font-size:16px;border-radius:12px;padding:10px 12px;resize:vertical;min-height:78px}#sSheet .fhint{display:block;margin-top:5px;font-size:12.5px;line-height:1.35;opacity:.8}</style></head>
 <body>
 <div class="app" id="top">
 
@@ -1204,7 +1204,7 @@ body #shop .card .pr{color:#ffffff}
   <div class="ssn-p">
     <div><i>1</i><span><b>A whole month</b>Do your 2-day Detox any time that month.</span></div>
     <div><i>2</i><span><b>Free 15-min consultation</b>Optional, with Mayaresa, during your season.</span></div>
-    <div><i>3</i><span><b>Private Season Room</b>Guide video and updates, by code.</span></div>
+    <div><i>3</i><span><b>Private Season Room</b>Season updates and support, by code.</span></div>
     <div><i>4</i><span><b>Then nourish</b>Rebuild with wholefood multivitamins.</span></div>
   </div>
   <button type="button" class="ssn-r" id="roomBtn"><span>Already joined? Enter the Season Room<small>Use the code Mayaresa sent you</small></span><span class="k" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span></button>
@@ -1773,7 +1773,7 @@ function seasonInfo(){const s=nextSeason()||SEASONS[0],st=state(s),gh=reg()==='g
  <p class="si-p">A two-day, deep tissue cleanse for the gallbladder and mucus elimination. For two days, the Detox Water and the Mayaresa Detox Soup are your only food and fluids, alongside the six bottles in your kit.</p>
  <ul class="si-l"><li><b>Your kit</b>4 Fluid Flush, 1 Olive Formula and 1 Cell Detox (6 oz bottles)</li><li><b>Two days</b>Day 1 evening and Day 2, with simple bottle timings</li><li><b>${gh?'GH₵750':'$175'}</b>per kit, ${gh?'delivery':'shipping'} confirmed on WhatsApp</li></ul>
  <h5 class="si-s">Why join a season?</h5>
- <ul class="si-l"><li><b>Join others</b>Cleanse in the same month as the whole Mayaresa community</li><li><b>A whole month</b>Start on the suggested Monday or any day in ${MON[s.m]}</li><li><b>Free 15-minute consultation</b>Optional, with Mayaresa, during your season</li><li><b>Private Season Room</b>Guide video and season updates, opened with your code</li></ul>
+ <ul class="si-l"><li><b>Join others</b>Cleanse in the same month as the whole Mayaresa community</li><li><b>A whole month</b>Start on the suggested Monday or any day in ${MON[s.m]}</li><li><b>Free 15-minute consultation</b>Optional, with Mayaresa, during your season</li><li><b>Medication review</b>Mayaresa reviews your medications and sends you a short report before you start</li><li><b>Private Season Room</b>Season updates and support, opened with your code</li></ul>
  <button type="button" class="si-join" data-sjoin="${s.id}" style="--c:${s.c}">Join the ${nm(s)} <i aria-hidden="true">→</i></button>
  <button type="button" class="si-more" data-info="detox">See the full 2-day protocol</button>`}
 function openS(sh){$('veil').classList.add('open');sh.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>{const x=sh.querySelector('[data-close]');x&&x.focus()},50)}
@@ -1784,6 +1784,7 @@ function joinForm(id){cur=SEASONS.find(s=>s.id===id)||nextSeason()||SEASONS[0];c
  <div class="fld"><label for="sNm">Your name</label><input id="sNm" autocomplete="name"></div>
  <div class="fld"><label for="sPh">Your WhatsApp number</label><input id="sPh" type="tel" inputmode="tel" autocomplete="tel" placeholder="${gh?'e.g. 024 000 0000':'e.g. (704) 555-0100'}"></div>
  <div class="fld"><label for="sCt">${gh?'Your town or area':'Your city and state'}</label><input id="sCt" autocomplete="${gh?'off':'address-level2'}" placeholder="${gh?'e.g. East Legon, Accra':'e.g. Charlotte, NC'}"></div>
+ <div class="fld"><label for="sMd">Medications you take</label><textarea id="sMd" rows="3" placeholder="List any prescription medicines, with the dose if you know it. Write None if you take none."></textarea><small class="fhint">This lets Mayaresa review your medications, personalise your Detox, and send you a short report before you start.</small></div>
  <div class="fld"><span class="l">Gender</span><div class="seg" role="group" aria-label="Gender"><button type="button" data-sg="Female" aria-pressed="${gender==='Female'}">Female</button><button type="button" data-sg="Male" aria-pressed="${gender==='Male'}">Male</button></div></div>
  <div class="fld"><span class="l">When will you start?</span><div class="seg" role="group" aria-label="Start"><button type="button" data-ss="suggested" aria-pressed="${startOpt==='suggested'}">${fd(cur.start).replace(/^\w+, /,'')} (suggested)</button><button type="button" data-ss="later" aria-pressed="${startOpt==='later'}">Another day in ${MON[cur.m]}</button></div></div>
  <div class="fld"><span class="l">Your Detox kit</span><div class="seg" role="group" aria-label="Detox kit"><button type="button" data-sk="send" aria-pressed="${kitOpt==='send'}">Send me a kit · ${price}</button><button type="button" data-sk="have" aria-pressed="${kitOpt==='have'}">I've already purchased a kit</button></div></div>
@@ -1794,7 +1795,7 @@ function joinForm(id){cur=SEASONS.find(s=>s.id===id)||nextSeason()||SEASONS[0];c
  sLink()}
 const v=id=>{const e=$(id);return e?e.value.trim():''};
 function sMsg(){const gh=reg()==='gh',y=cur.start.slice(0,4),ref='MDS-'+Date.now().toString(36).toUpperCase().slice(-5);
- return['MAYARESA DETOX SEASONS · JOIN REQUEST',`Season: ${nm(cur)} ${y} (${MON[cur.m]})`,`Start: ${startOpt==='suggested'?fd(cur.start)+' (suggested)':'Another day in '+MON[cur.m]}`,`Name: ${v('sNm')}`,`WhatsApp: ${v('sPh')}`,`Location: ${v('sCt')}`,`Country: ${gh?'Ghana':'US'}`,`Gender: ${gender||'-'}`,`Detox kit: ${kitOpt==='send'?'Please send my kit ('+(gh?'GH₵750':'$175')+')':"I've already purchased a kit"}`,`Free 15-min consultation: ${$('sCn')&&$('sCn').checked?'Yes please':'No thanks'}`,`Ref: ${ref}`].join('\n')}
+ return['MAYARESA DETOX SEASONS · JOIN REQUEST',`Season: ${nm(cur)} ${y} (${MON[cur.m]})`,`Start: ${startOpt==='suggested'?fd(cur.start)+' (suggested)':'Another day in '+MON[cur.m]}`,`Name: ${v('sNm')}`,`WhatsApp: ${v('sPh')}`,`Location: ${v('sCt')}`,`Medications: ${v('sMd')||'Not given'}`,`Country: ${gh?'Ghana':'US'}`,`Gender: ${gender||'-'}`,`Detox kit: ${kitOpt==='send'?'Please send my kit ('+(gh?'GH₵750':'$175')+')':"I've already purchased a kit"}`,`Free 15-min consultation: ${$('sCn')&&$('sCn').checked?'Yes please':'No thanks'}`,`Ref: ${ref}`].join('\n')}
 function sLink(){const a=$('sSend');if(a)a.href='https://api.whatsapp.com/send?phone='+WA+'&text='+encodeURIComponent(sMsg())}
 document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
  if('close' in d&&(t.getAttribute('href')||'').startsWith('#')){document.querySelectorAll('.sheet.open').forEach(x=>x.classList.remove('open'));$('veil').classList.remove('open');document.body.style.overflow=''}
@@ -1803,7 +1804,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t
  else if(d.sjoin){document.querySelectorAll('.sheet.open').forEach(x=>x.classList.remove('open'));joinForm(d.sjoin);openS($('sSheet'))}
  else if(d.sg){gender=d.sg;t.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===t));sLink()}
  else if(d.ss){startOpt=d.ss;t.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===t));sLink()}
- else if(d.sk){kitOpt=d.sk;const keep={n:v('sNm'),p:v('sPh'),c:v('sCt'),k:$('sCn').checked};joinForm(cur.id);$('sNm').value=keep.n;$('sPh').value=keep.p;$('sCt').value=keep.c;$('sCn').checked=keep.k;sLink()}
+ else if(d.sk){kitOpt=d.sk;const keep={n:v('sNm'),p:v('sPh'),c:v('sCt'),md:v('sMd'),k:$('sCn').checked};joinForm(cur.id);$('sNm').value=keep.n;$('sPh').value=keep.p;$('sCt').value=keep.c;$('sMd').value=keep.md;$('sCn').checked=keep.k;sLink()}
  else if(t.id==='sSend'){const miss=[!v('sNm')&&'your name',!v('sPh')&&'your WhatsApp number'].filter(Boolean);if(miss.length){e.preventDefault();const er=$('sErr');er.textContent='Please add '+miss.join(' and ')+'.';er.hidden=false}else sLink()}
  else if(t.id==='roomBtn'){roomGate();openS($('rSheet'))}
  else if(t.id==='rcGo'){unlock()}
