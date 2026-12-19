@@ -39,7 +39,255 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 /*STAGEFIX*/@media(max-width:480px){.stage .it.i1{left:1.3vw;right:auto;margin-left:0}.stage .it.i1 img{height:30vw}.stage .it.i2{left:22.5vw;right:auto;margin-left:0}.stage .it.i2 .duo img{height:21.5vw}.stage .it.i2 .duo img.cdx{height:24vw}.stage .it.i3{left:48.5vw;right:auto;margin-left:0}.stage .it.i3 img{height:58vw}.stage .it.i4{left:75.3vw;right:auto;margin-left:0}.stage .it.i4 img{height:27.5vw}}@media(min-width:720px){.stage .it.i1{left:calc(50% - min(45.6vw,638px))}.stage .it.i1 img{height:min(30.8vw,431px)}.stage .it.i2{left:calc(50% - min(25.3vw,354px))}.stage .it.i2 .duo img{height:min(23.8vw,333px)}.stage .it.i2 .duo img.cdx{height:min(25.9vw,363px)}.stage .it.i3{margin-left:min(2vw,28px)}.stage .it.i3 img{height:min(48.8vw,683px)}.stage .it.i4{left:calc(50% + min(24.9vw,349px))}}/*/STAGEFIX*/
 </style>
-</head>
+<style>/*SIX*/
+.stage .it.i5,.stage .it.i6{position:absolute;display:flex;flex-direction:column;align-items:center}
+.stage .it.i5 .tg{background:#b07cff;color:#fff;box-shadow:0 0 14px rgba(176,124,255,.6)}
+.stage .it.i6 .tg{background:#c98a4b;color:#fff;box-shadow:0 0 14px rgba(201,138,75,.6)}
+.stage .it.i5 .tg i,.stage .it.i6 .tg i{background:#fff;color:#0b2438}
+.stage .it.i6{align-items:flex-end!important}.stage .it.i1{align-items:flex-start!important}
+.stage .it.i5 img,.stage .it.i6 img{filter:drop-shadow(0 12px 16px rgba(0,0,0,.55))}
+@media(max-width:719px){
+.stage .it .tg{font-size:8.5px!important;padding:4px 6px!important;letter-spacing:.04em}.stage .it .tg i{width:12px!important;height:12px!important;font-size:8px!important;margin-right:3px}
+.stage .it.i1 img{height:23vw!important}.stage .it.i2 .duo img{height:16vw!important}.stage .it.i2 .duo img.cdx{height:18vw!important}
+.stage .it.i5 img{height:22vw}.stage .it.i3 img{height:41vw!important}.stage .it.i4 img{height:19.5vw!important}.stage .it.i6 img{height:17vw}.stage .it.i6{align-items:flex-end!important}.stage .it.i1{align-items:flex-start!important}
+.stage .it.i1{bottom:22%!important}.stage .it.i2{bottom:34%!important}.stage .it.i5{bottom:19%}.stage .it.i3{bottom:6%!important}.stage .it.i4{bottom:30%!important}.stage .it.i6{bottom:10%}}
+@media(min-width:720px){
+.stage .it.i1 img{height:min(23vw,322px)!important}.stage .it.i2 .duo img{height:min(17.5vw,245px)!important}.stage .it.i2 .duo img.cdx{height:min(19.5vw,273px)!important}
+.stage .it.i5 img{height:min(20vw,280px)}.stage .it.i3 img{height:min(38vw,532px)!important}.stage .it.i4 img{height:min(19.5vw,273px)!important}.stage .it.i6 img{height:min(17vw,238px)}
+.stage .it.i5{bottom:14%}.stage .it.i6{bottom:12%}}
+</style><style>#pBody .vgrp{margin:18px -16px 0;padding:18px 16px 8px;border-top:1px solid var(--line);border-radius:0}#pBody .vgrp>*:first-child{margin-top:0}</style><style>
+.nxs.sbn{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"ic k c" "ic t c" "ic d c" "go go go";gap:2px 14px;align-items:center;margin:18px 0 4px;padding:20px 18px 18px;border-radius:26px;overflow:hidden;isolation:isolate;text-decoration:none;color:#fff;border:2px solid var(--c);background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--c) 55%,#0b2438) 0%,#0b2438 55%,#06131f 100%);box-shadow:0 0 0 1px rgba(255,255,255,.06),0 0 40px color-mix(in srgb,var(--c) 45%,transparent),0 18px 40px rgba(0,0,0,.35);animation:mhsbglow 3.2s ease-in-out infinite}
+@keyframes mhsbglow{50%{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 0 70px color-mix(in srgb,var(--c) 70%,transparent),0 18px 40px rgba(0,0,0,.35)}}
+.nxs.sbn::before{content:"";position:absolute;inset:-60% -30%;z-index:-1;background:conic-gradient(from 0deg,transparent 0 70%,color-mix(in srgb,var(--c) 45%,transparent) 80%,transparent 90%);animation:mhspin 7s linear infinite;opacity:.55}
+.sbn .sb-fx{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.sbn .sb-fx b{position:absolute;top:-12px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.8;box-shadow:0 0 8px var(--c);animation:mhsbfall 6s linear infinite}
+.sbn .sb-fx b:nth-child(1){left:6%;animation-delay:-1s}.sbn .sb-fx b:nth-child(2){left:14%;animation-delay:-3.5s;width:4px;height:4px}.sbn .sb-fx b:nth-child(3){left:22%;animation-delay:-5s}.sbn .sb-fx b:nth-child(4){left:31%;animation-delay:-2s;width:3px;height:3px}.sbn .sb-fx b:nth-child(5){left:40%;animation-delay:-4.2s}.sbn .sb-fx b:nth-child(6){left:48%;animation-delay:-.4s;width:4px;height:4px}.sbn .sb-fx b:nth-child(7){left:57%;animation-delay:-2.8s}.sbn .sb-fx b:nth-child(8){left:65%;animation-delay:-5.6s;width:3px;height:3px}.sbn .sb-fx b:nth-child(9){left:72%;animation-delay:-1.7s}.sbn .sb-fx b:nth-child(10){left:80%;animation-delay:-3.1s;width:5px;height:5px}.sbn .sb-fx b:nth-child(11){left:88%;animation-delay:-4.8s}.sbn .sb-fx b:nth-child(12){left:94%;animation-delay:-.9s;width:3px;height:3px}.sbn .sb-fx b:nth-child(13){left:36%;animation-delay:-5.9s;width:3px;height:3px}.sbn .sb-fx b:nth-child(14){left:84%;animation-delay:-2.3s}
+@keyframes mhsbfall{to{transform:translateY(260px) translateX(18px)}}
+.sbn .sb-ic{grid-area:ic;width:64px;height:64px;border-radius:20px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 22%,transparent);border:1.5px solid var(--c);color:var(--c);box-shadow:0 0 24px color-mix(in srgb,var(--c) 50%,transparent)}
+.sbn .sb-ic svg{width:40px;height:40px;flex:none}.sbn span{flex:initial;font-weight:inherit}.sbn .sb-t{font-weight:400}
+.sbn .sb-k{grid-area:k;font-size:11px;font-weight:900;letter-spacing:.22em;color:var(--c)}
+.sbn .sb-t{grid-area:t;font-family:Anton,Impact,sans-serif;font-size:clamp(28px,8.4vw,40px);line-height:1.02;letter-spacing:.01em;text-transform:uppercase}
+.sbn .sb-t em{font-style:normal;color:var(--c)}
+.sbn .sb-d{grid-area:d;font-size:13.5px;color:#c9d6e0;font-weight:600}
+.sbn .sb-c{grid-area:c;display:grid;place-items:center;width:70px;height:70px;border-radius:50%;background:#fff;color:#0b2438;box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 40%,transparent)}
+.sbn .sb-fx b{padding:0;font-size:0;flex:none}.sbn .sb-c b{background:none;padding:0;color:#0b2438;font-weight:400;font-family:Anton,Impact,sans-serif;font-size:28px;line-height:1;margin-top:8px}.sbn .sb-c small{color:#0b2438;display:block;font-size:9.5px;font-weight:800;margin-top:-14px;letter-spacing:.04em}
+.sbn .sb-go{grid-area:go;margin-top:14px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--c);color:#0b2438;font-weight:900;font-size:17px;border-radius:999px;padding:13px 18px;animation:mhpulse 2s infinite}
+.sbn .sb-go i{font-style:normal}
+.si-h{border-radius:20px;padding:18px 16px;color:#fff;background:radial-gradient(120% 120% at 0 0,color-mix(in srgb,var(--c) 55%,#0b2438),#0b2438 65%);border:2px solid var(--c);margin-bottom:14px;position:relative}
+.si-h .si-ic{position:absolute;right:14px;top:14px;color:var(--c)}.si-h .si-ic svg{width:44px;height:44px}
+.si-h small{font-size:11px;font-weight:900;letter-spacing:.2em;color:var(--c)}
+.si-h h4{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1.05;margin:6px 0;text-transform:uppercase;color:#fff}.si-h h4 em{font-style:normal;color:var(--c)}
+.si-h p{margin:0;color:#c9d6e0;font-size:14.5px}
+.si-s{font-size:18px;margin:16px 0 6px}.si-p{margin:0;font-size:15px;line-height:1.5}
+.si-l{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.si-l li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px 10px 38px;position:relative;font-size:14px;color:var(--muted)}
+.si-l li::before{content:"✓";position:absolute;left:12px;top:10px;width:18px;height:18px;border-radius:50%;background:#80CD29;color:#0b2438;font-weight:900;font-size:11px;display:grid;place-items:center}
+.si-l b{display:block;color:var(--ink);font-size:15px}
+.si-join{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:18px;border:0;border-radius:16px;padding:16px;background:var(--c);color:#0b2438;font-weight:900;font-size:17px;cursor:pointer;box-shadow:0 10px 24px color-mix(in srgb,var(--c) 40%,transparent)}
+.si-join i{font-style:normal}
+.si-more{display:block;width:100%;margin-top:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:13px;font-weight:800;font-size:15px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.nxs.sbn,.nxs.sbn::before,.sbn .sb-fx b,.sbn .sb-go{animation:none}}
+</style><style>
+.creed{position:relative;margin:20px 0 6px;padding:2px;border-radius:26px;background:conic-gradient(from var(--ca,0deg),#ffd166,#80CD29,#5fb8ff,#e63946,#ffd166);animation:mhcr 8s linear infinite;box-shadow:0 0 34px rgba(255,209,102,.25)}
+@property --ca{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes mhcr{to{--ca:360deg}}
+.cr-in{border-radius:24px;padding:22px 18px 20px;text-align:center;background:radial-gradient(90% 120% at 50% 0%,#173f5a 0%,#0b2438 55%,#06131f 100%)}
+.cr-k{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:900;letter-spacing:.32em;color:#ffd166}
+.cr-k i{display:block;width:26px;height:1.5px;background:linear-gradient(90deg,transparent,#ffd166)}.cr-k i:last-child{background:linear-gradient(90deg,#ffd166,transparent)}
+.tv .creed p.cr-w{margin:8px 0 0;padding-bottom:.14em;font-family:Lora,Georgia,serif;font-weight:700;font-size:clamp(36px,11vw,54px);line-height:1;letter-spacing:.06em;background:linear-gradient(180deg,#ffe7a3,#e6b84c 55%,#b88a2a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(230,184,76,.35))}
+.tv .creed p.cr-m{margin:8px 0 0;font-family:Lora,Georgia,serif;font-style:italic;font-size:clamp(19px,5.4vw,24px);color:#9fe043}
+.cr-m b{color:#ffd166;margin:0 6px;font-style:normal}
+.cr-ln{display:block;width:90px;height:3px;border-radius:3px;margin:14px auto;background:linear-gradient(90deg,#80CD29,#ffd166,#e63946)}
+.tv .creed p.cr-s{margin:0 auto;max-width:440px;color:#dbe5ec;font-size:16px;line-height:1.5}
+.cr-s em{font-style:normal;font-weight:800;color:#fff}
+@media (prefers-reduced-motion:reduce){.creed{animation:none}}
+</style><style>.fdom{display:inline-flex;align-items:center;gap:10px;margin:12px auto 6px;padding:10px 20px 10px 10px;border-radius:999px;background:#0b2438;border:2px solid #80CD29;color:#fff!important;text-decoration:none;font-weight:900;font-size:20px;box-shadow:0 0 22px rgba(128,205,41,.35)}.fdom b{color:#80CD29}.fdom span{width:32px;height:32px;border-radius:50%;background:#80CD29;display:grid;place-items:center}.fdom svg{width:22px;height:22px}</style><style>
+.bar .tagx.tagh{font-family:Lora,Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:clamp(23px,6.5vw,29px)!important;letter-spacing:0!important;color:#9fe043!important;text-transform:none!important;white-space:nowrap;line-height:1.05;margin-top:-5px;justify-self:center!important;justify-content:center!important;text-align:center!important}
+.tv .creed p.cr-v{margin:12px 0 0;font-family:Lora,Georgia,serif;font-style:italic;font-weight:700;font-size:clamp(17px,4.8vw,20px);color:#ffd166}
+</style><style>
+.ffh{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:12px;padding:16px 14px 0;margin-bottom:-6px}
+.ff-ln{flex:1;max-width:120px;height:1px;background:linear-gradient(90deg,transparent,#e6b84c)}.ff-ln.r{background:linear-gradient(90deg,#e6b84c,transparent)}
+.ff-p{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;border:1px solid rgba(230,184,76,.55);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.01));box-shadow:0 0 18px rgba(230,184,76,.18),inset 0 1px 0 rgba(255,255,255,.08);white-space:nowrap}
+.ff-p b{font-family:Lora,Georgia,serif;font-weight:700;font-size:clamp(15px,4.2vw,20px);letter-spacing:.16em;text-transform:uppercase}
+.ff-p .ff-a{color:#9fe043}.ff-p .ff-b{color:#e6b84c}
+.ff-p i{font-family:Lora,Georgia,serif;font-style:italic;font-size:clamp(15px,4.2vw,20px);color:#e63946}
+.ff-p .ff-i{width:15px;height:15px;flex:none}
+</style><style>.ffd{margin:0;cursor:default}.ffd strong{font-family:Inter,sans-serif;font-weight:900;font-size:clamp(17px,4.8vw,20px);color:#fff;white-space:nowrap}.ffh .ff-ln{background:linear-gradient(90deg,transparent,#80CD29)}.ffh .ff-ln.r{background:linear-gradient(90deg,#80CD29,transparent)}</style><style>.bar .wm.wmi{background:none;letter-spacing:0;line-height:1;display:block}.bar .wm.wmi{justify-self:center}.bar .wm.wmi img{display:block;height:.765em;width:auto;filter:drop-shadow(0 1px 6px rgba(0,0,0,.35))}</style><style>#shop .card .im img[src*="bitters"],#pSheet .dimg img[src*="bitters"],#cart img[src*="bitters"],.line img[src*="bitters"]{object-fit:contain!important;padding:6px 0}#shop .card .im img[src*="bitters"]{width:29%;height:auto;max-height:none;padding:0}</style><style>
+.atv{background:linear-gradient(180deg,#2a2118,#1d1813);border:6px solid #80CD29;border-radius:24px;padding:14px;color:#f4f6f1;box-shadow:0 0 0 2px rgba(201,138,75,.35),0 16px 34px rgba(0,0,0,.4);display:grid;gap:11px;margin-top:4px}
+.atv .live{display:inline-flex;align-items:center;gap:6px;border:2px solid #FFF200;color:#FFF200;border-radius:999px;padding:3px 10px;font-weight:900;font-size:11px;letter-spacing:.18em}.atv .live i{width:8px;height:8px;border-radius:50%;background:#ff3b30;animation:blink 1.4s infinite}.atv .ch{font-weight:900;font-size:13.5px;letter-spacing:.04em;white-space:nowrap}.atv .live{white-space:nowrap;letter-spacing:.12em!important;padding:3px 8px!important}.atv .ch b{color:#80CD29}
+.atv-k{display:flex;align-items:center;gap:8px;justify-content:center;font-weight:900;letter-spacing:.14em;font-size:13px;color:#f4f6f1}
+.atv-k svg{width:26px;height:26px;flex:none}
+.atv .ch em{white-space:nowrap;font-style:normal;background:#c98a4b;color:#1d1813;border-radius:6px;padding:1px 6px;margin-left:4px;font-size:12px;vertical-align:2px}
+.atv-screen{position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.atv-play{all:unset;cursor:pointer;display:block;position:absolute;inset:0}
+.atv-play img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block;filter:saturate(1.1)}
+.atv-play::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.55))}
+.atv .play{position:absolute;left:50%;top:46%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#FFF200;z-index:1;animation:pp 1.8s infinite}
+.atv .play::after{content:"";position:absolute;left:25px;top:19px;border-left:20px solid #272727;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.atv-dur{position:absolute;left:10px;bottom:9px;z-index:1;background:#80CD29;color:#1d2a0c;font-weight:900;font-size:13px;border-radius:999px;padding:4px 11px}
+.atv-screen video{position:absolute;inset:0;width:100%;height:100%;background:#000}
+.atv h3{font-size:21px;color:#fff;margin:2px 0 0}
+.atv-steps{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:s}
+.atv-steps li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:start;background:rgba(255,255,255,.05);border:1px solid rgba(201,138,75,.35);border-radius:12px;padding:9px 10px}
+.atv-steps li::before{content:counter(s);grid-row:span 2;width:30px;height:30px;border-radius:50%;background:#c98a4b;color:#1d1813;font-weight:900;display:grid;place-items:center;font-size:15px}
+.atv-steps b{color:#9fe043;font-size:15.5px}
+.atv-steps span{color:#d6d0c6;font-size:14px;line-height:1.4}
+.atv-more{color:#c9bfb2;font-size:13.5px;text-align:center;margin:-2px 0 0}
+.aweb{margin-top:12px;display:flex;align-items:center;gap:12px;text-decoration:none;background:#fff;border:2px solid #80CD29;border-radius:16px;padding:12px 14px;color:#14263a}
+.aweb-i{flex:none;width:40px;height:40px;border-radius:50%;background:#80CD29;display:grid;place-items:center}
+.aweb-i svg{width:22px;height:22px;fill:none;stroke:#1d2a0c;stroke-width:2}
+.aweb small{display:block;font-size:12.5px;color:#5b6b7a;font-weight:600}
+.aweb b{font-size:16.5px;color:#14263a}
+.aweb>i{margin-left:auto;font-style:normal;font-weight:900;font-size:20px;color:#4d8a12}
+</style>
+<style>
+#shop .tabs{display:block;position:sticky;background:linear-gradient(180deg,#0f2a40,#0b2236);border:1px solid rgba(166,224,90,.25);border-radius:20px;margin:0 8px;padding:10px 8px 10px;box-shadow:0 10px 24px rgba(0,0,0,.35);overflow:visible}
+#shop .tabs .cath{display:flex;justify-content:space-between;align-items:center;padding:0 4px 8px}
+#shop .tabs .cath span{font-size:11px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#a6e05a}
+#shop .tabs .call{all:unset;cursor:pointer;font-size:12px;font-weight:800;color:#f4efe3;border:1.5px solid rgba(166,224,90,.45);border-radius:999px;padding:4px 11px;min-height:0}
+#shop .tabs .call[aria-pressed=true]{background:#a6e05a;color:#0b2438;border-color:#a6e05a}
+#shop .tabs .cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+#shop .tabs .cat{--a:#80CD29;--a2:#2f6b0f;all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;padding:9px 3px 8px;border-radius:15px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1.5px solid color-mix(in srgb,var(--a) 40%,transparent);color:#f4efe3;transition:transform .18s,box-shadow .25s,background .25s;min-width:0}
+#shop .tabs .cat i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--a) 45%,#fff 0%),var(--a2));box-shadow:0 0 0 2px color-mix(in srgb,var(--a) 55%,transparent),0 4px 10px rgba(0,0,0,.35);transition:transform .25s}
+#shop .tabs .cat svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round}
+#shop .tabs .cat svg .f{fill:#fff;stroke:none}
+#shop .tabs .cat b{font-size:12px;line-height:1.12;font-weight:800;letter-spacing:.01em}
+#shop .tabs .cat small{font-size:9.5px;line-height:1.15;color:#aebccb;font-weight:600}
+#shop .tabs .cat:hover{transform:translateY(-2px)}
+#shop .tabs .cat[aria-pressed=true]{background:linear-gradient(170deg,var(--a),var(--a2));border-color:var(--a);box-shadow:0 0 0 2px color-mix(in srgb,var(--a) 35%,transparent),0 8px 22px color-mix(in srgb,var(--a) 45%,transparent);transform:translateY(-2px)}
+#shop .tabs .cat[aria-pressed=true] i{transform:scale(1.08);background:rgba(255,255,255,.22);box-shadow:0 0 0 2px rgba(255,255,255,.7)}
+#shop .tabs .cat[aria-pressed=true] small{color:rgba(255,255,255,.9)}
+#shop .tabs .cat[aria-pressed=true]::after{content:"";position:absolute;bottom:-7px;left:50%;margin-left:-6px;border:6px solid transparent;border-top-color:var(--a2);border-bottom:0}
+#shop .tabs .cat .fw{color:inherit!important;font-weight:inherit;background:none}#shop .tabs .cat[aria-pressed=true],#shop .tabs .cat[aria-pressed=true] b{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+#shop .tabs .c-herbal{--a:#80CD29;--a2:#2f6b0f}
+#shop .tabs .c-whole{--a:#e0a92e;--a2:#8a5a0c}
+#shop .tabs .c-garden{--a:#c98a4b;--a2:#6b3f17}
+#shop .tabs .c-mid{--a:#3fa9f5;--a2:#14527f}
+</style>
+<style>
+#shop .tabs[hidden]{display:none!important}
+.secbar{--a:#80CD29;--a2:#2f6b0f;grid-column:1/-1;position:relative;display:flex;align-items:center;gap:12px;padding:10px 14px 10px 10px;margin:14px 0 2px;border-radius:18px;background:linear-gradient(100deg,var(--a2) 0%,color-mix(in srgb,var(--a2) 55%,#0b2236) 55%,#0b2236 100%);border:1.5px solid color-mix(in srgb,var(--a) 60%,transparent);box-shadow:0 8px 22px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.12);overflow:hidden;scroll-margin-top:150px;color:#fff}
+.secbar:first-child{margin-top:2px}
+.secbar::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--a)}
+.secbar::after{content:"";position:absolute;right:-30px;top:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--a) 35%,transparent),transparent 70%)}
+.secbar i{flex:none;width:46px;height:46px;margin-left:4px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,var(--a),var(--a2));box-shadow:0 0 0 2px rgba(255,255,255,.55),0 4px 12px rgba(0,0,0,.35)}
+.secbar svg{width:27px;height:27px;fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round}
+.secbar svg .f{fill:#fff;stroke:none}
+.secbar .st{display:flex;flex-direction:column;min-width:0;line-height:1.15;position:relative;z-index:1}
+.secbar b{font-size:19px;font-weight:900;letter-spacing:.01em;text-shadow:0 1px 3px rgba(0,0,0,.4)}
+.secbar small{font-size:12.5px;font-weight:700;color:color-mix(in srgb,var(--a) 55%,#fff);letter-spacing:.04em;text-transform:uppercase;margin-top:2px}
+.secbar small .fw{color:inherit!important;font-weight:inherit}
+.secbar em{margin-left:auto;position:relative;z-index:1;font-style:normal;font-size:11.5px;font-weight:800;white-space:nowrap;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 10px}
+.secbar.c-herbal{--a:#80CD29;--a2:#2f6b0f}
+.secbar.c-whole{--a:#e0a92e;--a2:#8a5a0c}
+.secbar.c-garden{--a:#c98a4b;--a2:#6b3f17}
+.secbar.c-mid{--a:#3fa9f5;--a2:#14527f}
+@media(max-width:370px){.secbar b{font-size:17px}.secbar em{display:none}}
+</style>
+<style>#shop .card.solo .im img[src*="bitters"]{width:52%}</style><style>/*LOCKUP*/
+.bar{flex-wrap:wrap!important;justify-content:center!important;row-gap:10px!important;padding-left:12px!important;padding-right:12px!important}
+.lockup{order:1;flex:0 0 auto;margin:0 auto;display:inline-flex;align-items:center;gap:2.4vw;text-decoration:none;position:relative;padding:5px 7px 5px 5px;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1.5px solid transparent;background-clip:padding-box;box-shadow:0 6px 18px rgba(0,0,0,.3),0 0 22px rgba(128,205,41,.14)}
+.lockup::before{content:"";position:absolute;inset:-1.5px;border-radius:inherit;padding:1.5px;background:linear-gradient(90deg,#80CD29,#e8cf8a 55%,#e63946);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.85}
+.lk-ic{flex:none;width:10.5vw;height:10.5vw;max-width:46px;max-height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 2px #80CD29,0 0 14px rgba(128,205,41,.55)}
+.lk-ic img{width:76%;height:auto;display:block}
+.lk-txt{display:flex;align-items:baseline;gap:2vw;white-space:nowrap}
+.lk-wm{height:3.7vw;max-height:22px;width:auto;display:block;align-self:center}
+.lk-tag{font-family:Lora,Georgia,serif;font-style:italic;font-weight:500;font-size:4.6vw;line-height:1;color:#9fe043;align-self:center;transform:translateY(-.06em)}
+.lk-hub{flex:none;position:relative;background:linear-gradient(180deg,#a6e05a,#6fb71f);color:#0b2438;font-weight:900;font-size:3.5vw;letter-spacing:.06em;line-height:1;padding:.42em .62em;border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 12px rgba(128,205,41,.45)}
+.bar .rsw{order:2}
+@media(min-width:720px){
+.bar{position:sticky;justify-content:center!important}
+.lockup{gap:16px;padding:7px 12px 7px 7px}
+.lk-ic{width:46px;height:46px;max-width:none;max-height:none}
+.lk-txt{gap:12px}.lk-wm{height:21px;max-height:none}.lk-tag{font-size:25px}.lk-hub{font-size:17px}
+.bar .rsw{position:absolute!important;right:max(24px,calc(50vw - 520px));top:50%;transform:translateY(-50%);width:auto!important;flex-basis:auto!important;margin:0!important}.lockup{margin:0!important}
+}
+@media(min-width:720px) and (max-width:1000px){.bar .rsw{position:static;transform:none;width:100%!important;flex-basis:100%!important}}
+.tv{padding-top:6px!important}
+</style>
+
+
+<style>/*SHOW2*/@media(max-width:719px){
+.stage{height:70vw!important;margin-top:-6px}
+.stage .it.i1 img{height:24.8vw!important}.stage .it.i2 .duo img{height:17.3vw!important}.stage .it.i2 .duo img.cdx{height:19.4vw!important}
+.stage .it.i5 img{height:23.8vw!important}.stage .it.i3 img{height:44.3vw!important}.stage .it.i4 img{height:21.1vw!important}.stage .it.i6 img{height:18.4vw!important}
+}</style>
+
+<style>/*VSW*/
+.bar{display:flex!important;flex-wrap:wrap!important;justify-content:center!important;align-items:center!important;column-gap:2vw!important;row-gap:7px!important;padding:calc(10px + env(safe-area-inset-top,0px)) 8px 8px!important}
+#rsUS{order:1}.lockup{order:2;margin:0!important;gap:1.9vw!important;padding:4px 6px 4px 4px!important}#rsGH{order:3}.ffx{order:4}
+.lk-ic{width:9.6vw!important;height:9.6vw!important}
+.lk-txt{gap:1.6vw!important}.lk-wm{height:3.05vw!important}.lk-tag{font-size:4vw!important}.lk-hub{font-size:3vw!important}
+.bar .rsv.rso{flex:none!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important;width:9.4vw;max-width:44px;min-width:34px;height:calc(9.6vw + 8px);max-height:58px;padding:0!important;border-radius:14px!important;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02))!important;border:1.5px solid rgba(128,205,41,.45)!important;color:#cfdbe6!important;box-shadow:none;transition:all .25s;position:relative;cursor:pointer}
+.bar .rsv .fl{display:block!important;font-size:4.6vw!important;line-height:1!important}
+.bar .rsv b{font-size:2.7vw!important;font-weight:900;letter-spacing:.08em;line-height:1}
+.bar .rsv.on{background:linear-gradient(180deg,#b9ec74,#6fb71f)!important;color:#06131f!important;border-color:#b9ec74!important;box-shadow:0 0 14px rgba(128,205,41,.6),inset 0 1px 0 rgba(255,255,255,.5)!important}
+.bar .rsv:not(.on){opacity:.8}
+.bar .rsv.on::after{content:"";position:absolute;bottom:-5px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#b9ec74;box-shadow:0 0 6px #b9ec74}
+.ffx{flex:0 0 100%;display:flex;align-items:center;justify-content:center;gap:10px;height:22px}
+.ffl{flex:1;max-width:90px;height:1px;background:linear-gradient(90deg,transparent,#80CD29)}
+.ffl.r{background:linear-gradient(90deg,#80CD29,transparent)}
+.ffp{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.ffp svg{width:12px;height:12px}.ffp svg.m{transform:scaleX(-1)}
+.ffp b{font-family:Inter,sans-serif;font-weight:800;font-size:12.5px;letter-spacing:.28em;background:linear-gradient(90deg,#fff 0%,#fff 40%,#e8cf8a 50%,#fff 60%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:ffsh 4.5s linear infinite}
+.ffp b:last-of-type{margin-right:-.28em}
+.ffp i{font-family:Lora,Georgia,serif;font-style:italic;font-weight:600;font-size:19px;line-height:1;color:#9fe043;text-shadow:0 0 10px rgba(128,205,41,.6);margin:0 1px}
+@keyframes ffsh{from{background-position:100% 0}to{background-position:-150% 0}}
+@media (prefers-reduced-motion:reduce){.ffp b{animation:none}}
+@media(min-width:720px){
+.bar{column-gap:14px!important}
+.lk-ic{width:46px!important;height:46px!important}.lk-txt{gap:12px!important}.lk-wm{height:21px!important}.lk-tag{font-size:25px!important}.lk-hub{font-size:17px!important}.lockup{gap:16px!important;padding:6px 12px 6px 6px!important}
+.bar .rsv.rso{width:48px;max-width:none;height:58px;max-height:none}.bar .rsv .fl{font-size:22px!important}.bar .rsv b{font-size:12px!important}
+.ffp b{font-size:14px}.ffp i{font-size:22px}.ffl{max-width:160px}}
+</style>
+<style>/*REGSHOP*/
+.lockup{margin:0 auto!important;gap:2.4vw!important;padding:5px 8px 5px 5px!important}
+.lk-ic{width:10.5vw!important;height:10.5vw!important}.lk-txt{gap:2vw!important}.lk-wm{height:3.7vw!important}.lk-tag{font-size:4.6vw!important}.lk-hub{font-size:3.5vw!important}
+@media(min-width:720px){.lockup{gap:16px!important;padding:6px 12px 6px 6px!important}.lk-ic{width:50px!important;height:50px!important}.lk-txt{gap:13px!important}.lk-wm{height:23px!important}.lk-tag{font-size:27px!important}.lk-hub{font-size:18px!important}}
+#shopbody{scroll-margin-top:110px}
+.regs .regb small,.regs .regb b{text-transform:none!important;letter-spacing:0!important}
+.regs{margin:4px 12px 14px;padding:14px 12px 12px;border-radius:20px;background:linear-gradient(180deg,#0f2a40,#0b2236);border:1.5px solid rgba(166,224,90,.45);box-shadow:0 10px 24px rgba(0,0,0,.3);text-align:center;transition:box-shadow .3s}
+.regs.flash{box-shadow:0 0 0 3px #a6e05a,0 0 30px rgba(166,224,90,.7)}
+.regs-q{margin:0 0 10px;font-size:15px;font-weight:900;color:#fff;letter-spacing:.01em}
+.regs-b{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.regs .regb{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;align-items:center;gap:9px;padding:11px 10px;border-radius:15px;background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.18);color:#e8eef4;text-align:left;transition:all .2s}
+.regs .regb .fl{font-size:28px;line-height:1;flex:none}
+.regs .regb .rt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.regs .regb b{font-size:15px;font-weight:900;line-height:1.1}
+.regs .regb small{font-size:11.5px;font-weight:600;color:#aebccb;line-height:1.2}
+.regs .regb .ck{display:none;position:absolute;top:-7px;right:-5px;width:22px;height:22px;border-radius:50%;background:#a6e05a;color:#0b2438;font-style:normal;font-weight:900;font-size:13px;place-items:center;box-shadow:0 0 0 2px #0b2236}
+.regs .regb.on{background:linear-gradient(160deg,#b9ec74,#6fb71f);border-color:#b9ec74;color:#06131f;box-shadow:0 0 16px rgba(128,205,41,.55)}
+.regs .regb.on small{color:#1d3a0a}
+.regs .regb.on .ck{display:grid}
+.regln{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:0 0 12px;border-radius:12px;background:#eef8e2;border:1px solid #b9ec74;color:#14263a}
+.regln span{font-size:22px;line-height:1}.regln p{margin:0;flex:1;font-size:14px}.regln b{white-space:nowrap}
+.regln button{all:unset;cursor:pointer;font-weight:800;font-size:13.5px;color:#2f6b0f;text-decoration:underline;padding:4px 2px}
+</style>
+<style>/*DOT*/
+.lk-dot{flex:none;align-self:center;width:1.9vw;height:1.9vw;max-width:10px;max-height:10px;border-radius:50%;background:#0b2438;border:.55vw solid #80CD29;box-sizing:border-box;box-shadow:0 0 0 1px rgba(166,224,90,.25),0 0 9px rgba(128,205,41,.9);animation:lkdot 2.6s ease-in-out infinite;margin:0 -.2vw}
+@keyframes lkdot{50%{box-shadow:0 0 0 3px rgba(166,224,90,.12),0 0 14px rgba(128,205,41,1)}}
+@media(min-width:720px){.lk-dot{width:10px;height:10px;border-width:2.6px;margin:0}}
+@media (prefers-reduced-motion:reduce){.lk-dot{animation:none}}
+</style>
+<style>/*SB2*/
+.secbar.sb2{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;min-height:128px;padding:14px 12px 14px 20px;margin:26px 0 4px;border-radius:24px;border-width:2px;overflow:visible;background:linear-gradient(115deg,var(--a2) 0%,color-mix(in srgb,var(--a2) 60%,#0b2236) 50%,#0b2236 100%)}
+.secbar.sb2:first-child{margin-top:14px}
+.secbar.sb2::before{border-radius:24px 0 0 24px;width:7px}
+.secbar.sb2::after{right:auto;left:-40px;top:-50px;width:180px;height:180px;opacity:.7}
+.sb2 .st{gap:4px}
+.sb2 .st b{font-size:clamp(21px,6.2vw,27px);line-height:1.05}
+.sb2 .st small{font-size:12px}
+.sb2 .st em{position:static;margin:6px 0 0;align-self:flex-start;font-style:normal;font-size:12px;font-weight:800;background:var(--a);color:#0b2236;border:0;border-radius:999px;padding:5px 12px;box-shadow:0 0 12px color-mix(in srgb,var(--a) 60%,transparent)}
+.sb2 .ph{position:relative;z-index:1;width:clamp(112px,33vw,150px);aspect-ratio:1;margin:-24px -4px -24px 0;border-radius:50%;background:#fff;padding:7%;box-shadow:0 0 0 4px var(--a),0 0 0 9px color-mix(in srgb,var(--a) 28%,transparent),0 14px 30px rgba(0,0,0,.45),0 0 34px color-mix(in srgb,var(--a) 55%,transparent);animation:sbfl 6s ease-in-out infinite}
+.sb2 .ph img{width:100%;height:100%;object-fit:contain;display:block;border-radius:50%}
+.secbar.sb2::before{display:none}
+.sb2.c-whole .ph img,.sb2.c-garden .ph img{transform:scale(1.22)}.sb2.c-herbal .ph img{transform:scale(1.08)}
+.sb2 .ph{overflow:hidden}
+@keyframes sbfl{50%{transform:translateY(-4px) rotate(-2deg)}}
+@media (prefers-reduced-motion:reduce){.sb2 .ph{animation:none}}
+@media(max-width:370px){.sb2 .st em{display:inline-block!important}}
+</style>
+<style>.shophead{-webkit-tap-highlight-color:transparent;transition:transform .15s}.shophead:active{transform:scale(.98)}.shophead:focus-visible{outline:3px solid #80CD29;outline-offset:4px;border-radius:18px}</style></head>
 <body>
 <div class="app" id="top">
 
@@ -58,9 +306,8 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .reg i{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
 </style>
 <header class="bar">
-  <a class="logo" href="#top" aria-label="Mayaresa Hub home"><img src="icon_dark.png" alt=""></a>
-  <div class="nm brand"><span class="wm">MAYARESA</span><span class="hub">HUB</span><span class="br"></span><span class="tagx"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15C3 12 2 6 8 1c6 5 5 11 0 14z" fill="#80CD29"/><path d="M8 14V5" stroke="#06131f" stroke-width="1.3" stroke-linecap="round"/></svg>FOOD<i>&amp;</i>FARMACY<svg viewBox="0 0 16 16" aria-hidden="true"><g transform="rotate(-40 8 8)"><rect x="2" y="5" width="12" height="6" rx="3" fill="#e8cf8a"/><path d="M8 5h3a3 3 0 0 1 0 6H8z" fill="#e63946"/></g></svg></span></div>
-  <div class="rsw" role="group" aria-label="Choose where you shop"><button type="button" class="rso" data-reg="us" id="rsUS"><span class="fl">🇺🇸</span><span class="rt"><b>US</b><small>Shoppers</small></span></button><button type="button" class="rso" data-reg="gh" id="rsGH"><span class="fl">🇬🇭</span><span class="rt"><b>GH</b><small>Shoppers</small></span></button></div>
+  <a class="lockup" href="#top" aria-label="Mayaresa, my healing, Hub: home"><span class="lk-ic"><img src="icon_dark.png" alt=""></span><span class="lk-txt"><img class="lk-wm" src="media/mayaresa-wordmark.png" alt="MAYARESA"><i class="lk-dot" aria-hidden="true"></i><span class="lk-tag">my healing</span></span><span class="lk-hub">HUB</span></a>
+  <div class="ffx" aria-label="Food and Farmacy"><span class="ffl"></span><span class="ffp"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15C3 12 2 6 8 1c6 5 5 11 0 14z" fill="#80CD29"/><path d="M8 14V5" stroke="#0b2438" stroke-width="1.2" stroke-linecap="round"/></svg><b>FOOD</b><i>&amp;</i><b>FARMACY</b><svg viewBox="0 0 16 16" aria-hidden="true" class="m"><path d="M8 15C3 12 2 6 8 1c6 5 5 11 0 14z" fill="#80CD29"/><path d="M8 14V5" stroke="#0b2438" stroke-width="1.2" stroke-linecap="round"/></svg></span><span class="ffl r"></span></div>
 </header>
 
 <style>
@@ -271,17 +518,107 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
     <div class="ring"></div><div class="ring r2"></div>
     <svg class="pulse" viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M0 30H120l12-18 14 36 14-40 12 22H400" fill="none" stroke="#80CD29" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg>
     <div class="ped"></div>
-    <div class="it i1"><img src="media/mid-phone.png" alt=""><span class="tg"><i>1</i>KNOW</span></div>
+    <div class="it i1"><img src="media/mid-phone.png" alt=""><span class="tg"><i>1</i>SCREEN</span></div>
     <div class="it i2"><div class="duo"><img class="cdx" src="media/cell-detox.png" alt=""><img src="media/rtre-bottle.png" alt=""></div><span class="tg"><i>2</i>CLEANSE</span></div>
-    <div class="it i3"><img src="media/capsule.png" alt=""><span class="tg"><i>3</i>NOURISH</span></div>
-    <div class="it i4"><img src="media/fonio-5kg.png" alt=""><span class="tg"><i>4</i>REAL FOOD</span></div>
+    <div class="it i5"><img src="media/bitters.webp" alt=""><span class="tg"><i>3</i>DIGEST</span></div>
+    <div class="it i3"><img src="media/capsule.png" alt=""><span class="tg"><i>4</i>NOURISH</span></div>
+    <div class="it i4"><img src="media/fonio-5kg.png" alt=""><span class="tg"><i>5</i>REAL FOOD</span></div>
+    <div class="it i6"><img src="media/acres-nano-caps.webp" alt=""><span class="tg"><i>6</i>CLEAN SOIL</span></div>
   </div>
-  <div class="kick"><span>FOOD &amp; FARMACY</span><span>US &amp; GHANA</span></div>
-  <h1>Know your body, <span class="cu">clean up the past</span> <em>&amp; nourish yourself.</em></h1>
-  <p>Four steps: know your body, cleanse, nourish and eat real food. Shop every step here and send your order to Mayaresa on WhatsApp.</p>
-  <a class="ready" href="#shop"><span>Ready to shop?<small>Go straight to the order page</small></span><b aria-hidden="true">→</b></a>
-  <a class="nxs" id="nxs" href="#seasons" hidden></a>
-  <div class="jump"><a class="o" href="#mayaresa-id"><i>1</i>MAYARESA ID</a><a class="o" href="#detox"><i>2</i>Detox Protocols</a><a class="o" href="#wholefood"><i>3</i>Wholefood Multivitamin</a><a class="o" href="#fonio"><i>4</i><span class="jl">Fonio<small>The Healing Grain</small></span></a><a class="wdj" href="#welldrobe" hidden><i>5</i>Welldrobe</a></div>
+    <div class="creed"><div class="cr-in">
+    <span class="cr-k"><i aria-hidden="true"></i>OUR PROMISE<i aria-hidden="true"></i></span>
+    <p class="cr-w">Mayaresa</p>
+    <span class="cr-ln" aria-hidden="true"></span>
+    <p class="cr-s">Every product here is <em>chosen because it truly heals</em>: from the soil in the fields, to the food on your plate, to the cells of your body.</p>
+    <p class="cr-v">And we will never compromise on it.</p>
+  </div></div>
+  <a class="nxs sbn" id="nxs" href="#season-join" hidden></a>
+</section>
+<section id="shop">
+  <div class="shophead" role="button" tabindex="0" aria-label="Shop the Hub: open the shop">
+    <svg class="sh-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h32l-3 24a4 4 0 0 1-4 3.5H15a4 4 0 0 1-4-3.5z" fill="#80CD29"/><path d="M17 18v-5a7 7 0 0 1 14 0v5" stroke="#06131f" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="17" cy="20" r="2.4" fill="#06131f"/><circle cx="31" cy="20" r="2.4" fill="#06131f"/></svg>
+    <span class="sh-k">READY TO ORDER</span>
+    <h2>Shop the <em>Hub</em></h2>
+    <span class="sh-line" aria-hidden="true"></span>
+  </div>
+<style>
+.cartw{position:relative;margin:6px 12px 6px;border-radius:26px;padding:10px 6px 16px;background:radial-gradient(70% 60% at 50% 45%,rgba(128,205,41,.22),transparent 70%);text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent;border:0;width:calc(100% - 24px);color:#fff;font:inherit;display:block}
+.cartw:focus-visible{outline:3px solid #80CD29;outline-offset:4px}
+.cv{position:relative;width:min(100%,560px);margin:0 auto;aspect-ratio:600/420;animation:mhcart 4.5s ease-in-out infinite}
+@keyframes mhcart{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1deg)}}
+.cv svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cv .gd{position:absolute;filter:drop-shadow(0 10px 12px rgba(0,0,0,.55))}
+.cv .gd img{display:block;width:100%;height:auto}
+.cv .wh{transform-box:fill-box;transform-origin:center;animation:mhwh 3s linear infinite}
+@keyframes mhwh{to{transform:rotate(360deg)}}
+.cv .spk{position:absolute;width:10px;height:10px;border-radius:50%;background:#ffd166;box-shadow:0 0 14px #ffd166;animation:mhspk 2.6s ease-in-out infinite;opacity:0}
+@keyframes mhspk{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
+.ct-l{margin-top:6px}
+.ct-l b{display:block;font-size:clamp(20px,5.6vw,26px);line-height:1.15}
+.ct-l small{display:block;color:#c9d6e0;font-size:14px;margin-top:4px}
+.ct-go{display:inline-flex;align-items:center;gap:10px;margin-top:12px;background:#80CD29;color:#0b2438;font-weight:900;font-size:17px;border-radius:999px;padding:13px 24px;box-shadow:0 0 0 0 rgba(128,205,41,.6),0 12px 26px rgba(128,205,41,.35);animation:mhpulse 2s infinite}
+@keyframes mhpulse{0%{box-shadow:0 0 0 0 rgba(128,205,41,.55),0 12px 26px rgba(128,205,41,.35)}70%{box-shadow:0 0 0 16px rgba(128,205,41,0),0 12px 26px rgba(128,205,41,.35)}100%{box-shadow:0 0 0 0 rgba(128,205,41,0),0 12px 26px rgba(128,205,41,.35)}}
+.ct-go i{font-style:normal;transition:transform .3s}
+.cartw[aria-expanded=true] .ct-go i{transform:rotate(180deg)}
+.cartw[aria-expanded=true] .ct-go{animation:none;background:#fff}
+.cartw[aria-expanded=true] .cv{animation-play-state:paused}
+.shopbody{animation:mhopen .45s ease}
+@keyframes mhopen{from{opacity:0;transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.cv,.cv .wh,.cv .spk,.ct-go{animation:none}.cv .spk{opacity:.8}}
+</style>
+<button type="button" class="cartw" id="cartw" aria-expanded="false" aria-controls="shopbody">
+  <div class="cv" aria-hidden="true">
+    <svg viewBox="0 0 600 420">
+      <defs>
+        <linearGradient id="cgRim" x1="0" x2="1"><stop offset="0" stop-color="#ffd166"/><stop offset=".5" stop-color="#9fe043"/><stop offset="1" stop-color="#80CD29"/></linearGradient>
+        <linearGradient id="cgBack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12314a"/><stop offset="1" stop-color="#06131f"/></linearGradient>
+        <clipPath id="cgClip"><path d="M96 150 L548 150 L506 318 L146 318 Z"/></clipPath>
+      </defs>
+      <ellipse cx="330" cy="404" rx="230" ry="14" fill="rgba(0,0,0,.45)"/>
+      <path d="M96 150 L548 150 L506 318 L146 318 Z" fill="url(#cgBack)" opacity=".92"/>
+    </svg>
+    <div class="gd" style="left:17%;top:14%;width:15%;transform:rotate(-10deg)"><img src="media/mid-phone.png" alt="" loading="lazy"></div>
+    <div class="gd" style="left:29%;top:16%;width:13%;transform:rotate(-4deg)"><img src="media/cell-detox.png" alt="" loading="lazy"></div>
+    <div class="gd" style="left:66%;top:12%;width:23%;transform:rotate(8deg)"><img id="cartFon" src="media/fonio-50lb.png" alt="" loading="lazy"></div>
+    <div class="gd" style="left:50%;top:4%;width:16%;transform:rotate(-12deg)"><img src="media/capsule.png" alt="" loading="lazy"></div>
+    <div class="gd" style="left:39%;top:22%;width:14%;transform:rotate(3deg)"><img src="media/rtre-bottle.png" alt="" loading="lazy"></div>
+    <div class="gd" style="left:24.5%;top:47%;width:6.5%;transform:rotate(-13deg)"><img src="media/bitters.webp" alt="" loading="lazy"></div>
+    <div class="gd" style="left:53%;top:47%;width:12%;transform:rotate(-6deg)"><img src="media/acres-nano.webp" alt="" loading="lazy"></div>
+    <svg viewBox="0 0 600 420">
+      <g clip-path="url(#cgClip)" stroke="#80CD29" stroke-opacity=".55" stroke-width="3">
+        <path d="M150 140V330M200 140V330M250 140V330M300 140V330M350 140V330M400 140V330M450 140V330M500 140V330"/>
+        <path d="M80 192H560M80 234H560M80 276H560"/>
+      </g>
+      <path d="M96 150 L548 150 L506 318 L146 318 Z" fill="none" stroke="url(#cgRim)" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M96 150 L74 88 L18 88" fill="none" stroke="url(#cgRim)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="4" y="78" width="36" height="20" rx="10" fill="#ffd166"/>
+      <path d="M146 318 L160 356 L512 356" fill="none" stroke="url(#cgRim)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <g class="wh"><circle cx="196" cy="380" r="22" fill="#0b2438" stroke="#9fe043" stroke-width="7"/><path d="M196 362v36M178 380h36" stroke="#9fe043" stroke-width="4"/></g>
+      <g class="wh"><circle cx="476" cy="380" r="22" fill="#0b2438" stroke="#9fe043" stroke-width="7"/><path d="M476 362v36M458 380h36" stroke="#9fe043" stroke-width="4"/></g>
+    </svg>
+    <i class="spk" style="left:12%;top:20%;animation-delay:.2s"></i><i class="spk" style="left:86%;top:12%;animation-delay:1.1s"></i><i class="spk" style="left:48%;top:-6%;animation-delay:1.8s"></i><i class="spk" style="left:92%;top:52%;animation-delay:.7s"></i>
+  </div>
+  <div class="ct-l"><b>Everything for your health, in one cart</b><small>MAYARESA ID · Detox · Arterial Cleanse · Wholefood Multivitamins · Fonio</small><span class="ct-go"><span class="ct-t">Tap to start shopping</span><i aria-hidden="true">▾</i></span></div>
+</button>
+<div class="shopbody" id="shopbody" hidden>
+  <div class="regs" id="regStrip" role="group" aria-label="Where are you shopping from?">
+    <p class="regs-q">Where are you shopping from?</p>
+    <div class="regs-b">
+      <button type="button" class="rso regb" data-reg="us" id="rsUS"><span class="fl">🇺🇸</span><span class="rt"><b>United States</b><small>Prices in $ (USD)</small></span><i class="ck" aria-hidden="true">✓</i></button>
+      <button type="button" class="rso regb" data-reg="gh" id="rsGH"><span class="fl">🇬🇭</span><span class="rt"><b>Ghana</b><small>Prices in GH₵ (cedis)</small></span><i class="ck" aria-hidden="true">✓</i></button>
+    </div>
+  </div>
+  <div class="hiw" aria-label="How it works">
+    <h3>How it works</h3>
+  <ol>
+    <li><i>1</i><p><b>Tap to add</b><span>Choose your Detox and concentrates. Your basket stays at the bottom of the screen.</span></p></li>
+    <li><i>2</i><p><b>Send on WhatsApp</b><span>Your order opens in WhatsApp, already written. Just press send.</span></p></li>
+    <li><i>3</i><p><b>Confirm and pay</b><span id="howPay">Mayaresa confirms your total and delivery, then you pay.</span></p></li>
+  </ol>
+  </div>
+  <div class="tabs" role="toolbar" aria-label="Filter products" id="tabs"></div>
+  <div class="grid" id="grid"></div>
+  </div>
 </section>
 
 <style>
@@ -377,56 +714,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .midgo{display:block;margin-top:14px;text-align:center;text-decoration:none;background:#80CD29;color:#0b2438;font-weight:900;font-size:17px;border-radius:16px;padding:15px;box-shadow:0 10px 22px rgba(128,205,41,.35)}
 .middisc{margin-top:12px;font-size:12.5px;color:var(--muted);text-align:center}
 </style>
-<section class="mid" id="mayaresa-id">
-  <div class="stp" data-step><span class="n">1</span><span class="t"><small>STEP ONE</small><b>Know your body</b></span></div>
-  <div class="midhead">
-    <div class="brand2"><i><img src="icon_dark.png" alt=""></i><h2>MAYARESA <em>ID</em></h2></div>
-    <p class="lead2">Three remote health services in one yearly membership, all from your phone.</p>
-    <div class="perks">
-      <div><b>✓</b>Use it anytime for 12 months</div>
-      <div><b>✓</b>Every report within 24 hours of completion</div>
-      <div><b>✓</b>United States and Ghana</div>
-    </div>
-    <img class="phone" src="media/mid-phone.png" alt="A face scan in progress on a phone">
-  </div>
-  <article class="svc">
-    <div class="sh2"><span class="num">1</span><h3>Face Scan Health Check<small>VISERA remote health check</small></h3></div>
-    <div class="bd2">
-      <p>A 1-minute scan of your face with your phone's camera gives a snapshot of your vital signs and health risks, with a nutrition &amp; lifestyle protocol to match.</p>
-      <div class="chips2"><span>Wellness score</span><span>Blood pressure</span><span>Heart rate &amp; HRV</span><span>Breathing</span><span>Stroke risk</span><span>Heart attack risk</span><span>Cardiovascular risk</span><span>Mental stress</span><span>Skin age</span><span>BMI &amp; waist</span></div>
-      <div class="allow"><b>Unlimited</b>scans all year: weekly, biweekly or monthly</div>
-      <p class="need"><b>We'll need:</b> full name, email, phone number and date of birth.</p>
-      <a class="sample" href="https://mayaresa.github.io/acres-heritage-tv/mayaresa-hub/samples/mayaresa-id-sample.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>See a sample report<span>PDF ↗</span></a>
-    </div>
-  </article>
-  <article class="svc">
-    <div class="sh2"><span class="num">2</span><h3>Body Symptoms Analysis<small>Nutri-Body® Analysis by David W. Rowland, PhD</small></h3></div>
-    <div class="bd2">
-      <p>An online questionnaire about the signs your body is showing. Your answers are scored across 11 areas, and your report lists your Items of Concern and Items to Watch, each with food and lifestyle guidance.</p>
-      <div class="chips2"><span>Macro nutrients</span><span>Digestion</span><span>Excesses</span><span>Minerals</span><span>Vitamins</span><span>Toxic metals</span><span>Glands</span><span>Metabolic balance</span></div>
-      <div class="allow"><b>Up to 3</b>analyses a year</div>
-      <p class="need"><b>We'll need:</b> full name and email address.</p>
-      <a class="sample" href="https://mayaresa.github.io/acres-heritage-tv/mayaresa-hub/samples/nutribody-sample.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>See a sample report<span>PDF ↗</span></a>
-    </div>
-  </article>
-  <article class="svc">
-    <div class="sh2"><span class="num">3</span><h3>Medical Report &amp; Medication Audit<small>PDF review with recommendations</small></h3></div>
-    <div class="bd2">
-      <p>Send photos or a list of your medications and supplements, or your lab and medical reports. You receive a clear PDF report with recommendations, including items to discuss with your doctor and foods that support you.</p>
-      <div class="chips2"><span>Medications</span><span>Supplements</span><span>Lab results</span><span>Medical reports</span></div>
-      <div class="allow"><b>Up to 3</b>reviews a year</div>
-      <p class="need"><b>We'll need:</b> photos or a list, sent on WhatsApp.</p>
-      <a class="sample" href="https://mayaresa.github.io/acres-heritage-tv/mayaresa-hub/samples/medication-review-sample.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>See a sample report<span>PDF ↗</span></a>
-    </div>
-  </article>
-  <div class="midflow">
-    <div><b>1</b><strong>Join</strong>Add MAYARESA ID to your basket and pay</div>
-    <div><b>2</b><strong>Get your links</strong>We send your scan link and questionnaire</div>
-    <div><b>3</b><strong>Reports</strong>Within 24 hours of each completion</div>
-  </div>
-  <a class="midgo" href="#shop" data-goto="mid">Get MAYARESA ID in the Hub ↓</a>
-  <p class="middisc">Sample reports use fictitious names. For general wellness and education. Not a diagnosis or a substitute for your doctor. Mayaresa's information is checked and cross-checked against trusted sources.</p>
-</section>
+
 
 <style>
 .cop{display:flex;align-items:center;gap:14px;margin:30px 0 0;padding:14px 16px;border-radius:18px;background:linear-gradient(110deg,#0b2438 0%,#12314a 70%,#2f6a12 100%);color:#fff;box-shadow:0 10px 24px rgba(11,36,56,.18);border-left:6px solid #80CD29}
@@ -485,9 +773,334 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
 .acing{background:#fff0f1;color:#b3202f;border:2px solid #e63946;border-radius:14px;padding:11px;text-decoration:none}
 .ac-price span{font-size:13px;color:var(--muted);line-height:1.35;text-align:right}
 </style>
-<section class="sec" id="detox">
-  <div class="stp" data-step><span class="n">2</span><span class="t"><small>STEP TWO</small><b>Cleanse</b></span></div>
-<div class="cop"><span class="cn">1</span><p><small>CLEANSE OPTION 1</small><b>The Mayaresa Detox</b><em>Deep tissue · 2 days · start here</em></p></div>
+
+
+<style>
+.neon{position:relative;margin-bottom:10px}
+.neon-in{position:relative;overflow:hidden;background:#ff1a1a;border:4px solid #0d0d0d;border-radius:12px}
+.neon-run{display:flex;align-items:center;width:max-content;animation:mq 16s linear infinite}
+.neon span{font-family:'Inter',sans-serif;font-weight:800;font-size:clamp(20px,6vw,27px);letter-spacing:.14em;color:#fff;white-space:nowrap;padding:9px 20px}
+.neon i{font-style:normal;color:#fff;font-size:16px;opacity:.85}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.neon-run{animation:none}}
+.poster .pbadge{z-index:3}
+.rsw{flex:none;display:flex;gap:3px;padding:3px;border-radius:14px;background:rgba(255,255,255,.07);border:1.5px solid rgba(128,205,41,.55)}
+.rso{display:flex;align-items:center;gap:5px;border:0;background:transparent;color:#cfdbe6;border-radius:11px;padding:5px 9px 5px 6px;cursor:pointer;font-family:Inter,sans-serif}
+.rso .fl{font-size:18px;line-height:1}
+.rso .rt{display:flex;flex-direction:column;align-items:flex-start;line-height:1.05}
+.rso b{font-size:13px;font-weight:900;letter-spacing:.04em}.rso small{font-size:8.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.rso.on{background:linear-gradient(135deg,#b9ec74,#80CD29);color:#06131f;box-shadow:0 0 12px rgba(128,205,41,.55)}
+@media(max-width:420px){.rso{padding:4px 6px 4px 5px;gap:3px}.rso .fl{font-size:15px}.rso b{font-size:11.5px}.rso small{font-size:7px}}
+@media(max-width:375px){.rso .fl{display:none}.rso{padding:5px 7px}}
+@media(max-width:719px){.bar{flex-wrap:wrap;row-gap:8px}.rsw{order:9;width:100%;flex-basis:100%}.rso{flex:1;justify-content:center;padding:6px 8px;gap:7px}.rso .fl{display:inline;font-size:17px}.rso .rt{flex-direction:row;align-items:baseline;gap:5px}.rso b{font-size:13px}.rso small{font-size:11px;letter-spacing:.06em}}
+@media(min-width:720px){.rso{padding:7px 14px 7px 10px;gap:8px}.rso .fl{font-size:24px}.rso b{font-size:16px}.rso small{font-size:10px}}
+/* shop cards: always the dark look */
+#shop .card{--card:#132433;--line:#24394b;--ink:#ece6da;--muted:#a3b0ba;--golddeep:#9fdc55;background:#132433;border-color:#2c4a62;color:#ece6da}
+body #shop .card .pr{color:#ffffff}
+#shop .card h3,#shop .card .nm{color:#fff}
+@media (prefers-reduced-motion:reduce){.neon-run{animation:none}.neon span{animation:none}}
+.poster{position:relative;margin:14px 0 0;background:#fffcef;border-radius:22px;padding:10px 10px 14px;box-shadow:0 0 0 2px #80CD29,0 0 24px rgba(128,205,41,.35),0 14px 30px rgba(11,36,56,.18);transform:rotate(-1deg)}
+.poster img{display:block;width:100%;height:auto;border-radius:14px}
+.poster .pbadge{position:absolute;right:-6px;top:-12px;background:#0b2438;color:#a6e05a;font-weight:900;font-size:13px;letter-spacing:.08em;border-radius:999px;padding:7px 14px;box-shadow:0 0 0 2px #80CD29;transform:rotate(4deg)}
+.poster figcaption{font-size:14.5px;color:#3d4a52;margin:10px 4px 0;text-align:center;font-weight:600}
+.caphero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin-top:14px;background:radial-gradient(90% 90% at 15% 50%,rgba(128,205,41,.45),transparent 60%),linear-gradient(150deg,#163a57,#0b2438 70%);border-radius:22px;padding:16px 16px 16px 10px;color:#e8efe0;box-shadow:0 14px 30px rgba(11,36,56,.25)}
+.caphero img{width:96px;height:auto;transform:rotate(-12deg);filter:drop-shadow(0 14px 16px rgba(0,0,0,.5));animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:rotate(-8deg) translateY(-6px)}}
+#shop .card .im img[src*="box"],#pSheet .dimg img[src*="box"]{max-width:100%;width:100%;max-height:none}
+.caphero b{display:block;font-family:Lora,serif;font-size:24px;color:#fff;line-height:1.1}.caphero b em{color:#80CD29}
+.caphero span{display:block;font-size:14.5px;margin-top:6px;color:#c8d6c0}
+.caphero small{display:inline-block;margin-top:10px;background:#80CD29;color:#0b2438;font-weight:800;font-size:12px;border-radius:999px;padding:4px 10px}
+.wfc{padding:30px 16px 6px}
+.wfc .lead{color:var(--muted);margin-top:8px}
+.rz{display:flex;flex-direction:column;align-items:stretch;text-align:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:14px}
+.rzimg{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:6px;background:radial-gradient(60% 70% at 50% 50%,#eef8e2,transparent);border-radius:12px;padding:6px 4px}
+.rzimg figure{margin:0}.rzimg img{display:block;width:100%;max-height:130px;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.18))}
+.rzimg figcaption{font-weight:800;font-size:13px;margin-top:4px}
+.rzimg b{color:#4f8a14;font-size:28px;line-height:1;text-align:center}.rzimg b small{display:block;font-size:11px;color:var(--muted);font-weight:700;margin-top:2px}.rz span{font-size:14.5px}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.vs>div{border-radius:16px;padding:14px;font-size:14px}
+.vs .w{background:var(--navy);color:#dfe6ec}.vs .w b{color:var(--gold)}
+.vs .s{background:var(--card);border:1px solid var(--line);color:var(--muted)}.vs .s b{color:var(--ink)}
+.vs b{display:block;font-family:Lora,serif;font-size:17px;margin-bottom:6px}
+.vs ul{margin:0;padding-left:16px;display:grid;gap:5px}
+.tip{margin-top:12px;background:var(--card);border-left:4px solid var(--gold);border-radius:0 14px 14px 0;padding:12px 14px;font-size:14.5px}
+.ih{font-size:23px;margin-top:26px}
+.ib{margin-top:12px;background:radial-gradient(110% 80% at 80% 0%,#1d4566,var(--navy) 65%);border-radius:22px;padding:16px 14px;color:#f4efe3}
+.pack,.growth{display:block;width:100%;height:auto}
+.pack .pt{font:800 11px Inter,sans-serif;fill:#0b2438;letter-spacing:.08em}.pack .pn{font:800 12px Inter,sans-serif;fill:#80CD29}.pack .pn2{font:900 12px Inter,sans-serif;fill:#0b2438}.pack image{filter:drop-shadow(0 6px 6px rgba(0,0,0,.45))}
+.bl5{display:grid;gap:8px;margin-top:10px}
+.bl5>div{display:grid;grid-template-columns:24px 52px minmax(0,1fr);gap:10px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(128,205,41,.25);border-left:5px solid var(--c);border-radius:14px;padding:9px 10px}
+.bl5 .n{width:24px;height:24px;border-radius:50%;background:var(--c);color:#0b2438;font-weight:900;font-size:13px;display:grid;place-items:center}
+.bl5 svg,.bl5 img{width:52px;height:52px;background:#fff;border-radius:12px;padding:3px;object-fit:contain}
+.bl5 b{display:block;font-size:15px;color:#fff}.bl5 b em{font-style:normal;font-size:12px;font-weight:800;color:var(--gold);margin-left:4px}.bl5 span{font-size:13px;color:#b9c7d6}
+.flock{display:grid;grid-template-columns:.8fr 1.25fr 1.45fr;gap:0;align-items:end;position:relative;padding-top:6px}
+.flock .fg{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.flock .birds{display:flex;align-items:flex-end;justify-content:center;width:100%;height:132px;margin-bottom:10px;border-bottom:2px solid #80CD29;box-shadow:0 8px 10px -8px #80CD29}
+.flock .birds img{display:block;height:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 8px rgba(0,0,0,.45))}
+.flock .f1 img{height:66px;width:auto}
+.flock .f2 img{height:96px;width:auto;max-width:56%}.flock .f2 img+img{margin-left:-8%}
+.flock .f3 img{height:118px;width:auto;max-width:60%}.flock .f3 img+img{margin-left:-14%;height:122px}
+.flock b{font-size:13px;color:#fff;line-height:1.15;white-space:nowrap}.flock small{font-size:11.5px;color:#b9c7d6;line-height:1.3}.flock em{font-style:normal;font-size:12px;font-weight:800;color:#80CD29}
+.growth .sl{font:800 12.5px Inter,sans-serif;fill:#fff}.growth .sx{font:500 10.5px Inter,sans-serif;fill:#b9c7d6}.growth .sa{font:600 10.5px Inter,sans-serif;fill:#80CD29}
+.map{display:grid;gap:8px;margin-top:12px}
+.map>div{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(128,205,41,.25);border-radius:14px;padding:8px 10px}
+.map img{flex:none;width:52px;height:64px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.4))}
+.map b{display:block;font-size:15px;color:#fff}.map span{font-size:13px;color:#b9c7d6}
+.pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}.pts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px;color:var(--muted)}.pts b{display:block;color:var(--ink);font-size:15px}
+</style>
+
+
+<style>
+.fon{margin-top:30px;background:radial-gradient(110% 70% at 90% 0%,#1d4566,var(--navy) 65%);color:#f4efe3;padding:30px 16px}
+.fon h2{font-size:30px;color:#fff;margin-top:4px}.fon h2 em{color:var(--gold);font-weight:500}
+.fon .lab{color:var(--gold)}
+.fon p.lead{color:#b9c7d6;margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+.facts div{border:1px solid rgba(128,205,41,.35);border-radius:12px;padding:11px 12px;font-size:13.5px;color:#b9c7d6}.facts b{display:block;font-family:Lora,serif;font-size:20px;color:var(--gold);line-height:1.15}
+.bags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.bags div{background:rgba(255,255,255,.06);border:1px solid rgba(128,205,41,.35);border-radius:16px;padding:12px;text-align:center}
+.bags img,.bags svg{display:block;height:120px;width:auto;max-width:100%;margin:0 auto 8px;object-fit:contain}
+.bags b{display:block;color:#fff}.bags span{font-size:13px;color:#b9c7d6}
+.htv{margin-top:18px;background:#272727;border:6px solid #80CD29;border-radius:24px;padding:14px;color:#f4f6f1;box-shadow:0 0 0 2px rgba(128,205,41,.25),0 16px 34px rgba(0,0,0,.4);display:grid;gap:10px}
+.fk{display:flex;align-items:center;justify-content:center;gap:10px;background:#80CD29;color:#1d2a0c;margin:-14px -14px 2px;padding:12px 14px;border-radius:17px 17px 0 0}
+.fk svg{flex:none;width:30px;height:30px}.fk svg path:first-child{fill:#1d2a0c}.fk svg path:nth-child(2){stroke:#1d2a0c}.fk svg path:last-child{stroke:#1d2a0c}
+.fk span{font-weight:900;font-size:clamp(20px,6vw,25px);letter-spacing:.08em;line-height:1}
+.htv-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.htv .live{display:inline-flex;align-items:center;gap:6px;border:2px solid #FFF200;color:#FFF200;border-radius:999px;padding:3px 10px;font-weight:900;font-size:11px;letter-spacing:.18em}
+.htv .live i{width:8px;height:8px;border-radius:50%;background:#ff3b30;animation:blink 1.4s infinite}@keyframes blink{50%{opacity:.25}}
+.htv .ch{font-weight:900;font-size:15px;letter-spacing:.06em}.htv .ch b{color:#80CD29}
+.htv-screen{position:relative;border-radius:14px;overflow:hidden;background:#1a1a1a}
+.htv-screen svg,.htv-screen .dish{display:block;width:100%;height:auto;aspect-ratio:5/2;object-fit:cover}
+.htv .big{position:absolute;left:12px;bottom:10px;background:#80CD29;color:#1d2a0c;border-radius:12px;padding:6px 12px;font-weight:900;font-size:28px;line-height:1}.htv .big small{display:block;font-size:12px;font-weight:800}
+.htv h3{font-size:22px;color:#fff}.htv p{color:#c9cfc3;font-size:15px}
+.htv ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}.htv li{display:flex;gap:8px;align-items:center;font-size:14.5px;font-weight:600}.htv li::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;background:#80CD29 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%231d2a0c' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.htv{text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .2s}.htv:hover{box-shadow:0 0 0 2px rgba(128,205,41,.5),0 0 30px rgba(128,205,41,.45),0 16px 34px rgba(0,0,0,.4)}.htv:active{transform:scale(.985)}
+.htv .play{position:absolute;left:50%;top:40%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:#FFF200;box-shadow:0 0 0 0 rgba(255,242,0,.6);animation:pp 1.8s infinite}
+.htv .play::after{content:"";position:absolute;left:24px;top:18px;border-left:20px solid #272727;border-top:13px solid transparent;border-bottom:13px solid transparent}
+@keyframes pp{70%{box-shadow:0 0 0 16px rgba(255,242,0,0)}100%{box-shadow:0 0 0 0 rgba(255,242,0,0)}}
+.htv-btn{display:flex;justify-content:center;align-items:center;gap:8px;background:#80CD29;color:#1d2a0c;text-decoration:none;font-weight:900;font-size:16px;border-radius:14px;padding:14px;min-height:54px;text-align:center}
+.basic{margin-top:16px;border-left:4px solid var(--gold);background:rgba(255,255,255,.05);border-radius:0 12px 12px 0;padding:12px 14px;font-size:15px}
+</style>
+
+
+<style>
+.wd{background:radial-gradient(130% 60% at 50% 0%,#1d4566 0%,#0b2438 52%,#071a2a 100%);color:#f4efe3;padding:30px 16px 34px;margin-top:22px;position:relative;overflow:hidden}
+.wd::before{content:"";pointer-events:none;position:absolute;left:50%;top:150px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:radial-gradient(closest-side,rgba(201,162,78,.28),transparent)}
+.wd>*{position:relative}
+.wd-h{text-align:center;display:grid;gap:4px;justify-items:center}
+.wd-h .k{font-weight:800;font-size:12.5px;letter-spacing:.24em;color:#c9a24e}
+.wd-h h2{font-size:clamp(30px,8.6vw,40px);letter-spacing:.06em;color:#fff}
+.wd-h .sl{font-family:Lora,serif;font-style:italic;font-weight:700;font-size:26px;color:#e8cf8a}
+.wd-h .tw{font-size:15px;color:#b9c7d6}
+.wd-br{display:block;width:min(74%,300px);margin:14px auto 4px;filter:drop-shadow(0 18px 28px rgba(0,0,0,.45))}
+.wd-q{text-wrap:balance;text-align:center;font-family:Lora,serif;font-weight:700;font-size:25px;color:#fff;margin-top:6px}
+.wd-q::after{content:"";display:block;width:64px;height:3px;border-radius:3px;background:#c9a24e;margin:12px auto 0}
+.wd-lead{margin-top:14px;color:#c9d3dc;font-size:16px;text-align:center}
+.wd h3{font-size:22px;color:#fff;margin:26px 0 12px}
+.wd-steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.wd-steps li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(201,162,78,.35);border-radius:16px;padding:12px 14px}
+.wd-steps li i{flex:none;width:34px;height:34px;border-radius:50%;background:#c9a24e;color:#0b2438;display:grid;place-items:center;font-style:normal;font-weight:900;font-family:Lora,serif;font-size:18px}
+.wd-steps b{display:block;color:#fff;font-size:16px}.wd-steps span{color:#b9c7d6;font-size:14.5px}
+.wd-lad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.wd-lad div{background:#f5f1e8;border-radius:16px;padding:10px 10px 12px;text-align:center;color:#0b2438}
+.wd-lad img{width:100%;aspect-ratio:1/1;object-fit:contain}
+.wd-lad small{display:block;font-weight:800;font-size:11px;letter-spacing:.14em;color:#4f8a14;margin-top:4px}
+.wd-lad b{display:block;font-family:Lora,serif;font-size:17px;line-height:1.15;margin-top:2px}
+.wd-lad span{display:block;font-size:12.5px;color:#5d6b73;margin-top:3px;line-height:1.35}
+.wd-lad .lg{grid-column:1/-1;background:#0a1838;color:#f4efe3;display:grid;grid-template-columns:44% 1fr;align-items:center;gap:10px;text-align:left}
+.wd-lad .lg img{background:#f5f1e8;border-radius:12px}.wd-lad .lg small{color:#e8cf8a}.wd-lad .lg span{color:#c9d3dc}
+.wd-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.wd-chips em{font-style:normal;font-size:13px;font-weight:700;border-radius:999px;padding:6px 12px;background:rgba(201,162,78,.14);border:1px solid rgba(201,162,78,.5);color:#f0dfae}
+.wd-fit{display:grid;grid-template-columns:38% 1fr;gap:12px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}
+.wd-fit img{width:100%;border-radius:12px;background:#f5f1e8}
+.wd-fit p{font-size:14.5px;color:#c9d3dc}.wd-fit b{display:block;color:#fff;font-size:16px;margin-bottom:4px}
+.wd-go{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;background:var(--gold);color:#0b2438;text-decoration:none;font-weight:900;font-size:18px;border-radius:16px;padding:15px;min-height:56px;box-shadow:0 10px 26px rgba(128,205,41,.35)}
+.wd-ask{display:flex;align-items:center;justify-content:center;margin-top:10px;color:#e8cf8a;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid rgba(201,162,78,.55);border-radius:14px;min-height:48px;padding:10px}
+.wd-note{margin-top:12px;font-size:12.5px;color:#8fa1b2;text-align:center}
+</style>
+<section class="wd" id="welldrobe" hidden>
+  <div class="stp" data-step><span class="n">5</span><span class="t"><small>STEP FIVE</small><b>Wear your health</b></span></div>
+  <div class="wd-h">
+    <p class="k">THE MAYARESA HONOUR</p>
+    <h2>WELLDROBE</h2>
+    <p class="sl">Wear Your Health</p>
+    <p class="tw">Hyɛ W&rsquo;apɔmuden</p>
+  </div>
+  <img class="wd-br" src="media/wd-crest1.webp" alt="The Mayaresa Welldrobe Crest brooch: a gold medallion with navy enamel, gold praying hands, MAYARESA and WELLDROBE around the band, a star on each side and a 2027 year tab" loading="lazy">
+  <p class="wd-q">You can&rsquo;t buy it. You earn it.</p>
+  <p class="wd-lead">Welldrobe is where the Mayaresa journey leads. Reach a personal health goal, keep it, and you are presented with the Mayaresa brooch, signed and numbered, to wear on any outfit you own. For kids, youth and adults.</p>
+
+  <h3>How you earn it</h3>
+  <ol class="wd-steps">
+    <li><i>1</i><p><b>Set your goal</b><span>A personal goal set with your coach and tracked with your MAYARESA ID face scans: weight or waist, blood pressure, wellness score, stress or energy. For kids, healthy daily habits.</span></p></li>
+    <li><i>2</i><p><b>Walk the steps</b><span>MAYARESA ID, the Detox, Wholefood Concentrates (multivitamins) and real food, with an accountability coach checking in.</span></p></li>
+    <li><i>3</i><p><b>Hold it for 90 days</b><span>Reach your goal and keep it for 90 days, confirmed by your face scans and coach check-ins.</span></p></li>
+    <li><i>4</i><p><b>Be pinned</b><span>Receive your brooch and certificate at a presentation, then wear it on anything you own.</span></p></li>
+  </ol>
+
+  <h3>A brooch that grows with you</h3>
+  <div class="wd-lad">
+    <div><img src="media/wd-crest1.webp" alt="The Crest, year 1, one star on each side" loading="lazy"><small>YEARS 1&ndash;5</small><b>The Crest</b><span>One more star on each side every year you keep it.</span></div>
+    <div><img src="media/wd-crest5.webp" alt="The Crest, year 5, five stars on each side" loading="lazy"><small>YEAR 5</small><b>Five stars</b><span>Five years of kept health.</span></div>
+    <div class="lg" style="background:#f5f1e8;color:#0b2438"><img src="media/wd-exec.webp" alt="The Executive Edition: gold laurel, ivory band, royal navy centre and an emerald" loading="lazy"><p><small style="color:#4f8a14">YEARS 6&ndash;10</small><b>The Executive Edition</b><span style="color:#5d6b73">A gold laurel and an emerald, with one more emerald every year.</span></p></div>
+    <div class="lg"><img src="media/wd-legacy.webp" alt="The Royal Legacy: gold laurel, diamond rim, royal navy band, five emeralds and a Roman numeral ribbon" loading="lazy"><p><small>10 YEARS AND BEYOND</small><b>The Legacy</b><span>A diamond rim, five emeralds and your years kept in Roman numerals.</span></p></div>
+  </div>
+  <div class="wd-chips"><em>Renewed every year</em><em>Paused, never taken away</em><em>Signed &amp; numbered</em><em>Pin or magnetic back</em></div>
+
+  <h3>Celebrate in style</h3>
+  <div class="wd-fit">
+    <img src="media/wd-polo.webp" alt="A navy polo with the gold Welldrobe crest on the chest" loading="lazy">
+    <p><b>Tailored in Accra</b>Mark your year with a Welldrobe outfit: kaftans, kente accents, woven cloth and wax prints. Members also get year-dated Welldrobe polos and tees.</p>
+  </div>
+
+  <a class="wd-go" href="#shop" data-goto="mid">Start your journey with MAYARESA ID ↓</a>
+  <a class="wd-ask" href="https://api.whatsapp.com/send?phone=12404080158&amp;text=Hello%20Mayaresa%2C%20I%27d%20like%20to%20know%20more%20about%20Mayaresa%20Welldrobe." target="_blank" rel="noopener">Ask about Welldrobe on WhatsApp</a>
+  <p class="wd-note">Brooch images are design previews. Welldrobe pricing is shared when you qualify. Medication changes only with guidance from a health professional.</p>
+</section>
+
+
+<style>
+#shop{margin:30px 12px 0;border-radius:28px;background:radial-gradient(120% 60% at 50% 0%,#1d4566,#0b2438 70%);border:3px solid #a6e05a;box-shadow:inset 0 0 0 1px rgba(220,255,180,.35),0 0 18px rgba(166,224,90,.75),0 0 46px rgba(128,205,41,.45),0 0 90px rgba(128,205,41,.25);animation:glow 3.6s ease-in-out infinite;padding-bottom:6px}
+@keyframes glow{50%{box-shadow:inset 0 0 0 1px rgba(220,255,180,.5),0 0 26px rgba(166,224,90,.95),0 0 64px rgba(128,205,41,.6),0 0 120px rgba(128,205,41,.35)}}
+#shop .sec h2{color:#fff}#shop .sec p{color:#b9c7d6!important}#shop .lab{color:#a6e05a}
+#shop .tabs{background:#0f2a40;border-radius:16px;margin:0 8px;padding:10px 8px}
+#shop .tabs button{background:rgba(255,255,255,.08);border-color:rgba(166,224,90,.35);color:#f4efe3}
+#shop .tabs button[aria-pressed=true]{background:#a6e05a;border-color:#a6e05a;color:#0b2438}
+#shop .grid{padding:12px 12px 14px}
+#shop .card{box-shadow:0 10px 24px rgba(0,0,0,.35)}
+#shop .card{border:1.5px solid rgba(128,205,41,.55)}
+#shop .card .im{background:radial-gradient(70% 55% at 50% 42%,rgba(128,205,41,.55),rgba(128,205,41,0) 70%),linear-gradient(165deg,#163a57,#0b2438 75%);aspect-ratio:1/1.08;padding:14px 10px 18px;overflow:hidden}
+#shop .card .im::after{content:"";position:absolute;left:14%;right:14%;bottom:9%;height:10%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);pointer-events:none}
+#shop .card .im>*:not(.who){position:relative;z-index:1}
+#shop .pair img{width:62%;filter:drop-shadow(0 12px 14px rgba(0,0,0,.5))}
+#shop .card .pair img.pk[src*="fonio-bowl"]{width:50%;margin-left:-16%;transform:translateY(20%);border-radius:50%;filter:drop-shadow(0 12px 18px rgba(0,0,0,.6))}
+.ssn-h .ssn-k{letter-spacing:.2em;font-size:12.5px}
+#shop .pair img.pk{width:55%;margin-left:-20%;transform:rotate(6deg) translateY(6px)}
+#shop .card.solo .pair{align-items:center}#shop .card.solo .pair img{width:72%}#shop .card.solo .im .pair img.pk[src*="fonio-bowl"]{width:58%;margin-left:-20%;transform:translateY(24%)}
+#pSheet .dimg .pair img.pk[src*="fonio-bowl"]{transform:translateY(18%);border-radius:50%}
+#shop .card .who{background:#80CD29;color:#0b2438;z-index:2;font-size:10.5px;padding:3px 8px}
+#shop .card .pr{color:#0b2438}
+#shop .card .add{background:#80CD29;color:#0b2438}
+#shop .card .step{background:#80CD29}#shop .card .step button{background:rgba(11,36,56,.12);color:#0b2438}#shop .card .step output{color:#0b2438}
+#shop .card.solo .im{aspect-ratio:auto}
+.card .inb{display:none}
+#shop .card .step output{font-size:18px}
+:root[data-theme=dark] #shop .card .pr{color:#ffffff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #shop .card .pr{color:#ffffff}}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 16px 4px;scrollbar-width:none;position:sticky;top:calc(56px + env(safe-area-inset-top,0px));z-index:20;background:var(--bg)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;min-height:42px}
+.tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .im{position:relative;background:radial-gradient(circle at 50% 40%,#1d4566,var(--navy2) 75%);aspect-ratio:1/1;display:grid;place-items:center;border:0;padding:12px;width:100%}
+.card .im img{max-height:100%;max-width:88%;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.4))}
+.pair{display:flex;justify-content:center;align-items:flex-end;width:100%;height:100%}
+.pair img{width:56%;max-width:none;max-height:none;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.4))}
+.pair img.pk{width:50%;margin-left:-14%;transform:rotate(5deg) translateY(4px)}
+.card .im .six{width:62%;height:auto;display:block}
+.dimg .pair{height:auto;max-width:340px}.dimg .pair img{max-height:none;max-width:none}.dimg .six{width:auto;height:240px}
+.card .who{position:absolute;left:8px;top:8px;max-width:calc(100% - 16px);line-height:1.25;text-align:left;background:rgba(11,36,56,.8);color:var(--gold);font-size:11px;font-weight:800;border-radius:999px;padding:3px 9px}
+.card .bd{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:16.5px;font-family:Inter,sans-serif;font-weight:800;line-height:1.2}
+.card .sub{font-size:13px;color:var(--muted)}
+.ced{display:block;font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.3;margin-top:-2px}.ced b{color:var(--ink);font-weight:800}
+#pSheet .ced{font-size:14px;margin:4px 0 0}.tot+.ced{text-align:right;font-size:14px}
+.card .pr{font-family:Lora,serif;font-weight:700;font-size:20px;margin-top:auto;white-space:nowrap}
+.psum{list-style:none;margin:6px 0 10px;padding:0;display:grid;gap:7px}.psum li{position:relative;padding:8px 10px 8px 30px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:13px;line-height:1.3;color:#c9d6e0}.psum li::before{content:"✓";position:absolute;left:9px;top:8px;width:15px;height:15px;border-radius:50%;background:#80CD29;color:#0b2438;font-weight:900;font-size:10px;display:grid;place-items:center}.psum b{display:block;color:#fff;font-size:14px}.psum li.pz{background:none;border:0;padding:2px 0 0;color:#9fdc55;font-weight:700}.psum li.pz::before{display:none}
+.card .more{border:0;background:none;padding:0;text-align:left;font-size:13px;font-weight:700;color:var(--golddeep);text-decoration:underline;min-height:28px}
+.card .add,.card .step{min-height:46px;border-radius:12px;font-size:15px;padding:10px}.card .step{padding:4px}.card .step button{width:38px;height:38px}
+.card.solo{grid-column:1/-1;flex-direction:row}.card.solo .im{width:42%;aspect-ratio:auto}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:20px}
+</style>
+
+
+<style>
+.how{padding:26px 16px 10px}
+.hiw{margin:14px 12px 4px;background:rgba(255,255,255,.06);border:1.5px solid rgba(128,205,41,.45);border-radius:20px;padding:14px}
+.hiw h3{font-size:20px;color:#fff;margin-bottom:10px}
+.hiw ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hiw li{display:flex;gap:12px;align-items:flex-start}
+.hiw li i{flex:none;width:32px;height:32px;border-radius:50%;background:#80CD29;color:#0b2438;display:grid;place-items:center;font-style:normal;font-weight:900;box-shadow:0 0 12px rgba(128,205,41,.5)}
+.hiw li b{display:block;color:#fff;font-size:15.5px}.hiw li span{color:#b9c7d6;font-size:14px}
+.how ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+.how li{display:flex;gap:12px;align-items:flex-start}
+.how li i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-style:normal;font-weight:800}
+.how li b{display:block}.how li span{color:var(--muted);font-size:15px}
+.pay{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;gap:10px}
+.pay .ttl{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pay .ttl b{font-size:17px}.pay .badge{background:var(--navy);color:var(--gold);font-weight:800;font-size:12px;border-radius:999px;padding:4px 10px}
+.kv{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg);border-radius:12px;padding:10px 12px}
+.kv small{display:block;font-size:12px;color:var(--muted);font-weight:700}.kv strong{font-size:16px;user-select:all;overflow-wrap:anywhere}
+.cp{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px;min-height:36px;flex:none}
+</style>
+<section class="how" id="how">
+  <div class="lab">Payment</div><h2 style="font-size:28px;margin-top:4px">How to pay</h2>
+  <div class="pay" id="payBox"></div>
+</section>
+
+<style>
+.contact{margin:24px 16px 0;border-radius:24px;padding:22px 18px;background:linear-gradient(150deg,#80CD29,#5f9e1a);color:#0b2438;box-shadow:0 14px 34px rgba(95,158,26,.35);display:grid;gap:12px}
+.contact h2{font-size:28px;color:#0b2438}.contact p.s{font-size:15px;font-weight:600}
+.wa{display:flex;align-items:center;justify-content:center;gap:10px;background:#0b2438;color:#fff;text-decoration:none;font-weight:900;font-size:19px;border-radius:16px;padding:14px;min-height:58px;box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.wa svg{width:24px;height:24px}
+.crow{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.92);border-radius:14px;padding:10px 12px}
+.crow i{flex:none;width:38px;height:38px;border-radius:50%;background:#0b2438;display:grid;place-items:center}.crow i svg{width:18px;height:18px;stroke:#80CD29;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.crow p{flex:1}.crow small{display:block;font-size:12px;font-weight:700;color:#5d6b73}.crow strong{font-size:16px;color:#0b2438;overflow-wrap:anywhere}
+.crow .cp{background:#fff}
+</style>
+<div id="vault" hidden>
+<div class="mid vgrp" id="g-mid">
+    <div class="midhead">
+    <div class="brand2"><i><img src="icon_dark.png" alt=""></i><h2>MAYARESA <em>ID</em></h2></div>
+    <p class="lead2">Three remote health services in one yearly membership, all from your phone.</p>
+    <div class="perks">
+      <div><b>✓</b>Use it anytime for 12 months</div>
+      <div><b>✓</b>Every report within 24 hours of completion</div>
+      <div><b>✓</b>United States and Ghana</div>
+    </div>
+    <img class="phone" src="media/mid-phone.png" alt="A face scan in progress on a phone">
+  </div>
+  <article class="svc">
+    <div class="sh2"><span class="num">1</span><h3>Face Scan Health Check<small>VISERA remote health check</small></h3></div>
+    <div class="bd2">
+      <p>A 1-minute scan of your face with your phone's camera gives a snapshot of your vital signs and health risks, with a nutrition &amp; lifestyle protocol to match.</p>
+      <div class="chips2"><span>Wellness score</span><span>Blood pressure</span><span>Heart rate &amp; HRV</span><span>Breathing</span><span>Stroke risk</span><span>Heart attack risk</span><span>Cardiovascular risk</span><span>Mental stress</span><span>Skin age</span><span>BMI &amp; waist</span></div>
+      <div class="allow"><b>Unlimited</b>scans all year: weekly, biweekly or monthly</div>
+      <p class="need"><b>We'll need:</b> full name, email, phone number and date of birth.</p>
+      <a class="sample" href="https://mayaresa.github.io/acres-heritage-tv/mayaresa-hub/samples/mayaresa-id-sample.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>See a sample report<span>PDF ↗</span></a>
+    </div>
+  </article>
+  <article class="svc">
+    <div class="sh2"><span class="num">2</span><h3>Body Symptoms Analysis<small>Nutri-Body® Analysis by David W. Rowland, PhD</small></h3></div>
+    <div class="bd2">
+      <p>An online questionnaire about the signs your body is showing. Your answers are scored across 11 areas, and your report lists your Items of Concern and Items to Watch, each with food and lifestyle guidance.</p>
+      <div class="chips2"><span>Macro nutrients</span><span>Digestion</span><span>Excesses</span><span>Minerals</span><span>Vitamins</span><span>Toxic metals</span><span>Glands</span><span>Metabolic balance</span></div>
+      <div class="allow"><b>Up to 3</b>analyses a year</div>
+      <p class="need"><b>We'll need:</b> full name and email address.</p>
+      <a class="sample" href="https://mayaresa.github.io/acres-heritage-tv/mayaresa-hub/samples/nutribody-sample.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>See a sample report<span>PDF ↗</span></a>
+    </div>
+  </article>
+  <article class="svc">
+    <div class="sh2"><span class="num">3</span><h3>Medical Report &amp; Medication Audit<small>PDF review with recommendations</small></h3></div>
+    <div class="bd2">
+      <p>Send photos or a list of your medications and supplements, or your lab and medical reports. You receive a clear PDF report with recommendations, including items to discuss with your doctor and foods that support you.</p>
+      <div class="chips2"><span>Medications</span><span>Supplements</span><span>Lab results</span><span>Medical reports</span></div>
+      <div class="allow"><b>Up to 3</b>reviews a year</div>
+      <p class="need"><b>We'll need:</b> photos or a list, sent on WhatsApp.</p>
+      <a class="sample" href="https://mayaresa.github.io/acres-heritage-tv/mayaresa-hub/samples/medication-review-sample.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg>See a sample report<span>PDF ↗</span></a>
+    </div>
+  </article>
+  <div class="midflow">
+    <div><b>1</b><strong>Join</strong>Add MAYARESA ID to your basket and pay</div>
+    <div><b>2</b><strong>Get your links</strong>We send your scan link and questionnaire</div>
+    <div><b>3</b><strong>Reports</strong>Within 24 hours of each completion</div>
+  </div>
+  <a class="midgo" href="#shop" data-goto="mid">Get MAYARESA ID in the Hub ↓</a>
+  <p class="middisc">Sample reports use fictitious names. For general wellness and education. Not a diagnosis or a substitute for your doctor. Mayaresa's information is checked and cross-checked against trusted sources.</p>
+</div>
+<div class="sec vgrp" id="g-det">
+  <div class="cop"><span class="cn">1</span><p><small>CLEANSE OPTION 1</small><b>The Mayaresa Detox</b><em>Deep tissue · 2 days · start here</em></p></div>
   <figure class="poster">
     <div class="neon" role="marquee" aria-label="It's time for a cleanse"><div class="neon-in"><div class="neon-run" aria-hidden="true"><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i><span>IT&rsquo;S TIME FOR A CLEANSE</span><i aria-hidden="true">✦</i></div></div></div>
     <img src="media/detox-poster3.jpg" alt="Clean up the past" loading="lazy">
@@ -657,7 +1270,8 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
     </div>
   </article>
 
-  <div class="cop c2"><span class="cn">2</span><p><small>CLEANSE OPTION 2</small><b>The Arterial Cleanse</b><em>For blood flow · 3 months</em></p></div>
+  </div>
+<div class="sec vgrp" id="g-art"><div class="cop c2"><span class="cn">2</span><p><small>CLEANSE OPTION 2</small><b>The Arterial Cleanse</b><em>For blood flow · 3 months</em></p></div>
   <figure class="acwhy">
     <div class="acwhy-row">
       <div><img src="media/art1.jpg" alt="An artery narrowed by plaque" loading="lazy"><span><i>1</i>Plaque builds up</span></div>
@@ -685,90 +1299,15 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-vi
       <div class="day acday"><header><b>Maintenance</b><span>LONG TERM</span></header><p class="sip">Once your cleansing months are done</p><ol>
         <li><time>Daily</time><span>Reduce to <strong>6 TABLETS</strong> a day, divided with meals</span><i></i></li>
         <li><time>Yearly</time><span>Go back to <strong>10 A DAY</strong> for one month, like a spring cleaning</span><i></i></li></ol></div>
-      <a class="add" href="#shop" data-goto="detox" style="display:block;text-align:center;text-decoration:none;background:#80CD29;color:#0b2438">Order Arterial Cleansing in the Hub ↓</a>
+      <a class="add" href="#shop" data-goto="herbal" style="display:block;text-align:center;text-decoration:none;background:#80CD29;color:#0b2438">Order Arterial Cleansing in the Hub ↓</a>
       <a class="full" href="media/Mayaresa-Arterial-Cleansing-Protocol.pdf" target="_blank" rel="noopener">Download the Arterial Cleansing Protocol (PDF)</a>
       <a class="full acing" href="media/RTRE-Ingredients.pdf" target="_blank" rel="noopener">See the full RTRE ingredients (PDF)</a>
       <p class="cau">Before you start, send Mayaresa your medication list. Keep taking your prescribed medication. Not for use during pregnancy.</p>
     </div>
   </article>
-</section>
-
-<style>
-.neon{position:relative;margin-bottom:10px}
-.neon-in{position:relative;overflow:hidden;background:#ff1a1a;border:4px solid #0d0d0d;border-radius:12px}
-.neon-run{display:flex;align-items:center;width:max-content;animation:mq 16s linear infinite}
-.neon span{font-family:'Inter',sans-serif;font-weight:800;font-size:clamp(20px,6vw,27px);letter-spacing:.14em;color:#fff;white-space:nowrap;padding:9px 20px}
-.neon i{font-style:normal;color:#fff;font-size:16px;opacity:.85}
-@keyframes mq{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.neon-run{animation:none}}
-.poster .pbadge{z-index:3}
-.rsw{flex:none;display:flex;gap:3px;padding:3px;border-radius:14px;background:rgba(255,255,255,.07);border:1.5px solid rgba(128,205,41,.55)}
-.rso{display:flex;align-items:center;gap:5px;border:0;background:transparent;color:#cfdbe6;border-radius:11px;padding:5px 9px 5px 6px;cursor:pointer;font-family:Inter,sans-serif}
-.rso .fl{font-size:18px;line-height:1}
-.rso .rt{display:flex;flex-direction:column;align-items:flex-start;line-height:1.05}
-.rso b{font-size:13px;font-weight:900;letter-spacing:.04em}.rso small{font-size:8.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
-.rso.on{background:linear-gradient(135deg,#b9ec74,#80CD29);color:#06131f;box-shadow:0 0 12px rgba(128,205,41,.55)}
-@media(max-width:420px){.rso{padding:4px 6px 4px 5px;gap:3px}.rso .fl{font-size:15px}.rso b{font-size:11.5px}.rso small{font-size:7px}}
-@media(max-width:375px){.rso .fl{display:none}.rso{padding:5px 7px}}
-@media(max-width:719px){.bar{flex-wrap:wrap;row-gap:8px}.rsw{order:9;width:100%;flex-basis:100%}.rso{flex:1;justify-content:center;padding:6px 8px;gap:7px}.rso .fl{display:inline;font-size:17px}.rso .rt{flex-direction:row;align-items:baseline;gap:5px}.rso b{font-size:13px}.rso small{font-size:11px;letter-spacing:.06em}}
-@media(min-width:720px){.rso{padding:7px 14px 7px 10px;gap:8px}.rso .fl{font-size:24px}.rso b{font-size:16px}.rso small{font-size:10px}}
-/* shop cards: always the dark look */
-#shop .card{--card:#132433;--line:#24394b;--ink:#ece6da;--muted:#a3b0ba;--golddeep:#9fdc55;background:#132433;border-color:#2c4a62;color:#ece6da}
-body #shop .card .pr{color:#ffffff}
-#shop .card h3,#shop .card .nm{color:#fff}
-@media (prefers-reduced-motion:reduce){.neon-run{animation:none}.neon span{animation:none}}
-.poster{position:relative;margin:14px 0 0;background:#fffcef;border-radius:22px;padding:10px 10px 14px;box-shadow:0 0 0 2px #80CD29,0 0 24px rgba(128,205,41,.35),0 14px 30px rgba(11,36,56,.18);transform:rotate(-1deg)}
-.poster img{display:block;width:100%;height:auto;border-radius:14px}
-.poster .pbadge{position:absolute;right:-6px;top:-12px;background:#0b2438;color:#a6e05a;font-weight:900;font-size:13px;letter-spacing:.08em;border-radius:999px;padding:7px 14px;box-shadow:0 0 0 2px #80CD29;transform:rotate(4deg)}
-.poster figcaption{font-size:14.5px;color:#3d4a52;margin:10px 4px 0;text-align:center;font-weight:600}
-.caphero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin-top:14px;background:radial-gradient(90% 90% at 15% 50%,rgba(128,205,41,.45),transparent 60%),linear-gradient(150deg,#163a57,#0b2438 70%);border-radius:22px;padding:16px 16px 16px 10px;color:#e8efe0;box-shadow:0 14px 30px rgba(11,36,56,.25)}
-.caphero img{width:96px;height:auto;transform:rotate(-12deg);filter:drop-shadow(0 14px 16px rgba(0,0,0,.5));animation:float 4s ease-in-out infinite}
-@keyframes float{50%{transform:rotate(-8deg) translateY(-6px)}}
-#shop .card .im img[src*="box"],#pSheet .dimg img[src*="box"]{max-width:100%;width:100%;max-height:none}
-.caphero b{display:block;font-family:Lora,serif;font-size:24px;color:#fff;line-height:1.1}.caphero b em{color:#80CD29}
-.caphero span{display:block;font-size:14.5px;margin-top:6px;color:#c8d6c0}
-.caphero small{display:inline-block;margin-top:10px;background:#80CD29;color:#0b2438;font-weight:800;font-size:12px;border-radius:999px;padding:4px 10px}
-.wfc{padding:30px 16px 6px}
-.wfc .lead{color:var(--muted);margin-top:8px}
-.rz{display:flex;flex-direction:column;align-items:stretch;text-align:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:14px}
-.rzimg{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:6px;background:radial-gradient(60% 70% at 50% 50%,#eef8e2,transparent);border-radius:12px;padding:6px 4px}
-.rzimg figure{margin:0}.rzimg img{display:block;width:100%;max-height:130px;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.18))}
-.rzimg figcaption{font-weight:800;font-size:13px;margin-top:4px}
-.rzimg b{color:#4f8a14;font-size:28px;line-height:1;text-align:center}.rzimg b small{display:block;font-size:11px;color:var(--muted);font-weight:700;margin-top:2px}.rz span{font-size:14.5px}
-.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
-.vs>div{border-radius:16px;padding:14px;font-size:14px}
-.vs .w{background:var(--navy);color:#dfe6ec}.vs .w b{color:var(--gold)}
-.vs .s{background:var(--card);border:1px solid var(--line);color:var(--muted)}.vs .s b{color:var(--ink)}
-.vs b{display:block;font-family:Lora,serif;font-size:17px;margin-bottom:6px}
-.vs ul{margin:0;padding-left:16px;display:grid;gap:5px}
-.tip{margin-top:12px;background:var(--card);border-left:4px solid var(--gold);border-radius:0 14px 14px 0;padding:12px 14px;font-size:14.5px}
-.ih{font-size:23px;margin-top:26px}
-.ib{margin-top:12px;background:radial-gradient(110% 80% at 80% 0%,#1d4566,var(--navy) 65%);border-radius:22px;padding:16px 14px;color:#f4efe3}
-.pack,.growth{display:block;width:100%;height:auto}
-.pack .pt{font:800 11px Inter,sans-serif;fill:#0b2438;letter-spacing:.08em}.pack .pn{font:800 12px Inter,sans-serif;fill:#80CD29}.pack .pn2{font:900 12px Inter,sans-serif;fill:#0b2438}.pack image{filter:drop-shadow(0 6px 6px rgba(0,0,0,.45))}
-.bl5{display:grid;gap:8px;margin-top:10px}
-.bl5>div{display:grid;grid-template-columns:24px 52px minmax(0,1fr);gap:10px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(128,205,41,.25);border-left:5px solid var(--c);border-radius:14px;padding:9px 10px}
-.bl5 .n{width:24px;height:24px;border-radius:50%;background:var(--c);color:#0b2438;font-weight:900;font-size:13px;display:grid;place-items:center}
-.bl5 svg,.bl5 img{width:52px;height:52px;background:#fff;border-radius:12px;padding:3px;object-fit:contain}
-.bl5 b{display:block;font-size:15px;color:#fff}.bl5 b em{font-style:normal;font-size:12px;font-weight:800;color:var(--gold);margin-left:4px}.bl5 span{font-size:13px;color:#b9c7d6}
-.flock{display:grid;grid-template-columns:.8fr 1.25fr 1.45fr;gap:0;align-items:end;position:relative;padding-top:6px}
-.flock .fg{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
-.flock .birds{display:flex;align-items:flex-end;justify-content:center;width:100%;height:132px;margin-bottom:10px;border-bottom:2px solid #80CD29;box-shadow:0 8px 10px -8px #80CD29}
-.flock .birds img{display:block;height:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 8px rgba(0,0,0,.45))}
-.flock .f1 img{height:66px;width:auto}
-.flock .f2 img{height:96px;width:auto;max-width:56%}.flock .f2 img+img{margin-left:-8%}
-.flock .f3 img{height:118px;width:auto;max-width:60%}.flock .f3 img+img{margin-left:-14%;height:122px}
-.flock b{font-size:13px;color:#fff;line-height:1.15;white-space:nowrap}.flock small{font-size:11.5px;color:#b9c7d6;line-height:1.3}.flock em{font-style:normal;font-size:12px;font-weight:800;color:#80CD29}
-.growth .sl{font:800 12.5px Inter,sans-serif;fill:#fff}.growth .sx{font:500 10.5px Inter,sans-serif;fill:#b9c7d6}.growth .sa{font:600 10.5px Inter,sans-serif;fill:#80CD29}
-.map{display:grid;gap:8px;margin-top:12px}
-.map>div{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(128,205,41,.25);border-radius:14px;padding:8px 10px}
-.map img{flex:none;width:52px;height:64px;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.4))}
-.map b{display:block;font-size:15px;color:#fff}.map span{font-size:13px;color:#b9c7d6}
-.pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}.pts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px;color:var(--muted)}.pts b{display:block;color:var(--ink);font-size:15px}
-</style>
-<section class="wfc" id="wholefood">
-  <div class="stp" data-step><span class="n">3</span><span class="t"><small>STEP THREE</small><b>Nourish</b></span></div>
-  <h2 style="font-size:28px;margin-top:4px">Wholefood Concentrates <span class="mvb">(Multivitamin)</span></h2>
+</div>
+<div class="wfc vgrp" id="g-wfc">
+    <h2 style="font-size:28px;margin-top:4px">Wholefood Concentrates <span class="mvb">(Multivitamin)</span></h2>
   <div class="mvcall"><span class="mvi" aria-hidden="true">100%</span><p>A wholefood concentrate is a <b>multivitamin</b> made from <b>100% organic food</b>.</p></div>
   <div class="caphero">
     <img src="media/capsule.png" alt="A capsule filled with whole foods" loading="lazy">
@@ -803,42 +1342,9 @@ body #shop .card .pr{color:#ffffff}
     <div><img src="img/men_label.webp" alt="Men's Wholefood Multivitamin" loading="lazy"><p><b>Men's Wholefood Multivitamin</b><span>Adults and Young Adults (male) · 1 pack daily with breakfast</span></p></div>
   </div></div>
   <div class="pts"><div><b>Food only</b>No synthetic isolates</div><div><b>30+ organic foods</b>In every formula</div><div><b>Gluten free</b>Organic and non-GMO</div><div><b>Third-party tested</b>For purity</div></div>
-</section>
-
-<style>
-.fon{margin-top:30px;background:radial-gradient(110% 70% at 90% 0%,#1d4566,var(--navy) 65%);color:#f4efe3;padding:30px 16px}
-.fon h2{font-size:30px;color:#fff;margin-top:4px}.fon h2 em{color:var(--gold);font-weight:500}
-.fon .lab{color:var(--gold)}
-.fon p.lead{color:#b9c7d6;margin-top:10px}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
-.facts div{border:1px solid rgba(128,205,41,.35);border-radius:12px;padding:11px 12px;font-size:13.5px;color:#b9c7d6}.facts b{display:block;font-family:Lora,serif;font-size:20px;color:var(--gold);line-height:1.15}
-.bags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
-.bags div{background:rgba(255,255,255,.06);border:1px solid rgba(128,205,41,.35);border-radius:16px;padding:12px;text-align:center}
-.bags img,.bags svg{display:block;height:120px;width:auto;max-width:100%;margin:0 auto 8px;object-fit:contain}
-.bags b{display:block;color:#fff}.bags span{font-size:13px;color:#b9c7d6}
-.htv{margin-top:18px;background:#272727;border:6px solid #80CD29;border-radius:24px;padding:14px;color:#f4f6f1;box-shadow:0 0 0 2px rgba(128,205,41,.25),0 16px 34px rgba(0,0,0,.4);display:grid;gap:10px}
-.fk{display:flex;align-items:center;justify-content:center;gap:10px;background:#80CD29;color:#1d2a0c;margin:-14px -14px 2px;padding:12px 14px;border-radius:17px 17px 0 0}
-.fk svg{flex:none;width:30px;height:30px}.fk svg path:first-child{fill:#1d2a0c}.fk svg path:nth-child(2){stroke:#1d2a0c}.fk svg path:last-child{stroke:#1d2a0c}
-.fk span{font-weight:900;font-size:clamp(20px,6vw,25px);letter-spacing:.08em;line-height:1}
-.htv-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.htv .live{display:inline-flex;align-items:center;gap:6px;border:2px solid #FFF200;color:#FFF200;border-radius:999px;padding:3px 10px;font-weight:900;font-size:11px;letter-spacing:.18em}
-.htv .live i{width:8px;height:8px;border-radius:50%;background:#ff3b30;animation:blink 1.4s infinite}@keyframes blink{50%{opacity:.25}}
-.htv .ch{font-weight:900;font-size:15px;letter-spacing:.06em}.htv .ch b{color:#80CD29}
-.htv-screen{position:relative;border-radius:14px;overflow:hidden;background:#1a1a1a}
-.htv-screen svg,.htv-screen .dish{display:block;width:100%;height:auto;aspect-ratio:5/2;object-fit:cover}
-.htv .big{position:absolute;left:12px;bottom:10px;background:#80CD29;color:#1d2a0c;border-radius:12px;padding:6px 12px;font-weight:900;font-size:28px;line-height:1}.htv .big small{display:block;font-size:12px;font-weight:800}
-.htv h3{font-size:22px;color:#fff}.htv p{color:#c9cfc3;font-size:15px}
-.htv ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}.htv li{display:flex;gap:8px;align-items:center;font-size:14.5px;font-weight:600}.htv li::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;background:#80CD29 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%231d2a0c' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/100% no-repeat}
-.htv{text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .2s}.htv:hover{box-shadow:0 0 0 2px rgba(128,205,41,.5),0 0 30px rgba(128,205,41,.45),0 16px 34px rgba(0,0,0,.4)}.htv:active{transform:scale(.985)}
-.htv .play{position:absolute;left:50%;top:40%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:#FFF200;box-shadow:0 0 0 0 rgba(255,242,0,.6);animation:pp 1.8s infinite}
-.htv .play::after{content:"";position:absolute;left:24px;top:18px;border-left:20px solid #272727;border-top:13px solid transparent;border-bottom:13px solid transparent}
-@keyframes pp{70%{box-shadow:0 0 0 16px rgba(255,242,0,0)}100%{box-shadow:0 0 0 0 rgba(255,242,0,0)}}
-.htv-btn{display:flex;justify-content:center;align-items:center;gap:8px;background:#80CD29;color:#1d2a0c;text-decoration:none;font-weight:900;font-size:16px;border-radius:14px;padding:14px;min-height:54px;text-align:center}
-.basic{margin-top:16px;border-left:4px solid var(--gold);background:rgba(255,255,255,.05);border-radius:0 12px 12px 0;padding:12px 14px;font-size:15px}
-</style>
-<section class="fon" id="fonio">
-  <div class="stp" data-step><span class="n">4</span><span class="t"><small>STEP FOUR</small><b>Eat real food</b></span></div>
-  <h2>Fonio, the grain <em>West Africa</em> has trusted for thousands of years</h2>
+</div>
+<div class="fon vgrp" id="g-fon">
+    <h2>Fonio, the grain <em>West Africa</em> has trusted for thousands of years</h2>
   <p class="lead">One of Africa's oldest cultivated grains, grown across the Sahel on dry soils with little water. It cooks in minutes, tastes mild and nutty, and fits any meal from breakfast porridge to dinner pilaf. It's our indigenous whole grain of choice for every Mayaresa protocol.</p>
   <div class="facts"><div><b>5 minutes</b>to cook on the stove</div><div><b>Gluten free</b>naturally, and vegan</div><div><b>Whole grain</b>with fiber and plant protein</div><div><b>Swap it in</b>for rice, quinoa or couscous</div></div>
   <div class="bags">
@@ -859,250 +1365,33 @@ body #shop .card .pr{color:#ffffff}
     <ul><li>Free to watch on your phone</li><li>Easy, family-size recipes</li><li>Order fonio right from the channel</li></ul>
     <span class="htv-btn">Watch the recipes on ACRES Heritage TV <span aria-hidden="true">→</span></span>
   </a>
-</section>
-
-<style>
-.wd{background:radial-gradient(130% 60% at 50% 0%,#1d4566 0%,#0b2438 52%,#071a2a 100%);color:#f4efe3;padding:30px 16px 34px;margin-top:22px;position:relative;overflow:hidden}
-.wd::before{content:"";pointer-events:none;position:absolute;left:50%;top:150px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:radial-gradient(closest-side,rgba(201,162,78,.28),transparent)}
-.wd>*{position:relative}
-.wd-h{text-align:center;display:grid;gap:4px;justify-items:center}
-.wd-h .k{font-weight:800;font-size:12.5px;letter-spacing:.24em;color:#c9a24e}
-.wd-h h2{font-size:clamp(30px,8.6vw,40px);letter-spacing:.06em;color:#fff}
-.wd-h .sl{font-family:Lora,serif;font-style:italic;font-weight:700;font-size:26px;color:#e8cf8a}
-.wd-h .tw{font-size:15px;color:#b9c7d6}
-.wd-br{display:block;width:min(74%,300px);margin:14px auto 4px;filter:drop-shadow(0 18px 28px rgba(0,0,0,.45))}
-.wd-q{text-wrap:balance;text-align:center;font-family:Lora,serif;font-weight:700;font-size:25px;color:#fff;margin-top:6px}
-.wd-q::after{content:"";display:block;width:64px;height:3px;border-radius:3px;background:#c9a24e;margin:12px auto 0}
-.wd-lead{margin-top:14px;color:#c9d3dc;font-size:16px;text-align:center}
-.wd h3{font-size:22px;color:#fff;margin:26px 0 12px}
-.wd-steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.wd-steps li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(201,162,78,.35);border-radius:16px;padding:12px 14px}
-.wd-steps li i{flex:none;width:34px;height:34px;border-radius:50%;background:#c9a24e;color:#0b2438;display:grid;place-items:center;font-style:normal;font-weight:900;font-family:Lora,serif;font-size:18px}
-.wd-steps b{display:block;color:#fff;font-size:16px}.wd-steps span{color:#b9c7d6;font-size:14.5px}
-.wd-lad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.wd-lad div{background:#f5f1e8;border-radius:16px;padding:10px 10px 12px;text-align:center;color:#0b2438}
-.wd-lad img{width:100%;aspect-ratio:1/1;object-fit:contain}
-.wd-lad small{display:block;font-weight:800;font-size:11px;letter-spacing:.14em;color:#4f8a14;margin-top:4px}
-.wd-lad b{display:block;font-family:Lora,serif;font-size:17px;line-height:1.15;margin-top:2px}
-.wd-lad span{display:block;font-size:12.5px;color:#5d6b73;margin-top:3px;line-height:1.35}
-.wd-lad .lg{grid-column:1/-1;background:#0a1838;color:#f4efe3;display:grid;grid-template-columns:44% 1fr;align-items:center;gap:10px;text-align:left}
-.wd-lad .lg img{background:#f5f1e8;border-radius:12px}.wd-lad .lg small{color:#e8cf8a}.wd-lad .lg span{color:#c9d3dc}
-.wd-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.wd-chips em{font-style:normal;font-size:13px;font-weight:700;border-radius:999px;padding:6px 12px;background:rgba(201,162,78,.14);border:1px solid rgba(201,162,78,.5);color:#f0dfae}
-.wd-fit{display:grid;grid-template-columns:38% 1fr;gap:12px;align-items:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:12px}
-.wd-fit img{width:100%;border-radius:12px;background:#f5f1e8}
-.wd-fit p{font-size:14.5px;color:#c9d3dc}.wd-fit b{display:block;color:#fff;font-size:16px;margin-bottom:4px}
-.wd-go{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;background:var(--gold);color:#0b2438;text-decoration:none;font-weight:900;font-size:18px;border-radius:16px;padding:15px;min-height:56px;box-shadow:0 10px 26px rgba(128,205,41,.35)}
-.wd-ask{display:flex;align-items:center;justify-content:center;margin-top:10px;color:#e8cf8a;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid rgba(201,162,78,.55);border-radius:14px;min-height:48px;padding:10px}
-.wd-note{margin-top:12px;font-size:12.5px;color:#8fa1b2;text-align:center}
-</style>
-<section class="wd" id="welldrobe" hidden>
-  <div class="stp" data-step><span class="n">5</span><span class="t"><small>STEP FIVE</small><b>Wear your health</b></span></div>
-  <div class="wd-h">
-    <p class="k">THE MAYARESA HONOUR</p>
-    <h2>WELLDROBE</h2>
-    <p class="sl">Wear Your Health</p>
-    <p class="tw">Hyɛ W&rsquo;apɔmuden</p>
+</div>
+<div class="soilg vgrp" id="g-soil">
+  <div class="atv">
+    <div class="atv-k"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V15" stroke="#80CD29" stroke-width="2.6" stroke-linecap="round"/><path d="M16 17c-6 0-9-4-9-9 6 0 9 4 9 9zM16 14c0-5 3-9 9-9 0 6-3 9-9 9z" fill="#80CD29"/><path d="M4 28h24" stroke="#c98a4b" stroke-width="3" stroke-linecap="round"/></svg><span>HOW TO USE ACRES NANO</span></div>
+    <div class="htv-top"><span class="live"><i></i>ON AIR</span><span class="ch">ACRES <b>HERITAGE</b> TV <em>CH 3</em></span></div>
+    <div class="atv-screen" id="atvScreen">
+      <button type="button" class="atv-play" id="atvPlay" aria-label="Play the video: How to use ACRES Nano">
+        <img src="media/nano-farm.jpg" alt="Farmers mixing ACRES Nano into a knapsack sprayer on a farm in Ghana" loading="lazy">
+        <span class="play" aria-hidden="true"></span>
+        <span class="atv-dur">▶ 5 min video</span>
+      </button>
+    </div>
+    <h3>Watch how to use it, step by step</h3>
+    <ol class="atv-steps">
+      <li><b>Activate</b><span>Each capsule in about 60 ml of non-chlorinated water. Shake, loosen the cap, leave 48 hours out of the sun.</span></li>
+      <li><b>Dilute</b><span>About 60 ml of activated ACRES in 8 litres of water in a knapsack sprayer or watering can.</span></li>
+      <li><b>Apply</b><span>On the soil before planting, on seeds and seedlings, and on the leaves as plants grow. Use within 10 days.</span></li>
+    </ol>
+    <a class="htv-btn" href="https://mayaresa.github.io/acres-heritage-tv/?ch=3" target="_blank" rel="noopener">Explore Channel 3 on ACRES Heritage TV <span aria-hidden="true">→</span></a>
+    <p class="atv-more">Proven in Ghana, what's inside, and the full ACRES story are all on the channel.</p>
   </div>
-  <img class="wd-br" src="media/wd-crest1.webp" alt="The Mayaresa Welldrobe Crest brooch: a gold medallion with navy enamel, gold praying hands, MAYARESA and WELLDROBE around the band, a star on each side and a 2027 year tab" loading="lazy">
-  <p class="wd-q">You can&rsquo;t buy it. You earn it.</p>
-  <p class="wd-lead">Welldrobe is where the Mayaresa journey leads. Reach a personal health goal, keep it, and you are presented with the Mayaresa brooch, signed and numbered, to wear on any outfit you own. For kids, youth and adults.</p>
-
-  <h3>How you earn it</h3>
-  <ol class="wd-steps">
-    <li><i>1</i><p><b>Set your goal</b><span>A personal goal set with your coach and tracked with your MAYARESA ID face scans: weight or waist, blood pressure, wellness score, stress or energy. For kids, healthy daily habits.</span></p></li>
-    <li><i>2</i><p><b>Walk the steps</b><span>MAYARESA ID, the Detox, Wholefood Concentrates (multivitamins) and real food, with an accountability coach checking in.</span></p></li>
-    <li><i>3</i><p><b>Hold it for 90 days</b><span>Reach your goal and keep it for 90 days, confirmed by your face scans and coach check-ins.</span></p></li>
-    <li><i>4</i><p><b>Be pinned</b><span>Receive your brooch and certificate at a presentation, then wear it on anything you own.</span></p></li>
-  </ol>
-
-  <h3>A brooch that grows with you</h3>
-  <div class="wd-lad">
-    <div><img src="media/wd-crest1.webp" alt="The Crest, year 1, one star on each side" loading="lazy"><small>YEARS 1&ndash;5</small><b>The Crest</b><span>One more star on each side every year you keep it.</span></div>
-    <div><img src="media/wd-crest5.webp" alt="The Crest, year 5, five stars on each side" loading="lazy"><small>YEAR 5</small><b>Five stars</b><span>Five years of kept health.</span></div>
-    <div class="lg" style="background:#f5f1e8;color:#0b2438"><img src="media/wd-exec.webp" alt="The Executive Edition: gold laurel, ivory band, royal navy centre and an emerald" loading="lazy"><p><small style="color:#4f8a14">YEARS 6&ndash;10</small><b>The Executive Edition</b><span style="color:#5d6b73">A gold laurel and an emerald, with one more emerald every year.</span></p></div>
-    <div class="lg"><img src="media/wd-legacy.webp" alt="The Royal Legacy: gold laurel, diamond rim, royal navy band, five emeralds and a Roman numeral ribbon" loading="lazy"><p><small>10 YEARS AND BEYOND</small><b>The Legacy</b><span>A diamond rim, five emeralds and your years kept in Roman numerals.</span></p></div>
-  </div>
-  <div class="wd-chips"><em>Renewed every year</em><em>Paused, never taken away</em><em>Signed &amp; numbered</em><em>Pin or magnetic back</em></div>
-
-  <h3>Celebrate in style</h3>
-  <div class="wd-fit">
-    <img src="media/wd-polo.webp" alt="A navy polo with the gold Welldrobe crest on the chest" loading="lazy">
-    <p><b>Tailored in Accra</b>Mark your year with a Welldrobe outfit: kaftans, kente accents, woven cloth and wax prints. Members also get year-dated Welldrobe polos and tees.</p>
-  </div>
-
-  <a class="wd-go" href="#shop" data-goto="mid">Start your journey with MAYARESA ID ↓</a>
-  <a class="wd-ask" href="https://api.whatsapp.com/send?phone=12404080158&amp;text=Hello%20Mayaresa%2C%20I%27d%20like%20to%20know%20more%20about%20Mayaresa%20Welldrobe." target="_blank" rel="noopener">Ask about Welldrobe on WhatsApp</a>
-  <p class="wd-note">Brooch images are design previews. Welldrobe pricing is shared when you qualify. Medication changes only with guidance from a health professional.</p>
-</section>
-
-
-<style>
-#shop{margin:30px 12px 0;border-radius:28px;background:radial-gradient(120% 60% at 50% 0%,#1d4566,#0b2438 70%);border:3px solid #a6e05a;box-shadow:inset 0 0 0 1px rgba(220,255,180,.35),0 0 18px rgba(166,224,90,.75),0 0 46px rgba(128,205,41,.45),0 0 90px rgba(128,205,41,.25);animation:glow 3.6s ease-in-out infinite;padding-bottom:6px}
-@keyframes glow{50%{box-shadow:inset 0 0 0 1px rgba(220,255,180,.5),0 0 26px rgba(166,224,90,.95),0 0 64px rgba(128,205,41,.6),0 0 120px rgba(128,205,41,.35)}}
-#shop .sec h2{color:#fff}#shop .sec p{color:#b9c7d6!important}#shop .lab{color:#a6e05a}
-#shop .tabs{background:#0f2a40;border-radius:16px;margin:0 8px;padding:10px 8px}
-#shop .tabs button{background:rgba(255,255,255,.08);border-color:rgba(166,224,90,.35);color:#f4efe3}
-#shop .tabs button[aria-pressed=true]{background:#a6e05a;border-color:#a6e05a;color:#0b2438}
-#shop .grid{padding:12px 12px 14px}
-#shop .card{box-shadow:0 10px 24px rgba(0,0,0,.35)}
-#shop .card{border:1.5px solid rgba(128,205,41,.55)}
-#shop .card .im{background:radial-gradient(70% 55% at 50% 42%,rgba(128,205,41,.55),rgba(128,205,41,0) 70%),linear-gradient(165deg,#163a57,#0b2438 75%);aspect-ratio:1/1.08;padding:14px 10px 18px;overflow:hidden}
-#shop .card .im::after{content:"";position:absolute;left:14%;right:14%;bottom:9%;height:10%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);pointer-events:none}
-#shop .card .im>*:not(.who){position:relative;z-index:1}
-#shop .pair img{width:62%;filter:drop-shadow(0 12px 14px rgba(0,0,0,.5))}
-#shop .card .pair img.pk[src*="fonio-bowl"]{width:50%;margin-left:-16%;transform:translateY(20%);border-radius:50%;filter:drop-shadow(0 12px 18px rgba(0,0,0,.6))}
-.ssn-h .ssn-k{letter-spacing:.2em;font-size:12.5px}
-#shop .pair img.pk{width:55%;margin-left:-20%;transform:rotate(6deg) translateY(6px)}
-#shop .card.solo .pair{align-items:center}#shop .card.solo .pair img{width:72%}#shop .card.solo .im .pair img.pk[src*="fonio-bowl"]{width:58%;margin-left:-20%;transform:translateY(24%)}
-#pSheet .dimg .pair img.pk[src*="fonio-bowl"]{transform:translateY(18%);border-radius:50%}
-#shop .card .who{background:#80CD29;color:#0b2438;z-index:2;font-size:10.5px;padding:3px 8px}
-#shop .card .pr{color:#0b2438}
-#shop .card .add{background:#80CD29;color:#0b2438}
-#shop .card .step{background:#80CD29}#shop .card .step button{background:rgba(11,36,56,.12);color:#0b2438}#shop .card .step output{color:#0b2438}
-#shop .card.solo .im{aspect-ratio:auto}
-.card .inb{display:none}
-#shop .card .step output{font-size:18px}
-:root[data-theme=dark] #shop .card .pr{color:#ffffff}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #shop .card .pr{color:#ffffff}}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 16px 4px;scrollbar-width:none;position:sticky;top:calc(56px + env(safe-area-inset-top,0px));z-index:20;background:var(--bg)}
-.tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;min-height:42px}
-.tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--gold)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px 16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.card .im{position:relative;background:radial-gradient(circle at 50% 40%,#1d4566,var(--navy2) 75%);aspect-ratio:1/1;display:grid;place-items:center;border:0;padding:12px;width:100%}
-.card .im img{max-height:100%;max-width:88%;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.4))}
-.pair{display:flex;justify-content:center;align-items:flex-end;width:100%;height:100%}
-.pair img{width:56%;max-width:none;max-height:none;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.4))}
-.pair img.pk{width:50%;margin-left:-14%;transform:rotate(5deg) translateY(4px)}
-.card .im .six{width:62%;height:auto;display:block}
-.dimg .pair{height:auto;max-width:340px}.dimg .pair img{max-height:none;max-width:none}.dimg .six{width:auto;height:240px}
-.card .who{position:absolute;left:8px;top:8px;max-width:calc(100% - 16px);line-height:1.25;text-align:left;background:rgba(11,36,56,.8);color:var(--gold);font-size:11px;font-weight:800;border-radius:999px;padding:3px 9px}
-.card .bd{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card h3{font-size:16.5px;font-family:Inter,sans-serif;font-weight:800;line-height:1.2}
-.card .sub{font-size:13px;color:var(--muted)}
-.ced{display:block;font-size:12.5px;color:var(--muted);font-weight:600;line-height:1.3;margin-top:-2px}.ced b{color:var(--ink);font-weight:800}
-#pSheet .ced{font-size:14px;margin:4px 0 0}.tot+.ced{text-align:right;font-size:14px}
-.card .pr{font-family:Lora,serif;font-weight:700;font-size:20px;margin-top:auto;white-space:nowrap}
-.psum{list-style:none;margin:6px 0 10px;padding:0;display:grid;gap:7px}.psum li{position:relative;padding:8px 10px 8px 30px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:13px;line-height:1.3;color:#c9d6e0}.psum li::before{content:"✓";position:absolute;left:9px;top:8px;width:15px;height:15px;border-radius:50%;background:#80CD29;color:#0b2438;font-weight:900;font-size:10px;display:grid;place-items:center}.psum b{display:block;color:#fff;font-size:14px}.psum li.pz{background:none;border:0;padding:2px 0 0;color:#9fdc55;font-weight:700}.psum li.pz::before{display:none}
-.card .more{border:0;background:none;padding:0;text-align:left;font-size:13px;font-weight:700;color:var(--golddeep);text-decoration:underline;min-height:28px}
-.card .add,.card .step{min-height:46px;border-radius:12px;font-size:15px;padding:10px}.card .step{padding:4px}.card .step button{width:38px;height:38px}
-.card.solo{grid-column:1/-1;flex-direction:row}.card.solo .im{width:42%;aspect-ratio:auto}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:20px}
-</style>
-<section id="shop">
-  <div class="shophead">
-    <svg class="sh-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h32l-3 24a4 4 0 0 1-4 3.5H15a4 4 0 0 1-4-3.5z" fill="#80CD29"/><path d="M17 18v-5a7 7 0 0 1 14 0v5" stroke="#06131f" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="17" cy="20" r="2.4" fill="#06131f"/><circle cx="31" cy="20" r="2.4" fill="#06131f"/></svg>
-    <span class="sh-k">READY TO ORDER</span>
-    <h2>Shop the <em>Hub</em></h2>
-    <span class="sh-line" aria-hidden="true"></span>
-  </div>
-<style>
-.cartw{position:relative;margin:6px 12px 6px;border-radius:26px;padding:10px 6px 16px;background:radial-gradient(70% 60% at 50% 45%,rgba(128,205,41,.22),transparent 70%);text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent;border:0;width:calc(100% - 24px);color:#fff;font:inherit;display:block}
-.cartw:focus-visible{outline:3px solid #80CD29;outline-offset:4px}
-.cv{position:relative;width:min(100%,560px);margin:0 auto;aspect-ratio:600/420;animation:mhcart 4.5s ease-in-out infinite}
-@keyframes mhcart{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1deg)}}
-.cv svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.cv .gd{position:absolute;filter:drop-shadow(0 10px 12px rgba(0,0,0,.55))}
-.cv .gd img{display:block;width:100%;height:auto}
-.cv .wh{transform-box:fill-box;transform-origin:center;animation:mhwh 3s linear infinite}
-@keyframes mhwh{to{transform:rotate(360deg)}}
-.cv .spk{position:absolute;width:10px;height:10px;border-radius:50%;background:#ffd166;box-shadow:0 0 14px #ffd166;animation:mhspk 2.6s ease-in-out infinite;opacity:0}
-@keyframes mhspk{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
-.ct-l{margin-top:6px}
-.ct-l b{display:block;font-size:clamp(20px,5.6vw,26px);line-height:1.15}
-.ct-l small{display:block;color:#c9d6e0;font-size:14px;margin-top:4px}
-.ct-go{display:inline-flex;align-items:center;gap:10px;margin-top:12px;background:#80CD29;color:#0b2438;font-weight:900;font-size:17px;border-radius:999px;padding:13px 24px;box-shadow:0 0 0 0 rgba(128,205,41,.6),0 12px 26px rgba(128,205,41,.35);animation:mhpulse 2s infinite}
-@keyframes mhpulse{0%{box-shadow:0 0 0 0 rgba(128,205,41,.55),0 12px 26px rgba(128,205,41,.35)}70%{box-shadow:0 0 0 16px rgba(128,205,41,0),0 12px 26px rgba(128,205,41,.35)}100%{box-shadow:0 0 0 0 rgba(128,205,41,0),0 12px 26px rgba(128,205,41,.35)}}
-.ct-go i{font-style:normal;transition:transform .3s}
-.cartw[aria-expanded=true] .ct-go i{transform:rotate(180deg)}
-.cartw[aria-expanded=true] .ct-go{animation:none;background:#fff}
-.cartw[aria-expanded=true] .cv{animation-play-state:paused}
-.shopbody{animation:mhopen .45s ease}
-@keyframes mhopen{from{opacity:0;transform:translateY(-10px)}}
-@media (prefers-reduced-motion:reduce){.cv,.cv .wh,.cv .spk,.ct-go{animation:none}.cv .spk{opacity:.8}}
-</style>
-<button type="button" class="cartw" id="cartw" aria-expanded="false" aria-controls="shopbody">
-  <div class="cv" aria-hidden="true">
-    <svg viewBox="0 0 600 420">
-      <defs>
-        <linearGradient id="cgRim" x1="0" x2="1"><stop offset="0" stop-color="#ffd166"/><stop offset=".5" stop-color="#9fe043"/><stop offset="1" stop-color="#80CD29"/></linearGradient>
-        <linearGradient id="cgBack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12314a"/><stop offset="1" stop-color="#06131f"/></linearGradient>
-        <clipPath id="cgClip"><path d="M96 150 L548 150 L506 318 L146 318 Z"/></clipPath>
-      </defs>
-      <ellipse cx="330" cy="404" rx="230" ry="14" fill="rgba(0,0,0,.45)"/>
-      <path d="M96 150 L548 150 L506 318 L146 318 Z" fill="url(#cgBack)" opacity=".92"/>
-    </svg>
-    <div class="gd" style="left:17%;top:14%;width:15%;transform:rotate(-10deg)"><img src="media/mid-phone.png" alt="" loading="lazy"></div>
-    <div class="gd" style="left:29%;top:16%;width:13%;transform:rotate(-4deg)"><img src="media/cell-detox.png" alt="" loading="lazy"></div>
-    <div class="gd" style="left:66%;top:12%;width:23%;transform:rotate(8deg)"><img id="cartFon" src="media/fonio-50lb.png" alt="" loading="lazy"></div>
-    <div class="gd" style="left:50%;top:4%;width:16%;transform:rotate(-12deg)"><img src="media/capsule.png" alt="" loading="lazy"></div>
-    <div class="gd" style="left:39%;top:22%;width:14%;transform:rotate(3deg)"><img src="media/rtre-bottle.png" alt="" loading="lazy"></div>
-    <svg viewBox="0 0 600 420">
-      <g clip-path="url(#cgClip)" stroke="#80CD29" stroke-opacity=".55" stroke-width="3">
-        <path d="M150 140V330M200 140V330M250 140V330M300 140V330M350 140V330M400 140V330M450 140V330M500 140V330"/>
-        <path d="M80 192H560M80 234H560M80 276H560"/>
-      </g>
-      <path d="M96 150 L548 150 L506 318 L146 318 Z" fill="none" stroke="url(#cgRim)" stroke-width="9" stroke-linejoin="round"/>
-      <path d="M96 150 L74 88 L18 88" fill="none" stroke="url(#cgRim)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-      <rect x="4" y="78" width="36" height="20" rx="10" fill="#ffd166"/>
-      <path d="M146 318 L160 356 L512 356" fill="none" stroke="url(#cgRim)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-      <g class="wh"><circle cx="196" cy="380" r="22" fill="#0b2438" stroke="#9fe043" stroke-width="7"/><path d="M196 362v36M178 380h36" stroke="#9fe043" stroke-width="4"/></g>
-      <g class="wh"><circle cx="476" cy="380" r="22" fill="#0b2438" stroke="#9fe043" stroke-width="7"/><path d="M476 362v36M458 380h36" stroke="#9fe043" stroke-width="4"/></g>
-    </svg>
-    <i class="spk" style="left:12%;top:20%;animation-delay:.2s"></i><i class="spk" style="left:86%;top:12%;animation-delay:1.1s"></i><i class="spk" style="left:48%;top:-6%;animation-delay:1.8s"></i><i class="spk" style="left:92%;top:52%;animation-delay:.7s"></i>
-  </div>
-  <div class="ct-l"><b>Everything for your health, in one cart</b><small>MAYARESA ID · Detox · Arterial Cleanse · Wholefood Multivitamins · Fonio</small><span class="ct-go"><span class="ct-t">Tap to start shopping</span><i aria-hidden="true">▾</i></span></div>
-</button>
-<div class="shopbody" id="shopbody" hidden>
-  <div class="hiw" aria-label="How it works">
-    <h3>How it works</h3>
-  <ol>
-    <li><i>1</i><p><b>Tap to add</b><span>Choose your Detox and concentrates. Your basket stays at the bottom of the screen.</span></p></li>
-    <li><i>2</i><p><b>Send on WhatsApp</b><span>Your order opens in WhatsApp, already written. Just press send.</span></p></li>
-    <li><i>3</i><p><b>Confirm and pay</b><span id="howPay">Mayaresa confirms your total and delivery, then you pay.</span></p></li>
-  </ol>
-  </div>
-  <div class="tabs" role="toolbar" aria-label="Filter products" id="tabs"></div>
-  <div class="grid" id="grid"></div>
-  </div>
-</section>
-
-<style>
-.how{padding:26px 16px 10px}
-.hiw{margin:14px 12px 4px;background:rgba(255,255,255,.06);border:1.5px solid rgba(128,205,41,.45);border-radius:20px;padding:14px}
-.hiw h3{font-size:20px;color:#fff;margin-bottom:10px}
-.hiw ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.hiw li{display:flex;gap:12px;align-items:flex-start}
-.hiw li i{flex:none;width:32px;height:32px;border-radius:50%;background:#80CD29;color:#0b2438;display:grid;place-items:center;font-style:normal;font-weight:900;box-shadow:0 0 12px rgba(128,205,41,.5)}
-.hiw li b{display:block;color:#fff;font-size:15.5px}.hiw li span{color:#b9c7d6;font-size:14px}
-.how ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
-.how li{display:flex;gap:12px;align-items:flex-start}
-.how li i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-style:normal;font-weight:800}
-.how li b{display:block}.how li span{color:var(--muted);font-size:15px}
-.pay{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;gap:10px}
-.pay .ttl{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.pay .ttl b{font-size:17px}.pay .badge{background:var(--navy);color:var(--gold);font-weight:800;font-size:12px;border-radius:999px;padding:4px 10px}
-.kv{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg);border-radius:12px;padding:10px 12px}
-.kv small{display:block;font-size:12px;color:var(--muted);font-weight:700}.kv strong{font-size:16px;user-select:all;overflow-wrap:anywhere}
-.cp{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px;min-height:36px;flex:none}
-</style>
-<section class="how" id="how">
-  <div class="lab">Payment</div><h2 style="font-size:28px;margin-top:4px">How to pay</h2>
-  <div class="pay" id="payBox"></div>
-</section>
-
-<style>
-.contact{margin:24px 16px 0;border-radius:24px;padding:22px 18px;background:linear-gradient(150deg,#80CD29,#5f9e1a);color:#0b2438;box-shadow:0 14px 34px rgba(95,158,26,.35);display:grid;gap:12px}
-.contact h2{font-size:28px;color:#0b2438}.contact p.s{font-size:15px;font-weight:600}
-.wa{display:flex;align-items:center;justify-content:center;gap:10px;background:#0b2438;color:#fff;text-decoration:none;font-weight:900;font-size:19px;border-radius:16px;padding:14px;min-height:58px;box-shadow:0 8px 18px rgba(0,0,0,.2)}
-.wa svg{width:24px;height:24px}
-.crow{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.92);border-radius:14px;padding:10px 12px}
-.crow i{flex:none;width:38px;height:38px;border-radius:50%;background:#0b2438;display:grid;place-items:center}.crow i svg{width:18px;height:18px;stroke:#80CD29;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.crow p{flex:1}.crow small{display:block;font-size:12px;font-weight:700;color:#5d6b73}.crow strong{font-size:16px;color:#0b2438;overflow-wrap:anywhere}
-.crow .cp{background:#fff}
-</style>
+  <a class="aweb" href="https://www.acresagriculture.com" target="_blank" rel="noopener">
+    <span class="aweb-i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span>
+    <span><small>More about the product</small><b>www.acresagriculture.com</b></span><i aria-hidden="true">→</i>
+  </a>
+</div>
+</div>
 <section class="contact" id="contact" aria-label="Contact Mayaresa">
   <h2>Talk to Mayaresa</h2>
   <p class="s">Questions about the Detox, a protocol or your order? We're here to help, in the US and in Ghana.</p>
@@ -1261,6 +1550,22 @@ const P=[
   desc:'RTRE provides complete supplemental nourishment to the body while specifically cleansing the arteries to enhance blood flow. For adults on medication, or managing blood pressure, blood sugar, prostate health or circulation. Sold only as a 3-month package: 3 bottles of 300 tablets.',
   use:'10 tablets a day with meals (4 breakfast, 3 lunch, 3 supper) for one month for every 10 years of age. Then 6 a day for maintenance, with one month a year at 10 a day. Send Mayaresa your medication list before you start. Not for use during pregnancy.',
   blends:[['Vitamins','A, D3, E, C, B-complex','The full spectrum in every tablet.'],['Minerals','Magnesium, potassium, zinc','Plus selenium, chromium, calcium and more.'],['Amino acids & lipotropics','Choline, methionine, L-cysteine','With lemon bioflavonoids and antioxidants.']]},
+ {id:'bitters',cat:'digest',name:'Old World Bitters',sub:'1 oz spray · Herbalist & Alchemist',who:'Digestion',usd:17,ghs:215,imgs:['media/bitters.webp'],regions:['us','gh'],
+  desc:'A traditional herbal bitters tincture by Herbalist & Alchemist (formulated by herbalist David Winston) that supports healthy digestive function. One or two sprays on the tongue before meals wakes up digestion so your body is ready to break down and use its food.',
+  use:'1 to 2 sprays on the tongue, 10 to 15 minutes before meals. Eat slowly, chew well, keep meals simple and relax while you eat. Do not use if you have hyperchlorhydria (too much stomach acid); use with care if you have gastric ulcers or gastritis. Contains certified organic alcohol.',
+  blends:[['Bitter herbs','Gentian root, Blessed Thistle, Hops','The classic bitters that prime digestion.'],['Calming flowers','Roman Chamomile, Linden, Elderflower','Gentle, soothing botanicals for the gut.'],['Warming seed','Fenugreek','Rounds out the formula.']]},
+ {id:'acres',cat:'soil',name:'ACRES Nano Organic Fertilizer',sub:'5-capsule pack · up to 1 acre',who:'Clean soil',usd:50,imgs:['media/acres-nano-caps.webp'],regions:['us'],
+  desc:'Healing starts in the soil. ACRES Nano is a natural-advantage NPK organic fertilizer in capsules: grow more with less, at a fair price, and without the chemicals that end up in our food. Researched by the University of Ghana and approved for distribution in Ghana by PPRSD (Ministry of Food and Agriculture). The soil improves every season you use it, so you need less over time.',
+  use:'Activate, dilute and apply, as shown in the short video below. 5 capsules treat about 1 acre of well-kept land, or half an acre of badly depleted land (which may need a second application in the first season). Message Mayaresa for guidance on your garden or farm.',
+  blends:[['Nano organic','Ultra-fine natural nutrients','Taken up quickly by plants.'],['Living soil','Feeds soil life','Healthier soil, season after season.'],['Clean food','No chemical residue','From the soil in the fields to the food on your plate.']]},
+ {id:'acres1',cat:'soil',name:'ACRES Nano: 1 Acre pack',sub:'10 capsules · 1 acre',who:'Clean soil',usd:null,ghs:600,imgs:['media/acres-nano-caps.webp'],regions:['gh'],
+  desc:'Healing starts in the soil. ACRES Nano is a natural-advantage NPK organic fertilizer in capsules: grow more with less, at a fair price, and without the chemicals that end up in our food. Researched by the University of Ghana and approved for distribution in Ghana by PPRSD (Ministry of Food and Agriculture). The soil improves every season you use it, so you need less over time.',
+  use:'Activate, dilute and apply, as shown in the short video below. The 10 capsules treat one acre. Message Mayaresa for guidance on your farm.',
+  blends:[['Nano organic','Ultra-fine natural nutrients','Taken up quickly by plants.'],['Living soil','Feeds soil life','Healthier soil, season after season.'],['Clean food','No chemical residue','From the soil in the fields to the food on your plate.']]},
+ {id:'acresg',cat:'soil',name:'ACRES Nano: Garden pack',sub:'3 capsules · home garden',who:'Clean soil',usd:null,ghs:225,imgs:['media/acres-nano-caps.webp'],regions:['gh'],
+  desc:'ACRES Nano Organic Fertilizer sized for the home garden. Grow your own clean vegetables and herbs in living soil, without chemicals. Researched by the University of Ghana and approved by PPRSD (Ministry of Food and Agriculture).',
+  use:'Activate, dilute and apply, as shown in the short video below. Message Mayaresa for guidance on your garden.',
+  blends:[['Nano organic','Ultra-fine natural nutrients','Taken up quickly by plants.'],['Living soil','Feeds soil life','Healthier soil, season after season.']]},
  {id:'men',cat:'wfc',name:"Men's Wholefood Multivitamin",sub:'3-month supply',subGh:'1-week supply (7 days)',ghs:175,imgsGh:['img/men_pack.webp'],who:'Adults & Young Adults (male)',usd:189,imgs:['media/boxM2.webp'],regions:['us','gh'],
   desc:'Five chewable whole food tablets plus two oil softgels (swallow these) in each daily pack. Supports energy, stamina, strength and steady everyday wellbeing.',
   use:'Adults: 1 pack daily with breakfast; very active men may take 2 (breakfast and lunch). Ages 12–17: 1 pack daily with breakfast.',
@@ -1280,11 +1585,14 @@ const P=[
   desc:'Gluten free and vegan. A natural whole grain superfood and a healthy alternative to rice, quinoa and couscous. Cooks in about 5 minutes.',
   use:'Rinse 1 cup fonio, add to 2 cups boiling water with a pinch of salt, cover and simmer on low 5 minutes. Rest 5 minutes, fluff. Serves 4.',blends:[]}
 ];
-const TABS=[['all','All'],['mid','MAYARESA ID'],['detox','Cleanse'],['wfc','Concentrates (Multivitamin)'],['fonio','Fonio']];
+const TABS=[['mid','Mayaresa ID','Health screening',['mid']],['herbal','Herbal Nutrition','Detox · Bitters',['detox','digest']],['whole','Wholefood Nutrition','Multivitamins · Fonio',['wfc','fonio']],['garden','Plant Nutrition','ACRES Nano',['soil']]];
+const TICON={"herbal": "<svg viewBox='0 0 32 32'><path d='M16 29V12' stroke-width='2.4'/><path d='M16 18C9 18 6 13 6 6c7 0 10 5 10 12zM16 14c0-6 4-10 10-10 0 7-4 10-10 10z' class='f'/></svg>", "whole": "<svg viewBox='0 0 32 32'><path d='M16 28V6' stroke-width='2.2'/><path d='M16 10c-3-1-5-3-5-6 3 0 5 2 5 6zM16 10c3-1 5-3 5-6-3 0-5 2-5 6zM16 16c-3-1-6-3-6-7 3 0 6 3 6 7zM16 16c3-1 6-3 6-7-3 0-6 3-6 7zM16 22c-3-1-6-3-6-7 3 0 6 3 6 7zM16 22c3-1 6-3 6-7-3 0-6 3-6 7z' class='f'/></svg>", "garden": "<svg viewBox='0 0 32 32'><path d='M3 26c4-3 9-3 13 0s9 3 13 0' stroke-width='2.4'/><path d='M16 23V13' stroke-width='2.4'/><path d='M16 15c-5 0-8-3-8-8 5 0 8 3 8 8zM16 13c0-4 3-7 8-7 0 5-3 7-8 7z' class='f'/></svg>", "mid": "<svg viewBox='0 0 32 32'><rect x='9' y='3' width='14' height='26' rx='3' stroke-width='2.2'/><path d='M16 21s-5-3-5-6.5a2.6 2.6 0 0 1 5-1 2.6 2.6 0 0 1 5 1C21 18 16 21 16 21z' class='f'/><path d='M14 6.5h4' stroke-width='2'/></svg>"};
+const inTab=p=>tab==='all'||(TABS.find(t=>t[0]===tab)||[0,0,0,[]])[3].includes(p.cat);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k){try{return JSON.parse(localStorage.getItem('myrhub_'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('myrhub_'+k,JSON.stringify(v))}catch(e){}}};
-let region=store.get('region'),cart=store.get('cart')||{},tab='all',ghDel='Delivery',personal=false;
+let region=store.get('region');if(!region){let tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}region=/^Africa\/(Accra|Abidjan|Lome|Ouagadougou)$/.test(tz)?'gh':'us';store.set('region',region)}
+let cart=store.get('cart')||{},tab='all',ghDel='Delivery',personal=false;
 const sackSvg='<svg viewBox="0 0 240 190" style="width:80%"><path d="M58 40C50 70 40 120 46 160c4 16 24 22 74 22s70-6 74-22c6-40-4-90-12-120Z" fill="#c8a978" stroke="#80CD29" stroke-width="2"/><path d="M58 40c22-10 102-10 124 0-10 8-114 8-124 0Z" fill="#b39262"/><rect x="74" y="88" width="92" height="56" rx="6" fill="#0b2438"/><text x="120" y="114" text-anchor="middle" font-family="Lora,serif" font-size="19" font-weight="700" fill="#f4efe3">FONIO</text><text x="120" y="132" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#80CD29">50 LB</text></svg>';
 const lblB=(x,y,t1,t2,c)=>`<g transform="translate(${x} ${y})"><use href="#btl"/><rect x="8" y="112" width="84" height="8" fill="${c}"/><rect x="8" y="120" width="84" height="54" fill="#fff"/><text x="50" y="140" class="l1">${t1}</text><text x="50" y="157" class="l2" fill="${c}">${t2}</text><text x="50" y="169" class="l3">6 fl oz</text></g>`;
 const B='#3d63e0',O='#e08a0b',R='#d9342b';
@@ -1309,10 +1617,13 @@ function ctl(p){const q=cart[p.id]||0;return q?`<div class="step"><button type="
 function render(){
   if(!region)return;
   $('rsUS').classList.toggle('on',region==='us');$('rsGH').classList.toggle('on',region==='gh');$('rsUS').setAttribute('aria-pressed',region==='us');$('rsGH').setAttribute('aria-pressed',region==='gh');
-    $('tabs').innerHTML=TABS.map(t=>`<button type="button" data-tab="${t[0]}" aria-pressed="${t[0]===tab}">${t[1]}</button>`).join('');
-  const list=P.filter(p=>avail(p)&&(tab==='all'||p.cat===tab));
-  let _k=0;const _solo=list.map(p=>{if(p.solo)return true;const alone=p.fill&&_k%2===0&&list.filter(q=>!q.solo).indexOf(p)===list.filter(q=>!q.solo).length-1;if(!alone)_k++;return alone});
-  $('grid').innerHTML=list.length?list.map((p,_i)=>`<article class="card${_solo[_i]?' solo':''}"><button class="im${p.art?' art':''}" type="button" data-info="${p.id}" aria-label="Details: ${esc(p.name)}">${pic(p)}<span class="who">${esc(p.who)}</span></button><div class="bd"><h3>${esc(p.name)}</h3><p class="sub">${esc(sub(p))}</p><button class="more" type="button" data-info="${p.id}">What's inside</button>${p.sum?`<ul class="psum">${p.sum.map(x=>`<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join('')}<li class="pz">All from your phone · every report within 24 hours</li></ul>`:''}<div class="pr">${pm(p)}</div>${ced(price(p))}${ctl(p)}</div></article>`).join(''):'<p class="empty">Nothing here for your country yet. Message us on WhatsApp.</p>';
+  $('tabs').innerHTML='';$('tabs').hidden=true;tab='all';
+  const cardH=(p,so)=>`<article class="card${so?' solo':''}"><button class="im${p.art?' art':''}" type="button" data-info="${p.id}" aria-label="Details: ${esc(p.name)}">${pic(p)}<span class="who">${esc(p.who)}</span></button><div class="bd"><h3>${esc(p.name)}</h3><p class="sub">${esc(sub(p))}</p><button class="more" type="button" data-info="${p.id}">What's inside</button>${p.sum?`<ul class="psum">${p.sum.map(x=>`<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join('')}<li class="pz">All from your phone · every report within 24 hours</li></ul>`:''}<div class="pr">${pm(p)}</div>${ced(price(p))}${ctl(p)}</div></article>`;
+  const secs=TABS.map(t=>{const L=P.filter(p=>avail(p)&&t[3].includes(p.cat));if(!L.length)return'';
+    const ns=L.filter(q=>!q.solo);const odd=ns.length%2===1;
+    const body=L.map(p=>cardH(p,p.solo||(odd&&ns.indexOf(p)===ns.length-1))).join('');
+    return `<div class="secbar sb2 c-${t[0]}" id="sec-${t[0]}" role="heading" aria-level="3"><span class="st"><b>${t[1]}</b><small>${t[2]}</small><em>${L.length} item${L.length>1?'s':''} <span aria-hidden="true">↓</span></em></span><span class="ph" aria-hidden="true"><img src="media/cat-${({garden:'plant'})[t[0]]||t[0]}.webp" alt="" loading="lazy"></span></div>`+body}).join('');
+  $('grid').innerHTML=secs||'<p class="empty">Nothing here for your country yet. Message us on WhatsApp.</p>';
   payBox();cartBar();
   if($('cSheet').classList.contains('open'))checkout();
   if(openInfo)info(openInfo);
@@ -1332,14 +1643,14 @@ function open(s){lastFocus=document.activeElement;$('veil').classList.add('open'
 function closeAll(){openInfo=null;document.querySelectorAll('.sheet.open').forEach(s=>s.classList.remove('open'));$('veil').classList.remove('open');document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus()}
 const kitchen=()=>{const k=document.querySelector('.fon .htv');return k?'<div class="inkit">'+k.outerHTML+'</div>':''};
 function info(id){const p=P.find(x=>x.id===id);openInfo=id;$('pT').textContent=p.name;
-  $('pBody').innerHTML=`<div class="dimg">${pic(p)}</div><div class="price">${pm(p)}<small>${esc(sub(p))}</small></div>${ced(price(p))}<p style="margin-top:8px">${esc(p.desc)}</p><div class="use"><b>How to use:</b> ${esc(p.use)}</div>${p.cat==='fonio'?kitchen():''}${p.blends.map(b=>`<div class="blend"><b>${esc(b[0])}<small>${esc(b[1])}</small></b><p>${esc(b[2])}</p></div>`).join('')}<div style="margin-top:12px">${ctl(p)}</div>`;
+  $('pBody').innerHTML=`<div class="dimg">${pic(p)}</div><div class="price">${pm(p)}<small>${esc(sub(p))}</small></div>${ced(price(p))}<p style="margin-top:8px">${esc(p.desc)}</p><div class="use"><b>How to use:</b> ${esc(p.use)}</div>${p.blends.map(b=>`<div class="blend"><b>${esc(b[0])}<small>${esc(b[1])}</small></b><p>${esc(b[2])}</p></div>`).join('')}<div style="margin-top:12px">${ctl(p)}</div>`;
   if(!$('pSheet').classList.contains('open'))open($('pSheet'))}
 function checkout(){
   const gh=region==='gh',items=Object.entries(cart),hasMid=!!cart.mid,onlyMid=hasMid&&items.length===1;
   if(!items.length){$('cBody').innerHTML='<p class="fine" style="font-size:15px">Your basket is empty. Add the Detox or a multivitamin to get started.</p>';return}
   const f=id=>{const e=$(id);return e?e.value:''};
   const keep={nm:f('fNm'),ph:f('fPh'),ad:f('fAd'),nt:f('fNt'),em:f('fEm'),db:f('fDb')};
-  $('cBody').innerHTML=items.map(([k,q])=>{const p=P.find(x=>x.id===k);return `<div class="line">${p.thumb||p.imgs.length?`<img src="${p.thumb||imgOf(p)}" alt=""${p.thumb?' class="th"':''}>`:'<img alt="">'}<p><b>${esc(p.name)}</b><small>${pm(p)}${price(p)==null?'':' each'}</small></p><div class="mini"><button type="button" data-dec="${k}" aria-label="One fewer">−</button><output>${q}</output><button type="button" data-inc="${k}" aria-label="One more">+</button></div></div>`}).join('')+
+  $('cBody').innerHTML=`<div class="regln"><span>${gh?'🇬🇭':'🇺🇸'}</span><p>Shopping from <b>${gh?'Ghana · GH₵':'United States · $'}</b></p><button type="button" data-regchg>Change</button></div>`+items.map(([k,q])=>{const p=P.find(x=>x.id===k);return `<div class="line">${p.thumb||p.imgs.length?`<img src="${p.thumb||imgOf(p)}" alt=""${p.thumb?' class="th"':''}>`:'<img alt="">'}<p><b>${esc(p.name)}</b><small>${pm(p)}${price(p)==null?'':' each'}</small></p><div class="mini"><button type="button" data-dec="${k}" aria-label="One fewer">−</button><output>${q}</output><button type="button" data-inc="${k}" aria-label="One more">+</button></div></div>`}).join('')+
   `<div class="tot"><span style="font-weight:700">Products total</span><b>${money(total())}</b></div>${ced(total())}<p class="fine">${onlyMid?'MAYARESA ID is delivered remotely, no shipping needed.':gh?'Delivery cost is confirmed on WhatsApp before you pay.':'Shipping is confirmed on WhatsApp before you pay.'}</p>
   <div class="fld"><label for="fNm">${hasMid?'Full name':'Your name'}</label><input id="fNm" autocomplete="name"></div>
   <div class="fld"><label for="fPh">Your WhatsApp number</label><input id="fPh" type="tel" inputmode="tel" autocomplete="tel" placeholder="${gh?'e.g. 024 000 0000':'e.g. (704) 555-0100'}"></div>
@@ -1377,7 +1688,7 @@ function sent(){
 /* events */
 document.addEventListener('click',e=>{
   const t=e.target.closest('button,a');if(!t)return;const ds=t.dataset;
-  if(ds.goto){tab=ds.goto;render()}
+  if(ds.goto){const sx=document.getElementById('sec-'+ds.goto);if(sx){e.preventDefault();sx.scrollIntoView({behavior:'smooth',block:'start'});return}}
   const h=t.getAttribute('href');if(h&&h.length>1&&h[0]==='#'){const el=document.getElementById(h.slice(1));if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'});}return}
   if(ds.inc){change(ds.inc,1)}else if(ds.dec){change(ds.dec,-1)}
   else if(ds.info){info(ds.info)}else if(ds.tab){tab=ds.tab;render()}
@@ -1411,6 +1722,11 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-reg]');if(
 if(!region){$('gate').hidden=false;requestAnimationFrame(fitFF)}else{clean();render();goHash()}
 }
 </script>
+<div class="sheet" id="iSheet" role="dialog" aria-modal="true" aria-labelledby="iT">
+  <div class="grab"></div>
+  <div class="sh"><h3 id="iT">Detox Season</h3><button class="x" type="button" data-close aria-label="Close">×</button></div>
+  <div id="iBody"></div>
+</div>
 <div class="sheet" id="sSheet" role="dialog" aria-modal="true" aria-labelledby="sT">
   <div class="grab"></div>
   <div class="sh"><h3 id="sT">Join a Detox Season</h3><button class="x" type="button" data-close aria-label="Close">×</button></div>
@@ -1448,7 +1764,18 @@ function nextSeason(){return SEASONS.find(s=>state(s).k==='now')||SEASONS.find(s
 function chip(s){const st=state(s);if(st.k==='now')return st.left?`Happening now · ${st.left} day${st.left===1?'':'s'} left`:'Last day today';if(st.k==='past')return'Next year';
  return st.days<=60?`Starts in ${st.days} days`:`${MON[s.m]} ${st.y}`}
 function cards(){const nx=nextSeason();$('ssnG').innerHTML=SEASONS.map(s=>{const st=state(s);return`<div class="sc${nx&&nx.id===s.id?' nx':''}" style="--c:${s.c}">${IC[s.id]}<span class="ch">${chip(s)}</span><b>${nm(s)}</b><span class="mo">All of ${MON[s.m]}</span><span class="st">${st.k==='past'?'Dates for next year coming soon.':`Suggested start: ${fd(s.start)}<br>Order your kit by ${fd(s.by).replace(/^\w+, /,'')}`}</span><button type="button" data-season="${s.id}"${st.k==='past'?' disabled style="opacity:.5"':''}>${st.k==='now'?'Join now':'Join'}</button></div>`}).join('');
- const strip=$('nxs');if(strip&&nx){const st=state(nx);strip.style.setProperty('--c',nx.c);strip.innerHTML=`${IC[nx.id]}<span>${nm(nx)} ${st.y}<small>${st.k==='now'?'Happening now · join any day this '+MON[nx.m]:'All of '+MON[nx.m]+' · suggested start '+fd(nx.start)}</small></span><b>Join</b>`;strip.hidden=false}}
+ const strip=$('nxs');if(strip&&nx){const st=state(nx);strip.style.setProperty('--c',nx.c);strip.innerHTML=`<i class="sb-fx" aria-hidden="true">${'<b></b>'.repeat(14)}</i><span class="sb-ic">${IC[nx.id]}</span><span class="sb-k">MAYARESA DETOX SEASON</span><span class="sb-t">${nm(nx)} <em>${st.y}</em></span><span class="sb-d">${st.k==='now'?'Happening now · join any day in '+MON[nx.m]:'All of '+MON[nx.m]+' · starts '+fd(nx.start)}</span><span class="sb-c">${st.k==='now'?'<b>'+st.left+'</b><small>days left</small>':'<b>'+st.days+'</b><small>days to go</small>'}</span><span class="sb-go">Learn more &amp; join <i aria-hidden="true">→</i></span>`;strip.hidden=false}}
+
+function seasonInfo(){const s=nextSeason()||SEASONS[0],st=state(s),gh=reg()==='gh',y=s.start.slice(0,4);
+ $('iT').textContent=nm(s)+' '+y;
+ $('iBody').innerHTML=`<div class="si-h" style="--c:${s.c}"><span class="si-ic">${IC[s.id]}</span><small>MAYARESA DETOX SEASON</small><h4>${nm(s)} <em>${y}</em></h4><p>${st.k==='now'?'Happening now. Join any day in '+MON[s.m]+'.':'All of '+MON[s.m]+'. Suggested start: '+fd(s.start)+'.'}</p></div>
+ <h5 class="si-s">What is the Mayaresa Detox?</h5>
+ <p class="si-p">A two-day, deep tissue cleanse for the gallbladder and mucus elimination. For two days, the Detox Water and the Mayaresa Detox Soup are your only food and fluids, alongside the six bottles in your kit.</p>
+ <ul class="si-l"><li><b>Your kit</b>4 Fluid Flush, 1 Olive Formula and 1 Cell Detox (6 oz bottles)</li><li><b>Two days</b>Day 1 evening and Day 2, with simple bottle timings</li><li><b>${gh?'GH₵750':'$175'}</b>per kit, ${gh?'delivery':'shipping'} confirmed on WhatsApp</li></ul>
+ <h5 class="si-s">Why join a season?</h5>
+ <ul class="si-l"><li><b>Join others</b>Cleanse in the same month as the whole Mayaresa community</li><li><b>A whole month</b>Start on the suggested Monday or any day in ${MON[s.m]}</li><li><b>Free 15-minute consultation</b>Optional, with Mayaresa, during your season</li><li><b>Private Season Room</b>Guide video and season updates, opened with your code</li></ul>
+ <button type="button" class="si-join" data-sjoin="${s.id}" style="--c:${s.c}">Join the ${nm(s)} <i aria-hidden="true">→</i></button>
+ <button type="button" class="si-more" data-info="detox">See the full 2-day protocol</button>`}
 function openS(sh){$('veil').classList.add('open');sh.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>{const x=sh.querySelector('[data-close]');x&&x.focus()},50)}
 let cur=null,startOpt='suggested',kitOpt='send',gender='';
 function joinForm(id){cur=SEASONS.find(s=>s.id===id)||nextSeason()||SEASONS[0];const gh=reg()==='gh',price=gh?'GH₵750':'$175';
@@ -1472,7 +1799,8 @@ function sLink(){const a=$('sSend');if(a)a.href='https://api.whatsapp.com/send?p
 document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
  if('close' in d&&(t.getAttribute('href')||'').startsWith('#')){document.querySelectorAll('.sheet.open').forEach(x=>x.classList.remove('open'));$('veil').classList.remove('open');document.body.style.overflow=''}
  if(d.season){joinForm(d.season);openS($('sSheet'))}
- else if(t.id==='nxs'){e.preventDefault();e.stopPropagation();const n=nextSeason();joinForm(n&&n.id);openS($('sSheet'))}
+ else if(t.id==='nxs'){e.preventDefault();e.stopPropagation();seasonInfo();openS($('iSheet'))}
+ else if(d.sjoin){document.querySelectorAll('.sheet.open').forEach(x=>x.classList.remove('open'));joinForm(d.sjoin);openS($('sSheet'))}
  else if(d.sg){gender=d.sg;t.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===t));sLink()}
  else if(d.ss){startOpt=d.ss;t.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===t));sLink()}
  else if(d.sk){kitOpt=d.sk;const keep={n:v('sNm'),p:v('sPh'),c:v('sCt'),k:$('sCn').checked};joinForm(cur.id);$('sNm').value=keep.n;$('sPh').value=keep.p;$('sCt').value=keep.c;$('sCn').checked=keep.k;sLink()}
@@ -1554,5 +1882,42 @@ if(location.hash==='#room'||location.hash==='#season-room'){setTimeout(()=>{room
 }
 </script>
 
+<script>{
+const ORD=['i1','i2','i5','i3','i4','i6'];
+function lay(){const st=document.querySelector('.stage');if(!st)return;const W=st.clientWidth,SL=st.getBoundingClientRect().left;
+ const its=ORD.map(k=>st.querySelector('.it.'+k)).filter(Boolean);
+ its.forEach(it=>{it.style.left='0px';it.style.right='auto';it.style.marginLeft='0'});
+ const ws=its.map(it=>{let L=1e9,R=-1e9;it.querySelectorAll('img').forEach(i=>{const b=i.getBoundingClientRect();L=Math.min(L,b.left);R=Math.max(R,b.right)});return{off:L-it.getBoundingClientRect().left,w:R-L}});
+ const v0=Math.max(0,-SL),VW=Math.min(W-v0,document.documentElement.clientWidth-Math.max(SL,0)),m=VW*.015,tot=ws.reduce((a,b)=>a+b.w,0),gap=Math.max(4,(VW-2*m-tot)/(its.length-1));let x=v0+m;
+ its.forEach((it,k)=>{it.style.left=(x-ws[k].off)+'px';x+=ws[k].w+gap})}
+addEventListener('load',lay);addEventListener('resize',lay);setTimeout(lay,300);
+}</script><script>{
+const $=i=>document.getElementById(i),V=$('vault');
+const MAP={mid:'g-mid',detox:'g-det',rtre:'g-art',men:'g-wfc',women:'g-wfc',kids:'g-wfc',fonio:'g-fon',fonio5:'g-fon',acres:'g-soil',acres1:'g-soil',acresg:'g-soil'};
+let want=null;
+const park=()=>V.querySelectorAll('.vgrp').length<6&&document.querySelectorAll('#pBody .vgrp').forEach(g=>V.appendChild(g));
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-info]');if(t){if(t.closest('#iSheet'))$('iSheet').classList.remove('open');park();want=MAP[t.dataset.info]||null;return}
+ const a=e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute('href');if(h.length<2)return;
+ const el=document.getElementById(h.slice(1));
+ if(el&&V.contains(el)){e.preventDefault();e.stopImmediatePropagation();const g=el.closest('.vgrp');const pid=Object.keys(MAP).find(k=>MAP[k]===g.id);const b=document.querySelector('#grid [data-info="'+pid+'"]');
+  document.querySelectorAll('.sheet.open').forEach(x=>x.classList.remove('open'));
+  if(b){b.click();setTimeout(()=>{const t2=document.getElementById(h.slice(1));t2&&t2.scrollIntoView({block:'start'})},350)}return}
+ if(a.closest('#pSheet')||a.closest('#rSheet')){document.querySelectorAll('.sheet.open').forEach(x=>x.classList.remove('open'));const v=$('veil');v&&v.classList.remove('open');document.body.style.overflow=''}
+},true);
+new MutationObserver(()=>{if(!want)return;const g=$(want);want=null;if(g){const pb=$('pBody');pb.appendChild(g)}}).observe($('pBody'),{childList:true});
+}</script>
+<script>
+document.addEventListener('click',function(e){var b=e.target.closest('#atvPlay');if(!b)return;e.preventDefault();e.stopPropagation();
+var sc=b.parentNode,v=document.createElement('video');v.src='https://mayaresa.github.io/acres-heritage-tv/media/nano-explainer.mp4';v.poster='media/nano-farm.jpg';v.controls=true;v.playsInline=true;v.setAttribute('playsinline','');v.autoplay=true;
+b.remove();sc.appendChild(v);var p=v.play();if(p&&p.catch)p.catch(function(){});},true);
+</script>
+<script>{const st=document.querySelector('.stage'),SB=document.getElementById('shopbody'),CW=document.getElementById('cartw');
+if(st&&SB&&CW){st.style.cursor='pointer';st.style.pointerEvents='auto';st.querySelectorAll('*').forEach(e=>e.style.pointerEvents='auto');
+st.addEventListener('click',()=>{if(SB.hidden){CW.click()}else{SB.scrollIntoView({behavior:'smooth',block:'start'})}});}}</script>
+<script>document.addEventListener('click',e=>{const b=e.target.closest('[data-regchg]');if(!b)return;e.preventDefault();const x=document.querySelector('#cSheet [data-close]');x&&x.click();const sb=document.getElementById('shopbody');if(sb&&sb.hidden){const cw=document.getElementById('cartw');cw&&cw.click()}setTimeout(()=>{const r=document.getElementById('regStrip');r&&r.scrollIntoView({behavior:'smooth',block:'center'});r&&r.classList.add('flash');setTimeout(()=>r&&r.classList.remove('flash'),1600)},350)});</script>
+<script>{const h=document.querySelector('.shophead'),SB=document.getElementById('shopbody'),CW=document.getElementById('cartw');
+if(h&&SB&&CW){h.style.cursor='pointer';const go=()=>{if(SB.hidden){CW.click()}else{SB.scrollIntoView({behavior:'smooth',block:'start'})}};
+h.addEventListener('click',go);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});}}</script>
 </body>
 </html>
