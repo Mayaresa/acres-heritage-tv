@@ -1906,7 +1906,7 @@ document.addEventListener('click',e=>{
   if(b){b.click();setTimeout(()=>{const t2=document.getElementById(h.slice(1));t2&&t2.scrollIntoView({block:'start'})},350)}return}
  if(a.closest('#pSheet')||a.closest('#rSheet')){document.querySelectorAll('.sheet.open').forEach(x=>x.classList.remove('open'));const v=$('veil');v&&v.classList.remove('open');document.body.style.overflow=''}
 },true);
-new MutationObserver(()=>{if(!want)return;const g=$(want);want=null;if(g){const pb=$('pBody');pb.appendChild(g)}}).observe($('pBody'),{childList:true});
+new MutationObserver(ms=>{ms.forEach(m=>m.removedNodes.forEach(n=>{if(n.nodeType!==1)return;const gs=n.classList&&n.classList.contains('vgrp')?[n]:[...n.querySelectorAll('.vgrp')];gs.forEach(g=>{if(!g.isConnected)V.appendChild(g)})}));if(!want)return;const rendered=ms.some(m=>m.target.id==='pBody'&&[...m.addedNodes].some(n=>n.classList&&n.classList.contains('dimg')));if(!rendered)return;const g=$(want);want=null;if(g&&!$('pBody').contains(g)){$('pBody').appendChild(g)}}).observe($('pBody'),{childList:true,subtree:true});
 }</script>
 <script>
 document.addEventListener('click',function(e){var b=e.target.closest('#atvPlay');if(!b)return;e.preventDefault();e.stopPropagation();
@@ -1920,5 +1920,10 @@ st.addEventListener('click',()=>{if(SB.hidden){CW.click()}else{SB.scrollIntoView
 <script>{const h=document.querySelector('.shophead'),SB=document.getElementById('shopbody'),CW=document.getElementById('cartw');
 if(h&&SB&&CW){h.style.cursor='pointer';const go=()=>{if(SB.hidden){CW.click()}else{SB.scrollIntoView({behavior:'smooth',block:'start'})}};
 h.addEventListener('click',go);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}});}}</script>
+<script>(()=>{const sp=document.createElementNS('http://www.w3.org/2000/svg','svg');sp.setAttribute('aria-hidden','true');sp.setAttribute('width','0');sp.setAttribute('height','0');sp.style.cssText='position:absolute;width:0;height:0;overflow:hidden;pointer-events:none';
+const ids=['btl','gAmb','gCap'];const seen=new Set();
+document.querySelectorAll('svg defs').forEach(d=>{if(sp.contains(d))return;if([...d.querySelectorAll('[id]')].some(x=>ids.includes(x.id))){[...d.children].forEach(c=>{if(c.id&&seen.has(c.id)){c.remove();return}c.id&&seen.add(c.id);sp.appendChild(c)})}});
+document.querySelectorAll('symbol').forEach(sy=>{if(!sp.contains(sy)){if(seen.has(sy.id)){sy.remove()}else{seen.add(sy.id);sp.appendChild(sy)}}});
+document.body.prepend(sp)})();</script>
 </body>
 </html>
