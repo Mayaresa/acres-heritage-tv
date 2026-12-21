@@ -1729,7 +1729,7 @@ const IC={
  midyear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5" fill="currentColor" fill-opacity=".25"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>',
  holiday:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l2.2 4.6 4.8-1.3-1.3 4.8L22 12l-4.3 1.9 1.3 4.8-4.8-1.3L12 22l-2.2-4.6-4.8 1.3 1.3-4.8L2 12l4.3-1.9L5 5.3l4.8 1.3z" fill="currentColor" fill-opacity=".25"/><path d="M12 8v8"/></svg>'};
 const SEASONS=[
- {id:'newyear',name:'New Year Reset',m:0,start:'2027-01-11',by:'2027-01-01',c:'#5fb8ff'},
+ {id:'newyear',name:'New Year Reset',m:0,start:'2027-01-11',by:'2027-01-01',c:'#5fb8ff',ghs:500},
  {id:'spring',name:'Spring Cleanse',gh:'Easter Cleanse',m:3,start:'2027-04-05',by:'2027-03-26',c:'#80CD29'},
  {id:'midyear',name:'Mid-Year Reset',m:6,start:'2027-07-12',by:'2027-07-02',c:'#ffb020'},
  {id:'holiday',name:'Pre-Holiday Cleanse',m:10,start:'2027-11-01',by:'2027-10-22',c:'#e8743b'}];
@@ -1753,14 +1753,14 @@ function seasonInfo(){const s=nextSeason()||SEASONS[0],st=state(s),gh=reg()==='g
  $('iBody').innerHTML=`<div class="si-h" style="--c:${s.c}"><span class="si-ic">${IC[s.id]}</span><small>MAYARESA DETOX SEASON</small><h4>${nm(s)} <em>${y}</em></h4><p>${st.k==='now'?'Happening now. Join any day in '+MON[s.m]+'.':'All of '+MON[s.m]+'. Suggested start: '+fd(s.start)+'.'}</p></div>
  <h5 class="si-s">What is the Mayaresa Detox?</h5>
  <p class="si-p">A two-day, deep tissue cleanse for the gallbladder and mucus elimination. For two days, the Detox Water and the Mayaresa Detox Soup are your only food and fluids, alongside the six bottles in your kit.</p>
- <ul class="si-l"><li><b>Your kit</b>4 Fluid Flush, 1 Olive Formula and 1 Cell Detox (6 oz bottles)</li><li><b>Two days</b>Day 1 evening and Day 2, with simple bottle timings</li><li><b>${gh?'GH₵750':'$175'}</b>per kit, ${gh?'delivery':'shipping'} confirmed on WhatsApp</li></ul>
+ <ul class="si-l"><li><b>Your kit</b>4 Fluid Flush, 1 Olive Formula and 1 Cell Detox (6 oz bottles)</li><li><b>Two days</b>Day 1 evening and Day 2, with simple bottle timings</li><li><b>${gh?('GH₵'+(s.ghs||750)):'$175'}</b>${gh&&s.ghs?'special season price per kit,':'per kit,'} ${gh?'delivery':'shipping'} confirmed on WhatsApp</li></ul>
  <h5 class="si-s">Why join a season?</h5>
  <ul class="si-l"><li><b>Join others</b>Cleanse in the same month as the whole Mayaresa community</li><li><b>A whole month</b>Start on the suggested Monday or any day in ${MON[s.m]}</li><li><b>Free 15-minute consultation</b>Optional, with Mayaresa, during your season</li><li><b>Medication review</b>Mayaresa reviews your medications and sends you a short report before you start</li><li><b>Private Season Room</b>Season updates and support, opened with your code</li></ul>
  <button type="button" class="si-join" data-sjoin="${s.id}" style="--c:${s.c}">Join the ${nm(s)} <i aria-hidden="true">→</i></button>
  <button type="button" class="si-more" data-info="detox">See the full 2-day protocol</button>`}
 function openS(sh){$('veil').classList.add('open');sh.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>{const x=sh.querySelector('[data-close]');x&&x.focus()},50)}
 let cur=null,startOpt='suggested',kitOpt='send',gender='';
-function joinForm(id){cur=SEASONS.find(s=>s.id===id)||nextSeason()||SEASONS[0];const gh=reg()==='gh',price=gh?'GH₵750':'$175';
+function joinForm(id){cur=SEASONS.find(s=>s.id===id)||nextSeason()||SEASONS[0];const gh=reg()==='gh',price=gh?('GH₵'+(cur.ghs||750)+(cur.ghs?' (special)':'')):'$175';
  $('sT').textContent='Join the '+nm(cur);
  $('sBody').innerHTML=`<div class="sj-top" style="--c:${cur.c}"><span style="color:${cur.c}">${IC[cur.id]}</span><span><b>${nm(cur)} ${cur.start.slice(0,4)}</b><small>All of ${MON[cur.m]} · suggested start ${fd(cur.start)}</small></span></div>
  <div class="fld"><label for="sNm">Your name</label><input id="sNm" autocomplete="name"></div>
@@ -1777,7 +1777,7 @@ function joinForm(id){cur=SEASONS.find(s=>s.id===id)||nextSeason()||SEASONS[0];c
  sLink()}
 const v=id=>{const e=$(id);return e?e.value.trim():''};
 function sMsg(){const gh=reg()==='gh',y=cur.start.slice(0,4),ref='MDS-'+Date.now().toString(36).toUpperCase().slice(-5);
- return['MAYARESA DETOX SEASONS · JOIN REQUEST',`Season: ${nm(cur)} ${y} (${MON[cur.m]})`,`Start: ${startOpt==='suggested'?fd(cur.start)+' (suggested)':'Another day in '+MON[cur.m]}`,`Name: ${v('sNm')}`,`WhatsApp: ${v('sPh')}`,`Location: ${v('sCt')}`,`Medications: ${v('sMd')||'Not given'}`,`Country: ${gh?'Ghana':'US'}`,`Gender: ${gender||'-'}`,`Detox kit: ${kitOpt==='send'?'Please send my kit ('+(gh?'GH₵750':'$175')+')':"I've already purchased a kit"}`,`Free 15-min consultation: ${$('sCn')&&$('sCn').checked?'Yes please':'No thanks'}`,`Ref: ${ref}`].join('\n')}
+ return['MAYARESA DETOX SEASONS · JOIN REQUEST',`Season: ${nm(cur)} ${y} (${MON[cur.m]})`,`Start: ${startOpt==='suggested'?fd(cur.start)+' (suggested)':'Another day in '+MON[cur.m]}`,`Name: ${v('sNm')}`,`WhatsApp: ${v('sPh')}`,`Location: ${v('sCt')}`,`Medications: ${v('sMd')||'Not given'}`,`Country: ${gh?'Ghana':'US'}`,`Gender: ${gender||'-'}`,`Detox kit: ${kitOpt==='send'?'Please send my kit ('+(gh?'GH₵'+(cur.ghs||750):'$175')+')':"I've already purchased a kit"}`,`Free 15-min consultation: ${$('sCn')&&$('sCn').checked?'Yes please':'No thanks'}`,`Ref: ${ref}`].join('\n')}
 function sLink(){const a=$('sSend');if(a)a.href='https://api.whatsapp.com/send?phone='+WA+'&text='+encodeURIComponent(sMsg())}
 document.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;const d=t.dataset;
  if('close' in d&&(t.getAttribute('href')||'').startsWith('#')){document.querySelectorAll('.sheet.open').forEach(x=>x.classList.remove('open'));$('veil').classList.remove('open');document.body.style.overflow=''}
