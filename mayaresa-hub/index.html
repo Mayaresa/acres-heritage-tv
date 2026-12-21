@@ -1861,6 +1861,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href="#shop"],
 if(/^#(shop|grid)$/.test(location.hash))openShop();
 const cartFon=()=>{const i=$('cartFon');if(i){const gh=reg()==='gh';i.src=gh?'media/fonio-5kg.png':'media/fonio-50lb.png';i.parentElement.style.width=gh?'24%':'23%';i.parentElement.style.top=gh?'22%':'12%';i.parentElement.style.left=gh?'63%':'66%'}};cartFon();document.addEventListener('click',e=>{if(e.target.closest('[data-reg]'))setTimeout(cartFon,60)});
 cards();setInterval(cards,36e5);document.addEventListener('click',e=>{if(e.target.closest('[data-reg]'))setTimeout(cards,60)});
+if(location.hash==='#reset'||location.hash==='#season'){setTimeout(()=>{seasonInfo();openS($('iSheet'))},450)}
 if(location.hash==='#room'||location.hash==='#season-room'){setTimeout(()=>{roomGate();openS($('rSheet'))},400)}
 }
 </script>
